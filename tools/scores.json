@@ -1,6 +1,6 @@
 {
  "MSFT": {
-  "score": 764,
+  "score": 757,
   "parts": {
    "growth": {
     "pts": 95,
@@ -33,7 +33,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 75,
+    "pts": 68,
     "max": 131,
     "of": 125,
     "missing": false
@@ -59,7 +59,7 @@
   }
  },
  "GOOGL": {
-  "score": 745,
+  "score": 741,
   "parts": {
    "growth": {
     "pts": 130,
@@ -92,7 +92,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 57,
+    "pts": 53,
     "max": 131,
     "of": 125,
     "missing": false
@@ -413,7 +413,7 @@
   }
  },
  "NVDA": {
-  "score": 873,
+  "score": 889,
   "parts": {
    "growth": {
     "pts": 157,
@@ -446,7 +446,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 95,
+    "pts": 111,
     "max": 131,
     "of": 125,
     "missing": false
@@ -472,7 +472,7 @@
   }
  },
  "TSM": {
-  "score": 864,
+  "score": 869,
   "parts": {
    "growth": {
     "pts": 127,
@@ -505,7 +505,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 61,
+    "pts": 66,
     "max": 145,
     "of": 125,
     "missing": false
@@ -590,7 +590,7 @@
   }
  },
  "AMD": {
-  "score": 738,
+  "score": 745,
   "parts": {
    "growth": {
     "pts": 157,
@@ -623,7 +623,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 57,
+    "pts": 65,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1180,7 +1180,7 @@
   }
  },
  "ASML": {
-  "score": 834,
+  "score": 826,
   "parts": {
    "growth": {
     "pts": 166,
@@ -1213,7 +1213,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 85,
+    "pts": 77,
     "max": 151,
     "of": 125,
     "missing": false
@@ -2065,7 +2065,7 @@
   }
  },
  "DELL": {
-  "score": 691,
+  "score": 695,
   "parts": {
    "growth": {
     "pts": 157,
@@ -2098,7 +2098,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 86,
+    "pts": 90,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2950,7 +2950,7 @@
   }
  },
  "CRWD": {
-  "score": 707,
+  "score": 711,
   "parts": {
    "growth": {
     "pts": 71,
@@ -2983,7 +2983,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 98,
+    "pts": 103,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3363,7 +3363,7 @@
   }
  },
  "PLTR": {
-  "score": 871,
+  "score": 876,
   "parts": {
    "growth": {
     "pts": 157,
@@ -3396,7 +3396,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 77,
+    "pts": 81,
     "max": 131,
     "of": 125,
     "missing": false
