@@ -1,0 +1,9272 @@
+{
+ "news": {
+  "week_of": "Nov 23, 2026",
+  "generated": "2026-11-29",
+  "items": [
+   {
+    "tickers": [
+     "NVDA"
+    ],
+    "impact": "good",
+    "date": "Nov 23, 2026",
+    "title": "Nvidia board reinstates Jensen Huang as CEO",
+    "summary": "Reversing course, Nvidia's board unanimously brought Huang back as CEO and director after input from senior US government officials, and set up a new national security and export control committee plus a search for a chief compliance officer. It ends the leadership vacuum, though the probe into reported foreign targeting of Huang continues.",
+    "source": "Nvidia (SEC filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+   },
+   {
+    "tickers": [
+     "CRWD"
+    ],
+    "impact": "good",
+    "date": "Nov 23, 2026",
+    "title": "CrowdStrike beats, raises outlook and agrees to buy Zscaler for $43.9B",
+    "summary": "Q3 revenue rose 28% to $1.58 billion with record net new ARR of $419 million, and CrowdStrike raised its full-year guidance. It also agreed to acquire rival Zscaler in an all-stock deal worth about $43.9 billion, a huge bet on owning more of the security stack that brings dilution and integration risk.",
+    "source": "CrowdStrike (SEC filing)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+   },
+   {
+    "tickers": [
+     "DELL"
+    ],
+    "impact": "good",
+    "date": "Nov 24, 2026",
+    "title": "Dell revenue doubles, AI server backlog hits $132B",
+    "summary": "Dell's Q3 revenue rose 103% to $54.9 billion on $60 billion of new AI server orders, leaving a record $132.3 billion backlog; it raised its full-year revenue forecast to $202 billion and approved a new $25 billion buyback. AI infrastructure demand is lifting the whole business.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html"
+   },
+   {
+    "tickers": [
+     "ASML"
+    ],
+    "impact": "bad",
+    "date": "Nov 26, 2026",
+    "title": "US MATCH Act threatens ASML's China tool sales",
+    "summary": "A bipartisan bill that Congress may pass in December with the defence budget would push allies to tighten chip-tool export controls or face US restrictions, including on ASML's immersion DUV machines. China is expected to be about a fifth of ASML's 2026 sales, and the Dutch government says it will push back.",
+    "source": "Reuters (via Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-5052431"
+   },
+   {
+    "tickers": [
+     "MSFT"
+    ],
+    "impact": "bad",
+    "date": "Nov 24, 2026",
+    "title": "Microsoft declares 'Code Red' after 24-hour outage",
+    "summary": "Internal memos seen by Reuters show Microsoft launched an urgent drive to overhaul how it prevents and handles major service failures after a day-long Microsoft 365 outage exposed weaknesses. Reliability lapses can hurt trust with enterprise cloud customers.",
+    "source": "Reuters (via CTV News)",
+    "url": "https://www.ctvnews.ca/sci-tech/article/microsoft-declares-code-red-after-historic-outage-internal-memos-show-reuters-exclusive/"
+   },
+   {
+    "tickers": [
+     "PLTR"
+    ],
+    "impact": "good",
+    "date": "Nov 27, 2026",
+    "title": "Poland signs $300M, five-year deal with Palantir",
+    "summary": "Poland's defence ministry agreed to use Palantir's AI software to support army commanders' decisions in a contract worth about $300 million over five years. It adds another NATO military customer to Palantir's growing defence business.",
+    "source": "Reuters (via TradingView)",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N4780RK:0-poland-signs-contract-with-palantir-worth-300-mln-over-5-years/"
+   },
+   {
+    "tickers": [
+     "TSM"
+    ],
+    "impact": "good",
+    "date": "Nov 26, 2026",
+    "title": "TSMC breaks ground on fifth Arizona phase next week",
+    "summary": "President Trump will attend the Dec 4 groundbreaking for the fifth phase of TSMC's Arizona expansion, part of a US investment pledge now totaling $265 billion. Strong White House backing lowers TSMC's US policy risk as tariff talk heats up.",
+    "source": "AP (via BNN Bloomberg)",
+    "url": "https://www.bnnbloomberg.ca/business/international/2026/11/26/trump-heads-to-arizona-next-week-for-a-high-stakes-expansion-of-tsmcs-computer-chip-factories/"
+   }
+  ]
+ },
+ "index_value": 990.1086830068651,
+ "period_ret_pct": -0.9891316993134841,
+ "since": "Nov 6, 2026 close",
+ "history": [
+  {
+   "asof": "Nov 6, 2026 close",
+   "value": 1000.0,
+   "sectors": {
+    "Semiconductors: compute, IP and power chips": {
+     "count": 7,
+     "weight": 0.282421
+    },
+    "Data, AI and application software": {
+     "count": 2,
+     "weight": 0.043074
+    },
+    "Semiconductor equipment and EDA": {
+     "count": 6,
+     "weight": 0.125747
+    },
+    "AI networking, optics and servers": {
+     "count": 4,
+     "weight": 0.076256
+    },
+    "Data-center power, cooling and grid equipment": {
+     "count": 3,
+     "weight": 0.057683
+    },
+    "Space": {
+     "count": 2,
+     "weight": 0.067774
+    },
+    "Power generation and nuclear": {
+     "count": 1,
+     "weight": 0.018338
+    },
+    "Megacap platforms and enterprise cloud": {
+     "count": 4,
+     "weight": 0.307842
+    },
+    "Security software": {
+     "count": 1,
+     "weight": 0.020868
+    }
+   }
+  },
+  {
+   "asof": "Nov 30, 2026 close",
+   "value": 990.11,
+   "sectors": {
+    "Semiconductors: compute, IP and power chips": {
+     "count": 5,
+     "weight": 0.226057
+    },
+    "Data, AI and application software": {
+     "count": 3,
+     "weight": 0.06318
+    },
+    "AI networking, optics and servers": {
+     "count": 4,
+     "weight": 0.076369
+    },
+    "Semiconductor equipment and EDA": {
+     "count": 6,
+     "weight": 0.124241
+    },
+    "Data-center power, cooling and grid equipment": {
+     "count": 3,
+     "weight": 0.055418
+    },
+    "Security software": {
+     "count": 3,
+     "weight": 0.061328
+    },
+    "Megacap platforms and enterprise cloud": {
+     "count": 4,
+     "weight": 0.324109
+    },
+    "Space": {
+     "count": 1,
+     "weight": 0.051081
+    },
+    "Power generation and nuclear": {
+     "count": 1,
+     "weight": 0.018215
+    }
+   }
+  }
+ ],
+ "asof": "Nov 30, 2026 close",
+ "built": "2026-12-01",
+ "index_1m_pct": -4.803563215786748,
+ "top": [
+  {
+   "ticker": "TSM",
+   "name": "TSMC",
+   "category": "Foundry",
+   "period": "Q3'26",
+   "rev": "+41% (USD)",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+69%",
+   "opm": "58.7%",
+   "fcf": "n/d",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 0,
+    "nrr": 0
+   },
+   "why": "Score 869/1000. Strongest in profitability and cross-industry use; weakest in industry momentum. | Revenue rose +41% in USD, gross profit +69% and operating margin reached 58.7%. Q4 is guided at +58% YoY. It is the leading-edge foundry that every AI chip in this list depends on.",
+   "score": 869,
+   "score_parts": {
+    "growth": {
+     "pts": 110,
+     "max": 127,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 116,
+     "max": 116,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 143,
+     "max": 145,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 29,
+     "max": 35,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 59,
+     "max": 116,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 93,
+     "max": 145,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 87,
+     "max": 87,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 231,
+     "max": 231,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 1,
+   "tier": 1,
+   "rank": 1,
+   "w_mcap": 0.0649789671467089,
+   "w_fund": 0.0963459021476658,
+   "weight": 0.04915615024002111,
+   "mkt": {
+    "price": 365.37,
+    "mcap_b": 1768.22,
+    "chg_1m_pct": -10.04,
+    "chg_1y_pct": 26.01,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 155.16,
+    "ni_ttm_b": 79.31,
+    "book_b": 221.0,
+    "div_ttm_b": 21.58,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.057365957541205444,
+    "earnings": 0.077015059061063,
+    "book": 0.08515823054298198,
+    "dividends": 0.16584436144541276
+   }
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir",
+   "category": "AI platform",
+   "period": "Q3'26",
+   "rev": "+96%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+98%",
+   "opm": "47% / 62%",
+   "fcf": "$1.22B adj. (53%)",
+   "nrr": "n/d",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 847/1000. Strongest in growth and cash & balance sheet; weakest in forward signals. | Revenue rose +96% organically, US commercial +148%. GAAP operating margin was 47% and adjusted FCF margin 53%, and FY26 is guided to +91% ([Palantir 8-K](https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm)). Reliance on government revenue and the difficulty of sustaining this pace are the main risks.",
+   "score": 847,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 116,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 131,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 74,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 86,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 2,
+   "tier": 1,
+   "rank": 2,
+   "w_mcap": 0.014909862087542386,
+   "w_fund": 0.002658145720676195,
+   "weight": 0.02412159771043786,
+   "mkt": {
+    "price": 168.39,
+    "mcap_b": 405.73,
+    "chg_1m_pct": -8.54,
+    "chg_1y_pct": 1.58,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 7.29,
+    "ni_ttm_b": 3.67,
+    "book_b": 11.35,
+    "div_ttm_b": 0.0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.002695268306750372,
+    "earnings": 0.0035638036408284102,
+    "book": 0.004373510935125998,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "category": "GPU/AI compute",
+   "period": "FQ3'27 (Oct)",
+   "rev": "+103%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+107%",
+   "opm": "66.9%",
+   "fcf": "$43.8B (38%)",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 841/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +103% to a $361.8B TTM run with a 66.9% GAAP operating margin and $148.7B of TTM FCF. Huang resigned Nov 12 and was reinstated Nov 23 while an independent investigation continues, and Nvidia stopped licensed Hopper shipments to China ($2.4B in Q3); the Q4 outlook excludes China.",
+   "score": 841,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 134,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 131,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 53,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 91,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 209,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -40,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 3,
+   "tier": 1,
+   "rank": 3,
+   "w_mcap": 0.13522211920466526,
+   "w_fund": 0.16040063677613595,
+   "weight": 0.08427772626899929,
+   "mkt": {
+    "price": 152.55,
+    "mcap_b": 3679.69,
+    "chg_1m_pct": -25.45,
+    "chg_1y_pct": -15.38,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 361.81,
+    "ni_ttm_b": 226.26,
+    "book_b": 266.67,
+    "div_ttm_b": 24.12,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.13376886502954075,
+    "earnings": 0.21971286424355208,
+    "book": 0.10275631375066518,
+    "dividends": 0.18536450408078575
+   }
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "category": "Custom AI/networking",
+   "period": "FQ3'26 (Aug)",
+   "rev": "+86%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+91%",
+   "opm": "54% / 68%",
+   "fcf": "$13.7B",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 840/1000. Strongest in growth and cross-industry use; weakest in forward signals. Loses 17 points for AI boom risk. | Revenue rose +86% and AI semis +221%. FCF was $13.7B, 46% of revenue. VMware is already in the base, so the growth is effectively organic.",
+   "score": 840,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 156,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 120,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 53,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 55,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 209,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -17,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 4,
+   "tier": 1,
+   "rank": 4,
+   "w_mcap": 0.05685135962963657,
+   "w_fund": 0.050953410585414485,
+   "weight": 0.045092346481484955,
+   "mkt": {
+    "price": 324.3,
+    "mcap_b": 1547.05,
+    "chg_1m_pct": -0.55,
+    "chg_1y_pct": -18.43,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 89.1,
+    "ni_ttm_b": 38.27,
+    "book_b": 99.69,
+    "div_ttm_b": 12.4,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.03294216819361565,
+    "earnings": 0.037162606358175275,
+    "book": 0.03841368327072341,
+    "dividends": 0.09529518451914358
+   }
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "category": "AI ad-tech",
+   "period": "Q3'26",
+   "rev": "+55%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+58%",
+   "opm": "~78%",
+   "fcf": "$1.42B (65%)",
+   "nrr": "n/d",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 832/1000. Strongest in growth and profitability; weakest in forward signals. | Revenue rose +55% with a ~78% GAAP operating margin and $1.42B FCF (65%) ([AppLovin 8-K](https://www.sec.gov/Archives/edgar/data/0001751008/000175100826000068/exhibit991-3q26earningspre.htm)). Its financials are top-tier, but ad-tech is less clearly \"necessary\" in 15 years, and it depends on the Apple and Google platforms.",
+   "score": 832,
+   "score_parts": {
+    "growth": {
+     "pts": 166,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 110,
+     "max": 110,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 137,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 78,
+     "max": 110,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 58,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 66,
+     "max": 83,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 188,
+     "max": 221,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 5,
+   "tier": 1,
+   "rank": 5,
+   "w_mcap": 0.004978283629505747,
+   "w_fund": 0.002237550390045252,
+   "weight": 0.01915580848141954,
+   "mkt": {
+    "price": 408.9,
+    "mcap_b": 135.47,
+    "chg_1m_pct": 78.95,
+    "chg_1y_pct": -26.96,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 7.61,
+    "ni_ttm_b": 5.01,
+    "book_b": 3.3,
+    "div_ttm_b": 0.0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.0028135791240562866,
+    "earnings": 0.004865028948378838,
+    "book": 0.0012715934877458848,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "category": "DC Ethernet",
+   "period": "Q3'26",
+   "rev": "+58.5%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+56%",
+   "opm": "44.9%",
+   "fcf": "$5.0B TTM (42%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 807/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 5 points for AI boom risk. | Revenue rose +58.5% with no acquisitions, at a 44.9% GAAP operating margin and ~$3.8B of 9-month FCF ([Arista 8-K](https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm)). Concentration in a few large buyers is the flagged risk.",
+   "score": 807,
+   "score_parts": {
+    "growth": {
+     "pts": 134,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 129,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 131,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 60,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -5,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 6,
+   "tier": 1,
+   "rank": 6,
+   "w_mcap": 0.008455769271050953,
+   "w_fund": 0.003836809893105933,
+   "weight": 0.020894551302192144,
+   "mkt": {
+    "price": 182.13,
+    "mcap_b": 230.1,
+    "chg_1m_pct": 7.86,
+    "chg_1y_pct": 39.99,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 11.89,
+    "ni_ttm_b": 4.75,
+    "book_b": 16.45,
+    "div_ttm_b": 0.0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.004395986305522897,
+    "earnings": 0.004612552396167561,
+    "book": 0.006338700870733274,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML",
+   "category": "Lithography",
+   "period": "Q3'26",
+   "rev": "+55%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "~+73%",
+   "opm": "44.4%",
+   "fcf": "$24.4B TTM (~53%)",
+   "nrr": "n/a",
+   "section": "Semiconductor equipment and EDA",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 794/1000. Strongest in cash & balance sheet and durability & moat; weakest in forward signals. | Revenue rose +55% and gross margin widened to 57.5% from 51.6%. Management says supply stays short of demand through 2028. Its EUV monopoly makes it the most durable 15-year asset in semis.",
+   "score": 794,
+   "score_parts": {
+    "growth": {
+     "pts": 123,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 154,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 83,
+     "max": 83,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 66,
+     "max": 110,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 69,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 50,
+     "max": 83,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 221,
+     "max": 221,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 7,
+   "tier": 2,
+   "rank": 7,
+   "w_mcap": 0.01827820546600623,
+   "w_fund": 0.016052817030423473,
+   "weight": 0.025805769399669783,
+   "mkt": {
+    "price": 1316.13,
+    "mcap_b": 497.39,
+    "chg_1m_pct": -15.95,
+    "chg_1y_pct": 26.43,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 44.98,
+    "ni_ttm_b": 15.36,
+    "book_b": 25.14,
+    "div_ttm_b": 2.99,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.016630064257562648,
+    "earnings": 0.014915537853712364,
+    "book": 0.009687230388464104,
+    "dividends": 0.022978435621954785
+   }
+  },
+  {
+   "ticker": "VRT",
+   "name": "Vertiv",
+   "category": "Power/thermal",
+   "period": "Q3'26",
+   "rev": "+61%",
+   "organic": "+55%",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+63%",
+   "opm": "22.8% / 25.2%",
+   "fcf": "$3.15B TTM (24%)",
+   "nrr": "n/a",
+   "section": "Data-center power, cooling and grid equipment",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 783/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. Loses 8 points for AI boom risk. | Revenue rose +61% (+55% organic), organic orders more than doubled, GAAP operating margin was 22.8% and adjusted FCF $652M ([Vertiv 8-K](https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067707/q32026exhibit991vrt10282026.htm)). It has the most diversified customer base among the AI-hardware names.",
+   "score": 783,
+   "score_parts": {
+    "growth": {
+     "pts": 136,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 87,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 120,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 84,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 80,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -8,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 8,
+   "tier": 2,
+   "rank": 8,
+   "w_mcap": 0.0026568975154149664,
+   "w_fund": 0.002540516002229207,
+   "weight": 0.01799511542437415,
+   "mkt": {
+    "price": 187.74,
+    "mcap_b": 72.3,
+    "chg_1m_pct": -19.25,
+    "chg_1y_pct": 7.83,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 13.12,
+    "ni_ttm_b": 2.1,
+    "book_b": 5.5,
+    "div_ttm_b": 0.15,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.004850743509542507,
+    "earnings": 0.0020392336909372377,
+    "book": 0.0021193224795764748,
+    "dividends": 0.0011527643288606077
+   }
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "category": "Turbines/grid",
+   "period": "Q3'26",
+   "rev": "+27%",
+   "organic": "+18%",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "n/d (Power/Elec. seg. +60%/+63%)",
+   "opm": "n/d (adj. EBITDA 15.4%)",
+   "fcf": "$17.1B TTM (39%)",
+   "nrr": "n/a",
+   "section": "Data-center power, cooling and grid equipment",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 0,
+    "opm": 0,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 783/1000. Strongest in cash & balance sheet and cross-industry use; weakest in growth. | Revenue rose +27% (+18% organic) and orders +96% organic. Backlog is $197B and quarterly FCF $5.4B ([GE Vernova 8-K](https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm)). Customer deposits inflate that FCF, and wind still loses money.",
+   "score": 783,
+   "score_parts": {
+    "growth": {
+     "pts": 55,
+     "max": 154,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 0,
+     "of": 150,
+     "missing": true
+    },
+    "cash": {
+     "pts": 105,
+     "max": 105,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 36,
+     "max": 42,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 113,
+     "max": 140,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 132,
+     "max": 175,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 105,
+     "max": 105,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 238,
+     "max": 280,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 9,
+   "tier": 2,
+   "rank": 9,
+   "w_mcap": 0.007510237140046428,
+   "w_fund": 0.00880863925145126,
+   "weight": 0.02042178523668988,
+   "mkt": {
+    "price": 776.26,
+    "mcap_b": 204.37,
+    "chg_1m_pct": -9.51,
+    "chg_1y_pct": 30.4,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 44.04,
+    "ni_ttm_b": 10.37,
+    "book_b": 12.54,
+    "div_ttm_b": 0.527,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.016282526231726525,
+    "earnings": 0.010069930178580547,
+    "book": 0.004832055253434362,
+    "dividends": 0.004050045342063603
+   }
+  },
+  {
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "category": "Dep/etch",
+   "period": "FQ4'26 (Oct)",
+   "rev": "+53%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+61%",
+   "opm": "35.1%",
+   "fcf": "$6.2B TTM (18%)",
+   "nrr": "n/a",
+   "section": "Semiconductor equipment and EDA",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 780/1000. Strongest in cross-industry use and customers; weakest in industry momentum. | FQ4 revenue rose +53% to $10.41B with a 35.1% GAAP operating margin and $6.2B of FY26 FCF; FQ1 is guided to $11.1B. China fell to 25% of revenue. The proposed US MATCH Act on tool exports is a policy risk (the Dutch government rejected it Nov 18).",
+   "score": 780,
+   "score_parts": {
+    "growth": {
+     "pts": 102,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 133,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 110,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 62,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 90,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 10,
+   "tier": 2,
+   "rank": 10,
+   "w_mcap": 0.009671400942004301,
+   "w_fund": 0.01138056594014796,
+   "weight": 0.021502367137668815,
+   "mkt": {
+    "price": 331.63,
+    "mcap_b": 263.18,
+    "chg_1m_pct": -14.99,
+    "chg_1y_pct": 32.67,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 34.45,
+    "ni_ttm_b": 10.09,
+    "book_b": 26.11,
+    "div_ttm_b": 1.682,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.012736898925589893,
+    "earnings": 0.00979803235312225,
+    "book": 0.01006100180758941,
+    "dividends": 0.012926330674290283
+   }
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "category": "Endpoint/XDR",
+   "period": "FQ3'27 (Oct)",
+   "rev": "+28%",
+   "organic": "n/d (M&A $881M 9M)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+30%",
+   "opm": "\u22120.1% / 25.6%",
+   "fcf": "$0.47B (30%)",
+   "nrr": "n/d",
+   "section": "Security software",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 0,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 779/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth. | Revenue rose +28% to $1.58B with record net new ARR of $419M, and FY27 net new ARR guidance was raised. GAAP operating margin is still about breakeven. It agreed on Nov 23 to buy Zscaler for ~$43.9B in stock, which brings dilution and integration risk.",
+   "score": 779,
+   "score_parts": {
+    "growth": {
+     "pts": 80,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 99,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 130,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 67,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 120,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 11,
+   "tier": 2,
+   "rank": 11,
+   "w_mcap": 0.008909242512271156,
+   "w_fund": 0.0011281059599476482,
+   "weight": 0.021121287922802243,
+   "mkt": {
+    "price": 235.24,
+    "mcap_b": 242.44,
+    "chg_1m_pct": -6.07,
+    "chg_1y_pct": 85.64,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 5.75,
+    "ni_ttm_b": 0.0966,
+    "book_b": 5.95,
+    "div_ttm_b": 0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.0021258974984656566,
+    "earnings": 9.380474978311293e-05,
+    "book": 0.0022927215915418226,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "category": "Cloud/AI platform",
+   "period": "FQ1'27 (Sep)",
+   "rev": "+19%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+17%",
+   "opm": "49.7%",
+   "fcf": "$60.0B TTM (17%)",
+   "nrr": "n/d",
+   "section": "Megacap platforms and enterprise cloud",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 765/1000. Strongest in cross-industry use and durability & moat; weakest in industry momentum. | Revenue grew +19% on a very large base, with a 49.7% operating margin. Azure grew +48% and RPO reached $677B (+73%). Quarterly capex of $39.4B is the main watch item.",
+   "score": 765,
+   "score_parts": {
+    "growth": {
+     "pts": 91,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 127,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 109,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 47,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 76,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 209,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 12,
+   "tier": 2,
+   "rank": 12,
+   "w_mcap": 0.133028616954387,
+   "w_fund": 0.167940461695522,
+   "weight": 0.08318097514386016,
+   "mkt": {
+    "price": 487.2,
+    "mcap_b": 3620,
+    "chg_1m_pct": -6.65,
+    "chg_1y_pct": -1.0,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 346.45,
+    "ni_ttm_b": 142.63,
+    "book_b": 470.51,
+    "div_ttm_b": 29.13,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.12808994579885682,
+    "earnings": 0.13850281016113247,
+    "book": 0.18130225815736856,
+    "dividends": 0.22386683266473004
+   }
+  },
+  {
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "category": "Launch/Starlink/AI",
+   "period": "Q3'26",
+   "rev": "+161%",
+   "organic": "~+150% ex-Cursor",
+   "cust": "Starlink subs +13% QoQ",
+   "revcust": "ARPU $69/mo (+5% QoQ)",
+   "gp": "~+217%",
+   "opm": "~19%",
+   "fcf": "TTM \u2212$39.3B",
+   "nrr": "n/a",
+   "section": "Space",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 1,
+    "revcust": 1,
+    "gp": 1,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "why": "Score 759/1000. Strongest in cross-industry use and growth; weakest in cash & balance sheet. | Revenue rose +161% (~+150% excluding the Cursor acquisition), Starlink reached 13.6M subscribers with ARPU of $69, and operating margin was ~19%. Q3 capex of $19.6B vs $8.8B adj. EBITDA means deep burn, funded by $89.9B of cash and securities ([TeslaNorth](https://teslanorth.com/2026/10/20/spacex-q3-2026-results/)). This is a long-dated space bet.",
+   "score": 759,
+   "score_parts": {
+    "growth": {
+     "pts": 150,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 95,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 69,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 76,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 13,
+   "tier": 3,
+   "rank": 13,
+   "w_mcap": 0.06882944739104056,
+   "w_fund": 0.019990223769085658,
+   "weight": 0.05108139036218695,
+   "mkt": {
+    "price": 137.92,
+    "mcap_b": 1873,
+    "chg_1m_pct": 2.4,
+    "chg_1y_pct": null,
+    "chg_since_ipo_pct": 2.16,
+    "rev_ttm_b": 32.04,
+    "ni_ttm_b": -3.43,
+    "book_b": 176.77,
+    "div_ttm_b": 0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.011845870582754721,
+    "earnings": 0.0,
+    "book": 0.0681150244935879,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "category": "Platform security",
+   "period": "FQ1'27 (Oct)",
+   "rev": "+39%",
+   "organic": "n/d (CyberArk)",
+   "cust": "75k+ (no YoY)",
+   "revcust": "n/d",
+   "gp": "+28%",
+   "opm": "2.8% / 30.7%",
+   "fcf": "$1.84B (53%)",
+   "nrr": "n/d",
+   "section": "Security software",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 0,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 743,
+   "score_parts": {
+    "growth": {
+     "pts": 81,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 106,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 131,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 67,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 75,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 14,
+   "why": "Score 743/1000. Strongest in cash & balance sheet and cross-industry use; weakest in growth. | FQ1 revenue rose +39% to $3.45B (CyberArk included, so not all organic) and next-gen security ARR +66%, and FY27 guidance was raised. GAAP operating margin fell to 2.8% from 12.5% on deal amortization; FCF stays strong (~$4.3B TTM).",
+   "tier": 3,
+   "rank": 14,
+   "w_mcap": 0.012187552710752055,
+   "w_fund": 0.004023078572792565,
+   "weight": 0.022760443022042692,
+   "mkt": {
+    "price": 403.96,
+    "mcap_b": 331.65,
+    "chg_1m_pct": 10.41,
+    "chg_1y_pct": 112.5,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 12.45,
+    "ni_ttm_b": 0.455,
+    "book_b": 28.67,
+    "div_ttm_b": 0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.004603030235808248,
+    "earnings": 0.0004418339663697348,
+    "book": 0.01104745008899228,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA",
+   "category": "Process control",
+   "period": "FQ1'27 (Sep)",
+   "rev": "+29%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+30%",
+   "opm": "45.0%",
+   "fcf": "$1.34B",
+   "nrr": "n/a",
+   "section": "Semiconductor equipment and EDA",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 732/1000. Strongest in durability & moat and cash & balance sheet; weakest in forward signals. | Revenue rose +29% at a 45% GAAP operating margin, the highest in wafer-fab equipment, with TTM FCF of $4.0B. Next quarter is guided ~+14% sequentially ([KLA 8-K](https://www.sec.gov/Archives/edgar/data/0000319201/000031920126000032/exhibit991earningsrelease0.htm)).",
+   "score": 732,
+   "score_parts": {
+    "growth": {
+     "pts": 66,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 132,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 125,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 62,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 48,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 209,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 15,
+   "tier": 3,
+   "rank": 15,
+   "w_mcap": 0.0069895146256144765,
+   "w_fund": 0.005549810247059684,
+   "weight": 0.020161423979473906,
+   "mkt": {
+    "price": 145.97,
+    "mcap_b": 190.2,
+    "chg_1m_pct": -7.56,
+    "chg_1y_pct": 25.94,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 14.51,
+    "ni_ttm_b": 5.26,
+    "book_b": 6.52,
+    "div_ttm_b": 1.199,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.005364656122215075,
+    "earnings": 0.0051077948639666046,
+    "book": 0.00251236046669793,
+    "dividends": 0.009214429535359126
+   }
+  },
+  {
+   "ticker": "NVT",
+   "name": "nVent Electric",
+   "category": "Data center cooling/electrical",
+   "period": "Q3'26",
+   "rev": "+44%",
+   "organic": "+44%",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+38%",
+   "opm": "18.6% / adj 22.1%",
+   "fcf": "$0.27B (18%)",
+   "nrr": "n/a",
+   "section": "Data-center power, cooling and grid equipment",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 728/1000. Strongest in cross-industry use and customers; weakest in profitability. Loses 5 points for AI boom risk. | Sales rose +44% organically to $1.51B on data-center liquid cooling and power, with an 18.6% GAAP operating margin, and FY26 guidance was raised. Orders growth slowed to low double digits, and the $1.75B Maverick deal (closed Oct 1) adds acquired growth from Q4.",
+   "score": 728,
+   "score_parts": {
+    "growth": {
+     "pts": 116,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 83,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 95,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 84,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 102,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -5,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 16,
+   "tier": 3,
+   "rank": 16,
+   "w_mcap": 0.0006691853908119854,
+   "w_fund": 0.001311258467442731,
+   "weight": 0.017001259362072658,
+   "mkt": {
+    "price": 112.7,
+    "mcap_b": 18.21,
+    "chg_1m_pct": -10.5,
+    "chg_1y_pct": 5.1,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 5.29,
+    "ni_ttm_b": 0.68,
+    "book_b": 4.11,
+    "div_ttm_b": 0.136,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.001955825698588404,
+    "earnings": 0.0006603232903987246,
+    "book": 0.0015837118892835112,
+    "dividends": 0.0010451729915002845
+   }
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell",
+   "category": "AI servers/PCs",
+   "period": "FQ3'27 (Oct)",
+   "rev": "+103%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+107%",
+   "opm": "13.5% / adj 14.2%",
+   "fcf": "$11.5B TTM (6%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 723,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 77,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 86,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 95,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -19,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 17,
+   "why": "Score 723/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 19 points for AI boom risk. | Revenue rose +103% to $54.9B, AI server orders were $60.2B and AI backlog $132.3B, and the FY27 outlook was raised to $202B. Margins are thin (13.5% GAAP operating) and shareholders' equity is negative.",
+   "tier": 3,
+   "rank": 17,
+   "w_mcap": 0.007673031828750278,
+   "w_fund": 0.023397796749674855,
+   "weight": 0.020503182581041807,
+   "mkt": {
+    "price": 328.4,
+    "mcap_b": 208.8,
+    "chg_1m_pct": -22.6,
+    "chg_1y_pct": 158.09,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 179.13,
+    "ni_ttm_b": 15.5,
+    "book_b": -0.456,
+    "div_ttm_b": 1.602,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.06622817720002662,
+    "earnings": 0.015051486766441515,
+    "book": 0.0,
+    "dividends": 0.012311523032231292
+   }
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "category": "Cloud/AI/ads",
+   "period": "Q3'26",
+   "rev": "+25%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "~+25%",
+   "opm": "31.8%",
+   "fcf": "\u2212$9.1B (TTM +$19.7B)",
+   "nrr": "n/d",
+   "section": "Megacap platforms and enterprise cloud",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "why": "Score 720/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +25% with a 31.8% operating margin, and Cloud grew +103% at a 36% margin. AI capex pushed quarterly FCF to \u2212$9.1B (TTM still +$19.7B), the main watch item.",
+   "score": 720,
+   "score_parts": {
+    "growth": {
+     "pts": 108,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 108,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 86,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 47,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 57,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 209,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 18,
+   "tier": 3,
+   "rank": 18,
+   "w_mcap": 0.13330496369457953,
+   "w_fund": 0.18681031798968736,
+   "weight": 0.08331914851395643,
+   "mkt": {
+    "price": 295.16,
+    "mcap_b": 3627.52,
+    "chg_1m_pct": 5.47,
+    "chg_1y_pct": -7.75,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 471.1,
+    "ni_ttm_b": 235.69,
+    "book_b": 677.55,
+    "div_ttm_b": 10.815,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.17417570635255147,
+    "earnings": 0.22886999457952262,
+    "book": 0.2610812629158255,
+    "dividends": 0.08311430811084983
+   }
+  },
+  {
+   "ticker": "CEG",
+   "name": "Constellation",
+   "category": "Nuclear/gas IPP",
+   "period": "Q3'26",
+   "rev": "+45%",
+   "organic": "n/d (Calpine)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+72% (proxy)",
+   "opm": "26.1%",
+   "fcf": "n/d (9M $1.52B)",
+   "nrr": "n/a",
+   "section": "Power generation and nuclear",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 720/1000. Strongest in customers and durability & moat; weakest in industry momentum. | It signed 20-year PPAs with Google and Amazon and earned a 26.1% GAAP operating margin. Its +45% growth is mostly the Calpine acquisition, and 9-month OCF less capex was only $1.5B ([Constellation 8-K](https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm)).",
+   "score": 720,
+   "score_parts": {
+    "growth": {
+     "pts": 100,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 112,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 82,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 51,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 106,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 19,
+   "tier": 4,
+   "rank": 19,
+   "w_mcap": 0.003097141391413187,
+   "w_fund": 0.008564148353017947,
+   "weight": 0.01821523736237326,
+   "mkt": {
+    "price": 239.7,
+    "mcap_b": 84.28,
+    "chg_1m_pct": -8.64,
+    "chg_1y_pct": -32.95,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 34.25,
+    "ni_ttm_b": 4.37,
+    "book_b": 33.04,
+    "div_ttm_b": 0.601,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.012662954664773695,
+    "earnings": 0.004243548204474156,
+    "book": 0.012731348131855768,
+    "dividends": 0.004618742410968169
+   }
+  },
+  {
+   "ticker": "LRCX",
+   "name": "Lam Research",
+   "category": "Etch/dep",
+   "period": "FQ1'27 (Sep)",
+   "rev": "+54%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+60%",
+   "opm": "40.0%",
+   "fcf": "$3.24B",
+   "nrr": "n/a",
+   "section": "Semiconductor equipment and EDA",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 714/1000. Strongest in customers and durability & moat; weakest in forward signals. | Revenue rose +54% organically with a 40% GAAP operating margin and $3.24B quarterly FCF ([Lam 8-K](https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm)). China at 35% of revenue and memory-capex cyclicality are the discounts.",
+   "score": 714,
+   "score_parts": {
+    "growth": {
+     "pts": 114,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 124,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 99,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 62,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 47,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 20,
+   "tier": 4,
+   "rank": 20,
+   "w_mcap": 0.009092983695909811,
+   "w_fund": 0.008974746840243106,
+   "weight": 0.02121315851462157,
+   "mkt": {
+    "price": 198.08,
+    "mcap_b": 247.44,
+    "chg_1m_pct": -17.16,
+    "chg_1y_pct": 27.67,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 26.13,
+    "ni_ttm_b": 8.45,
+    "book_b": 13.91,
+    "div_ttm_b": 1.649,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.009660817675636106,
+    "earnings": 0.008205487946866503,
+    "book": 0.005359959216528866,
+    "dividends": 0.01267272252194095
+   }
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum",
+   "category": "Lasers/optics",
+   "period": "FQ1'27 (Sep)",
+   "rev": "+137%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+255%",
+   "opm": "28.5% / 42.3%",
+   "fcf": "$0.36B TTM (10%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 713,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 100,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 95,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 90,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -56,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 21,
+   "why": "Score 713/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 56 points for AI boom risk. | FQ1 revenue rose +137% to $1.26B with GAAP gross margin of 51% vs 34%. Marvell agreed Nov 2 to buy Lumentum in an all-stock deal (~$115B EV, expected to close 1H 2028). TTM net income is \u2212$6.6B because of a one-off ~$7.7B charge.",
+   "tier": 4,
+   "rank": 21,
+   "w_mcap": 0.0018352069421828966,
+   "w_fund": 0.0007859304980277421,
+   "weight": 0.017584270137758116,
+   "mkt": {
+    "price": 550.74,
+    "mcap_b": 49.94,
+    "chg_1m_pct": -34.49,
+    "chg_1y_pct": 136.66,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 3.74,
+    "ni_ttm_b": -6.58,
+    "book_b": 4.57,
+    "div_ttm_b": 0.0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.0013827576772628793,
+    "earnings": 0.0,
+    "book": 0.001760964314848089,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "category": "Optical networking",
+   "period": "FQ3'26 (Aug)",
+   "rev": "+37%",
+   "organic": "~same",
+   "cust": "n/d (2 cust. = 41.7%)",
+   "revcust": "n/d",
+   "gp": "+51%",
+   "opm": "18.0% / 22.5%",
+   "fcf": "$0.81B TTM (14%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 698,
+   "score_parts": {
+    "growth": {
+     "pts": 93,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 97,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 99,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 81,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 22,
+   "why": "Score 698/1000. Strongest in cross-industry use and customers; weakest in growth. | Revenue rose +37% with an 18.0% GAAP operating margin and ~$0.81B TTM FCF, and guidance was raised. Two customers make up about 42% of revenue.",
+   "tier": 4,
+   "rank": 22,
+   "w_mcap": 0.0014405308797270637,
+   "w_fund": 0.0010099779617773713,
+   "weight": 0.0173869321065302,
+   "mkt": {
+    "price": 276.41,
+    "mcap_b": 39.2,
+    "chg_1m_pct": -13.82,
+    "chg_1y_pct": 41.12,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 6.02,
+    "ni_ttm_b": 0.654,
+    "book_b": 3.06,
+    "div_ttm_b": 0.0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.0022257222505675223,
+    "earnings": 0.0006350756351775969,
+    "book": 0.001179113961364366,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "SHOP",
+   "name": "Shopify",
+   "category": "Commerce platform",
+   "period": "Q3'26",
+   "rev": "+32%",
+   "organic": "~same",
+   "cust": "n/d (MRR +19%)",
+   "revcust": "n/d",
+   "gp": "+28%",
+   "opm": "15.2%",
+   "fcf": "~$2.66B TTM (19%)",
+   "nrr": "n/d",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 698/1000. Strongest in cross-industry use and durability & moat; weakest in profitability. | Revenue rose +32% and GMV +29%, with a 15.2% GAAP operating margin and a ~19% TTM FCF margin. Q4 is guided to low-30s% growth. It opened checkout to AI shopping agents, a bet on agentic commerce.",
+   "score": 698,
+   "score_parts": {
+    "growth": {
+     "pts": 106,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 81,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 62,
+     "max": 83,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 78,
+     "max": 110,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 71,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 83,
+     "max": 83,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 188,
+     "max": 221,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 23,
+   "tier": 4,
+   "rank": 23,
+   "w_mcap": 0.006470629523018912,
+   "w_fund": 0.003054976496823395,
+   "weight": 0.019901981428176122,
+   "mkt": {
+    "price": 136.86,
+    "mcap_b": 176.08,
+    "chg_1m_pct": -13.1,
+    "chg_1y_pct": -20.02,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 14.17,
+    "ni_ttm_b": 2.13,
+    "book_b": 12.749,
+    "div_ttm_b": 0.0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.00523895087882754,
+    "earnings": 0.0020683656008077694,
+    "book": 0.004912589507658269,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "ZS",
+   "name": "Zscaler",
+   "category": "Zero Trust",
+   "period": "FQ1'27 (Oct)",
+   "rev": "+20%",
+   "organic": "~same (Red Canary lapped)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+21%",
+   "opm": "\u22123.5% / 24.3%",
+   "fcf": "$0.42B (44%)",
+   "nrr": "n/d",
+   "section": "Security software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 696,
+   "score_parts": {
+    "growth": {
+     "pts": 71,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 97,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 117,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 67,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 91,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 24,
+   "why": "Score 696/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth. | Revenue rose +20%, ARR +21% to $3.88B and RPO +23%. It agreed Nov 23 to be acquired by CrowdStrike for ~$43.9B in stock and withdrew guidance; once the deal closes ZS will leave the list and the index.",
+   "tier": 4,
+   "rank": 24,
+   "w_mcap": 0.0015606976138267446,
+   "w_fund": 0.0005931990678773526,
+   "weight": 0.01744701547358004,
+   "mkt": {
+    "price": 260.46,
+    "mcap_b": 42.47,
+    "chg_1m_pct": 9.52,
+    "chg_1y_pct": 3.56,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 3.51,
+    "ni_ttm_b": -0.079,
+    "book_b": 2.79,
+    "div_ttm_b": 0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.001297721777324253,
+    "earnings": 0.0,
+    "book": 0.0010750744941851573,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "MPWR",
+   "name": "Monolithic Power",
+   "category": "Power ICs",
+   "period": "Q3'26",
+   "rev": "+63%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+64%",
+   "opm": "29.7% / 38.6%",
+   "fcf": "$0.61B TTM (16%)",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 693/1000. Strongest in cross-industry use and customers; weakest in forward signals. Loses 6 points for AI boom risk. | Revenue rose +63% organically, gross profit +64% and Enterprise Data +165%, at a 29.7% GAAP operating margin ([MPS 8-K](https://www.sec.gov/Archives/edgar/data/0001280452/000162828026068202/mpwr-20260930xexx991.htm)). FCF was not disclosed, and revenue is concentrated in AI-GPU power.",
+   "score": 693,
+   "score_parts": {
+    "growth": {
+     "pts": 128,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 104,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 107,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 53,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 55,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -6,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 25,
+   "tier": 5,
+   "rank": 25,
+   "w_mcap": 0.002358134350818512,
+   "w_fund": 0.0016710976888231835,
+   "weight": 0.017845733842075922,
+   "mkt": {
+    "price": 1315.85,
+    "mcap_b": 64.17,
+    "chg_1m_pct": 8.6,
+    "chg_1y_pct": 41.77,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 3.74,
+    "ni_ttm_b": 0.893,
+    "book_b": 3.73,
+    "div_ttm_b": 0.39,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.0013827576772628793,
+    "earnings": 0.0008671598504795014,
+    "book": 0.0014372859725127727,
+    "dividends": 0.0029971872550375806
+   }
+  },
+  {
+   "ticker": "TER",
+   "name": "Teradyne",
+   "category": "Test + robotics",
+   "period": "Q3'26",
+   "rev": "+70%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+72%",
+   "opm": "30.8%",
+   "fcf": "$0.23B",
+   "nrr": "n/a",
+   "section": "Semiconductor equipment and EDA",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 693,
+   "score_parts": {
+    "growth": {
+     "pts": 113,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 119,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 114,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 62,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 54,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -5,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 26,
+   "why": "Score 693/1000. Strongest in customers and cash & balance sheet; weakest in forward signals. Loses 5 points for AI boom risk. | Revenue rose +70% to $1.31B on memory and AI test demand, with a 30.8% GAAP operating margin, and robotics turned profitable. Q4 is guided roughly flat sequentially.",
+   "tier": 5,
+   "rank": 26,
+   "w_mcap": 0.0013574798647223909,
+   "w_fund": 0.0013106489403806524,
+   "weight": 0.017345406599027863,
+   "mkt": {
+    "price": 236.6,
+    "mcap_b": 36.94,
+    "chg_1m_pct": -13.77,
+    "chg_1y_pct": 30.08,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 5.0,
+    "ni_ttm_b": 1.37,
+    "book_b": 3.74,
+    "div_ttm_b": 0.081,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.0018486065204049188,
+    "earnings": 0.0013303572174209598,
+    "book": 0.001441139286112003,
+    "dividends": 0.0006224927375847283
+   }
+  },
+  {
+   "ticker": "CDNS",
+   "name": "Cadence",
+   "category": "EDA/IP",
+   "period": "Q3'26",
+   "rev": "+22%",
+   "organic": "n/d (some M&A)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+21%",
+   "opm": "26.2% / 44.1%",
+   "fcf": "n/d (9M $1.25B)",
+   "nrr": "n/a",
+   "section": "Semiconductor equipment and EDA",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 693/1000. Strongest in cross-industry use and durability & moat; weakest in growth. | Revenue rose +22% with an 85.6% gross margin and 26.2% GAAP operating margin, and backlog reached a record $8.2B ([Cadence 8-K](https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm)). It is one half of the EDA duopoly. $2.14B of 2026 acquisitions blur the organic rate.",
+   "score": 693,
+   "score_parts": {
+    "growth": {
+     "pts": 50,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 86,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 94,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 62,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 86,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 209,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 27,
+   "tier": 5,
+   "rank": 27,
+   "w_mcap": 0.003094569014842245,
+   "w_fund": 0.0015643848010827772,
+   "weight": 0.01821395117408779,
+   "mkt": {
+    "price": 306.92,
+    "mcap_b": 84.21,
+    "chg_1m_pct": -6.4,
+    "chg_1y_pct": -1.58,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 6.13,
+    "ni_ttm_b": 1.38,
+    "book_b": 6.88,
+    "div_ttm_b": 0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.0022663915940164306,
+    "earnings": 0.0013400678540444703,
+    "book": 0.002651079756270208,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "category": "AI/ads",
+   "period": "Q3'26",
+   "rev": "+26%",
+   "organic": "~same",
+   "cust": "DAP +3%",
+   "revcust": "price/ad +14%",
+   "gp": "n/d",
+   "opm": "20% (35% ex-legal)",
+   "fcf": "\u2212$2.1B Q3 (TTM +$28.6B)",
+   "nrr": "n/a",
+   "section": "Megacap platforms and enterprise cloud",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 1,
+    "revcust": 1,
+    "gp": 0,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "why": "Score 691/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +26%, with a 35% operating margin excluding a $9.9B legal charge (20% reported). Quarterly capex of $34.9B drove FCF to \u2212$2.1B.",
+   "score": 691,
+   "score_parts": {
+    "growth": {
+     "pts": 90,
+     "max": 120,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 112,
+     "max": 164,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 103,
+     "max": 137,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 49,
+     "max": 109,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 42,
+     "max": 137,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 82,
+     "max": 82,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 186,
+     "max": 219,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 28,
+   "tier": 5,
+   "rank": 28,
+   "w_mcap": 0.059532143498924564,
+   "w_fund": 0.07717678198220401,
+   "weight": 0.04643273841612895,
+   "mkt": {
+    "price": 633.47,
+    "mcap_b": 1620.0,
+    "chg_1m_pct": 3.0,
+    "chg_1y_pct": -2.23,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 241.61,
+    "ni_ttm_b": 75.25,
+    "book_b": 272.39,
+    "div_ttm_b": 5.38,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.08932836427900649,
+    "earnings": 0.07307254059191767,
+    "book": 0.10496040912942471,
+    "dividends": 0.04134581392846713
+   }
+  },
+  {
+   "ticker": "AMD",
+   "name": "AMD",
+   "category": "CPU/GPU",
+   "period": "Q3'26",
+   "rev": "+45%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+51%",
+   "opm": "21% / 29%",
+   "fcf": "$0.55B",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 686/1000. Strongest in cross-industry use and customers; weakest in forward signals. | Revenue rose +45%, data center +97%, and Q4 is guided at +66%. FCF was only $554M because of inventory build, and GAAP operating margin was 21%.",
+   "score": 686,
+   "score_parts": {
+    "growth": {
+     "pts": 128,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 83,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 106,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 53,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 65,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 29,
+   "tier": 5,
+   "rank": 29,
+   "w_mcap": 0.026037595651066673,
+   "w_fund": 0.01263811321742217,
+   "weight": 0.029685464492200005,
+   "mkt": {
+    "price": 427.78,
+    "mcap_b": 708.54,
+    "chg_1m_pct": -15.26,
+    "chg_1y_pct": 96.65,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 45.44,
+    "ni_ttm_b": 7.62,
+    "book_b": 68.39,
+    "div_ttm_b": 0,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.016800136057439904,
+    "earnings": 0.007399505107115119,
+    "book": 0.026352811705133657,
+    "dividends": 0.0
+   }
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "category": "Devices/services",
+   "period": "FQ4'26 (Sep)",
+   "rev": "+12%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+13%",
+   "opm": "31.1%",
+   "fcf": "$136.1B FY26 (28%)",
+   "nrr": "n/a",
+   "section": "Megacap platforms and enterprise cloud",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 682,
+   "score_parts": {
+    "growth": {
+     "pts": 65,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 107,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 127,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 47,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 54,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 31,
+   "why": "Score 682/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals. | FQ4 revenue rose +12% to $114.5B (Mac +24%) with a 31.1% operating margin and $136B of FY26 FCF. John Ternus became CEO with Tim Cook as executive chairman. It is the weakest member, one point below Everpure.",
+   "tier": 5,
+   "rank": 30,
+   "w_mcap": 0.18901823043275828,
+   "w_fund": 0.11728994696381237,
+   "weight": 0.1111757818830458,
+   "mkt": {
+    "price": 354.0,
+    "mcap_b": 5143.6,
+    "chg_1m_pct": 2.72,
+    "chg_1y_pct": 27.54,
+    "chg_since_ipo_pct": null,
+    "rev_ttm_b": 478.83,
+    "ni_ttm_b": 132.18,
+    "book_b": 112.09,
+    "div_ttm_b": 15.69,
+    "price_date": "2026-11-30"
+   },
+   "w_parts": {
+    "sales": 0.17703365203309746,
+    "earnings": 0.12835519488956385,
+    "book": 0.04319179213376856,
+    "dividends": 0.12057914879881958
+   }
+  }
+ ],
+ "others": [
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "category": "Cloud/e-com",
+   "period": "Q3'26",
+   "rev": "+12%",
+   "organic": "~+16% ex-Prime Day",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+17%",
+   "opm": "13.9%",
+   "fcf": "TTM \u2212$42.4B",
+   "nrr": "n/d",
+   "section": "Megacap platforms and enterprise cloud",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "why": "Score 673/1000. Strongest in cross-industry use and durability & moat; weakest in industry momentum. | AWS grew +39% and backlog is $578B. A 13.9% operating margin and TTM FCF of \u2212$42.4B hold it in the middle.",
+   "score": 673,
+   "score_parts": {
+    "growth": {
+     "pts": 88,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 79,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 75,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 47,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 70,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 209,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 35
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "category": "Cloud/AI infra",
+   "period": "FQ1'27 (Aug)",
+   "rev": "+30%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+15%",
+   "opm": "35%",
+   "fcf": "\u2212$5.4B Q (TTM \u2212$28.7B)",
+   "nrr": "n/d",
+   "section": "Megacap platforms and enterprise cloud",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 651,
+   "score_parts": {
+    "growth": {
+     "pts": 68,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 110,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 56,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 47,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 102,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 47,
+   "why": "Score 651/1000. Strongest in customers and durability & moat; weakest in cash & balance sheet."
+  },
+  {
+   "ticker": "IBM",
+   "name": "IBM",
+   "category": "Hybrid cloud/software",
+   "period": "Q3'26",
+   "rev": "+5% (+6% cc)",
+   "organic": "n/d (M&A $11.4B YTD)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+3%",
+   "opm": "14.6% pretax / 19.3%",
+   "fcf": "$3.0B (TTM ~$14.7B)",
+   "nrr": "n/d",
+   "section": "Megacap platforms and enterprise cloud",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 568,
+   "score_parts": {
+    "growth": {
+     "pts": 16,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 76,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 94,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 47,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 82,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 77,
+   "why": "Score 568/1000. Strongest in cross-industry use and customers; weakest in growth."
+  },
+  {
+   "ticker": "ARM",
+   "name": "Arm Holdings",
+   "category": "CPU IP",
+   "period": "FQ2'27 (Sep)",
+   "rev": "+27%",
+   "organic": "~same",
+   "cust": "chips shipped >10B (+1.5B)",
+   "revcust": "n/d",
+   "gp": "n/d",
+   "opm": "~14% / ~44%",
+   "fcf": "n/d",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 0,
+    "opm": 1,
+    "fcf": 0,
+    "nrr": 0
+   },
+   "why": "Score 667/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals. | Revenue rose +27% and data-center royalties doubled. Arm holds more than 50% of top-hyperscaler server CPUs ([Arm newsroom](https://newsroom.arm.com/news/arm-q2-fye27-results)). GAAP margin is ~14%, FCF was not disclosed, and its move into its own silicon risks conflict with licensees.",
+   "score": 667,
+   "score_parts": {
+    "growth": {
+     "pts": 61,
+     "max": 127,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 52,
+     "max": 116,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 129,
+     "max": 145,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 29,
+     "max": 35,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 59,
+     "max": 116,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 53,
+     "max": 145,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 87,
+     "max": 87,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 197,
+     "max": 231,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 41
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell",
+   "category": "Custom ASIC/optics",
+   "period": "FQ2'27 (Jul)",
+   "rev": "+37%",
+   "organic": "n/d (M&A/divest.)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+44%",
+   "opm": "16.8% / 36.6%",
+   "fcf": "$0.48B",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 644,
+   "score_parts": {
+    "growth": {
+     "pts": 93,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 43,
+     "max": 110,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 113,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 56,
+     "max": 110,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 72,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 83,
+     "max": 83,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 155,
+     "max": 221,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 51,
+   "why": "Score 644/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel",
+   "category": "IDM/foundry",
+   "period": "Q3'26",
+   "rev": "+21%",
+   "organic": "n/d (higher ex-Altera)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+36%",
+   "opm": "15.3% / 19.6%",
+   "fcf": "$1.64B adj.",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 543,
+   "score_parts": {
+    "growth": {
+     "pts": 65,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 30,
+     "max": 110,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 94,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 56,
+     "max": 110,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 64,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 83,
+     "max": 83,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 122,
+     "max": 221,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 80,
+   "why": "Score 543/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "ON",
+   "name": "onsemi",
+   "category": "Power/SiC",
+   "period": "Q3'26",
+   "rev": "+11%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+21%",
+   "opm": "22.0% / 23.2%",
+   "fcf": "$0.49B",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 575,
+   "score_parts": {
+    "growth": {
+     "pts": 19,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 90,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 123,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 53,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 54,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 73,
+   "why": "Score 575/1000. Strongest in cash & balance sheet and customers; weakest in growth."
+  },
+  {
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "category": "Mobile/edge SoCs",
+   "period": "FQ4'26 (Sep)",
+   "rev": "\u22128%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "\u221216%",
+   "opm": "13.1%",
+   "fcf": "$8.65B FY (20%)",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": -1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": -1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 508/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth.",
+   "score": 508,
+   "score_parts": {
+    "growth": {
+     "pts": 2,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 54,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 109,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 22,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 53,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 42,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 88
+  },
+  {
+   "ticker": "RMBS",
+   "name": "Rambus",
+   "category": "Memory interface chips",
+   "period": "Q3'26",
+   "rev": "+22%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+20%",
+   "opm": "38.3%",
+   "fcf": "$0.31B TTM (39%)",
+   "nrr": "n/a",
+   "section": "Semiconductors: compute, IP and power chips",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 661/1000. Strongest in cash & balance sheet and cross-industry use; weakest in growth.",
+   "score": 661,
+   "score_parts": {
+    "growth": {
+     "pts": 59,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 118,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 131,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 21,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 53,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 54,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 45
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron",
+   "category": "DRAM/HBM",
+   "period": "FQ4'26 (Sep)",
+   "rev": "+379%",
+   "organic": "~same",
+   "cust": "n/a",
+   "revcust": "n/d",
+   "gp": "+832%",
+   "opm": "80.7%",
+   "fcf": "$33.2B adj.",
+   "nrr": "n/a",
+   "section": "Memory and storage",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 672/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 80 points for AI boom risk. | It generated $33.2B of FCF in one quarter and is the only scaled US-headquartered HBM maker. Its 86.8% gross margin is historically unprecedented for memory, so the rank reflects an explicit peak-cycle penalty (Micron 8-K).",
+   "score": 672,
+   "score_parts": {
+    "growth": {
+     "pts": 102,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 102,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 131,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 49,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -80,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 39
+  },
+  {
+   "ticker": "SKHY",
+   "name": "SK Hynix",
+   "category": "DRAM/HBM",
+   "period": "Q3'26",
+   "rev": "+328% (KRW)",
+   "organic": "~same",
+   "cust": "n/a",
+   "revcust": "n/d",
+   "gp": "n/d",
+   "opm": "~80%",
+   "fcf": "n/d (cash +\u20a926.5T QoQ)",
+   "nrr": "n/a",
+   "section": "Memory and storage",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 0,
+    "opm": 1,
+    "fcf": 0,
+    "nrr": 0
+   },
+   "score": 667,
+   "score_parts": {
+    "growth": {
+     "pts": 85,
+     "max": 131,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 115,
+     "max": 179,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 60,
+     "max": 60,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 30,
+     "max": 36,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 97,
+     "max": 119,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 69,
+     "max": 149,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 89,
+     "max": 89,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 202,
+     "max": 238,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -80,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 42,
+   "why": "Score 667/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 80 points for AI boom risk."
+  },
+  {
+   "ticker": "SNDK",
+   "name": "SanDisk",
+   "category": "NAND/SSD",
+   "period": "FQ1'27 (Oct)",
+   "rev": "+378%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+1,265%",
+   "opm": "79.6%",
+   "fcf": "$6.3B (57%)",
+   "nrr": "n/a",
+   "section": "Memory and storage",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 617,
+   "score_parts": {
+    "growth": {
+     "pts": 102,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 102,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 131,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 56,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 47,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -80,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 61,
+   "why": "Score 617/1000. Strongest in cash & balance sheet and customers; weakest in forward signals. Loses 80 points for AI boom risk."
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure (ex-Pure Storage)",
+   "category": "Flash storage",
+   "period": "FQ3'27 (Oct)",
+   "rev": "+51%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+42%",
+   "opm": "10.3% / 23.6%",
+   "fcf": "$0.26B (18%)",
+   "nrr": "n/d (sub. ARR +20%)",
+   "section": "Memory and storage",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 683,
+   "score_parts": {
+    "growth": {
+     "pts": 93,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 95,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 91,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 83,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 30,
+   "why": "Score 683/1000. Strongest in customers and industry momentum; weakest in growth."
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "category": "EDA/IP/simulation",
+   "period": "FQ3'26 (Jul)",
+   "rev": "+42%",
+   "organic": "n/d (mostly Ansys; IP +11%)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+32%",
+   "opm": "14.4% / 41.6%",
+   "fcf": "n/d (9M $2.14B)",
+   "nrr": "n/a",
+   "section": "Semiconductor equipment and EDA",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 663,
+   "score_parts": {
+    "growth": {
+     "pts": 46,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 85,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 82,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 62,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 74,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 209,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 44,
+   "why": "Score 663/1000. Strongest in cross-industry use and durability & moat; weakest in growth."
+  },
+  {
+   "ticker": "ALAB",
+   "name": "Astera Labs",
+   "category": "AI connectivity silicon",
+   "period": "Q3'26",
+   "rev": "+154%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+141%",
+   "opm": "30.6% / 44.7%",
+   "fcf": "$0.34B TTM (22%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 574,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 47,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 116,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 54,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 31,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -80,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 74,
+   "why": "Score 574/1000. Strongest in growth and cash & balance sheet; weakest in profitability. Loses 80 points for AI boom risk."
+  },
+  {
+   "ticker": "CRDO",
+   "name": "Credo",
+   "category": "AECs/SerDes",
+   "period": "FQ1'27 (Aug)",
+   "rev": "+115%",
+   "organic": "n/d (large acq.)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+106%",
+   "opm": "25.2% / 48.2%",
+   "fcf": "$0.44B TTM (28%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 576,
+   "score_parts": {
+    "growth": {
+     "pts": 151,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 58,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 79,
+     "max": 83,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 80,
+     "max": 110,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 57,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 50,
+     "max": 83,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 155,
+     "max": 221,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -80,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 72,
+   "why": "Score 576/1000. Strongest in cash & balance sheet and growth; weakest in profitability. Loses 80 points for AI boom risk."
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent",
+   "category": "Optical transceivers",
+   "period": "FQ1'27 (Sep)",
+   "rev": "+50%",
+   "organic": "+56% pro forma",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+60%",
+   "opm": "15.9% / 23.2%",
+   "fcf": "\u2212$1.83B TTM (\u221223%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 619,
+   "score_parts": {
+    "growth": {
+     "pts": 101,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 65,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 52,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 74,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 60,
+   "why": "Score 619/1000. Strongest in cross-industry use and customers; weakest in cash & balance sheet."
+  },
+  {
+   "ticker": "CBRS",
+   "name": "Cerebras",
+   "category": "Wafer-scale AI compute",
+   "period": "Q3'26 (Sep)",
+   "rev": "+55% (core +70%)",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "\u221224%",
+   "opm": "\u2212106% / core \u221214%",
+   "fcf": "\u2212$1.39B TTM",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": -1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 456,
+   "score_parts": {
+    "growth": {
+     "pts": 115,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 52,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 89,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -80,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 94,
+   "why": "Score 456/1000. Strongest in customers and cross-industry use; weakest in profitability. Loses 80 points for AI boom risk."
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Super Micro",
+   "category": "AI servers",
+   "period": "FQ1'27 (Sep)",
+   "rev": "+298%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+444%",
+   "opm": "10.4%",
+   "fcf": "\u2212$6.50B TTM (\u221212%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 521,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 83,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 34,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 48,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -80,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 86,
+   "why": "Score 521/1000. Strongest in growth and customers; weakest in cash & balance sheet. Loses 80 points for AI boom risk."
+  },
+  {
+   "ticker": "CLS",
+   "name": "Celestica",
+   "category": "EMS/ODM",
+   "period": "Q3'26",
+   "rev": "+83%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+54%",
+   "opm": "7.9% / 8.5%",
+   "fcf": "$0.55B TTM (3%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 673,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 51,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 84,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 74,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -20,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 36,
+   "why": "Score 673/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 20 points for AI boom risk."
+  },
+  {
+   "ticker": "FN",
+   "name": "Fabrinet",
+   "category": "Optical manufacturing",
+   "period": "FQ1'27 (Sep)",
+   "rev": "+51%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+49%",
+   "opm": "9.9%",
+   "fcf": "\u2212$0.14B (TTM \u2212$0.19B)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 0,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "why": "Score 630/1000. Strongest in cross-industry use and growth; weakest in forward signals. Loses 12 points for AI boom risk.",
+   "score": 630,
+   "score_parts": {
+    "growth": {
+     "pts": 127,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 66,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 76,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 24,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 48,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -12,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 57
+  },
+  {
+   "ticker": "GLW",
+   "name": "Corning",
+   "category": "Optical fiber/glass",
+   "period": "Q3'26",
+   "rev": "+18%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+19%",
+   "opm": "18.8% / core 22.7%",
+   "fcf": "$0.66B adj. (14%)",
+   "nrr": "n/a",
+   "section": "AI networking, optics and servers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 639/1000. Strongest in cross-industry use and customers; weakest in growth.",
+   "score": 639,
+   "score_parts": {
+    "growth": {
+     "pts": 46,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 86,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 100,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 75,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 79,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 52
+  },
+  {
+   "ticker": "ETN",
+   "name": "Eaton",
+   "category": "Electrical/power",
+   "period": "Q3'26",
+   "rev": "+28%",
+   "organic": "+19%",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+16%",
+   "opm": "17.5% EBIT (pretax 15.3%; seg. 25.3%)",
+   "fcf": "$3.80B TTM (12%)",
+   "nrr": "n/a",
+   "section": "Data-center power, cooling and grid equipment",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 650/1000. Strongest in cross-industry use and customers; weakest in growth. | Revenue rose +28% (+19% organic), segment margin hit a record 25.3% and FCF was $1.03B. The Boyd Thermal acquisition cut gross margin to 34.7% from 38.3% ([Eaton 8-K](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)).",
+   "score": 650,
+   "score_parts": {
+    "growth": {
+     "pts": 55,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 72,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 83,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 84,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 72,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 48
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "category": "Fuel cells",
+   "period": "Q3'26",
+   "rev": "+138%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+175%",
+   "opm": "18.2% / 23.1%",
+   "fcf": "$0.44B TTM (11%); Q3 \u2212$0.18B",
+   "nrr": "n/a",
+   "section": "Data-center power, cooling and grid equipment",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 0,
+    "nrr": 0
+   },
+   "score": 674,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 94,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 98,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 84,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 74,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -54,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 32,
+   "why": "Score 674/1000. Strongest in growth and cross-industry use; weakest in durability & moat. Loses 54 points for AI boom risk."
+  },
+  {
+   "ticker": "CRWV",
+   "name": "CoreWeave",
+   "category": "Neocloud",
+   "period": "Q3'26 (Sep)",
+   "rev": "+168%",
+   "organic": "~same",
+   "cust": "n/d (top cust. 30%)",
+   "revcust": "n/d",
+   "gp": "+149%",
+   "opm": "5.7%",
+   "fcf": "\u2212$20.4B TTM (\u2212207%)",
+   "nrr": "n/a",
+   "section": "Neoclouds and data centers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 501,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 60,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 3,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 16,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 86,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 81,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -80,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 90,
+   "why": "Score 501/1000. Strongest in growth and industry momentum; weakest in cash & balance sheet. Loses 80 points for AI boom risk."
+  },
+  {
+   "ticker": "NBIS",
+   "name": "Nebius",
+   "category": "Neocloud",
+   "period": "Q3'26 (Sep)",
+   "rev": "+571% (incl. ~$325M one-off)",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+638%",
+   "opm": "5.1%",
+   "fcf": "\u2212$12.4B TTM",
+   "nrr": "n/a",
+   "section": "Neoclouds and data centers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 0,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 448,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 8,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 86,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 56,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -80,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 95,
+   "why": "Score 448/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 80 points for AI boom risk."
+  },
+  {
+   "ticker": "IREN",
+   "name": "IREN",
+   "category": "Neocloud",
+   "period": "FQ1'27 (Sep)",
+   "rev": "\u22125% YoY (+66% QoQ)",
+   "organic": "~same",
+   "cust": "15 AI-cloud cust.",
+   "revcust": "~$13.3M/qtr",
+   "gp": "n/d",
+   "opm": "\u221281.6%",
+   "fcf": "\u2212$6.39B TTM",
+   "nrr": "n/a",
+   "section": "Neoclouds and data centers",
+   "signs": {
+    "rev": -1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 0,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 420,
+   "score_parts": {
+    "growth": {
+     "pts": 114,
+     "max": 120,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 164,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 8,
+     "max": 137,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 90,
+     "max": 109,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 59,
+     "max": 137,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 66,
+     "max": 82,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 92,
+     "max": 219,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -36,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 99,
+   "why": "Score 420/1000. Strongest in growth and customers; weakest in profitability. Loses 36 points for AI boom risk."
+  },
+  {
+   "ticker": "EQIX",
+   "name": "Equinix",
+   "category": "DC REIT",
+   "period": "Q3'26",
+   "rev": "+11%",
+   "organic": "+12% cc",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+12%",
+   "opm": "~23.3%",
+   "fcf": "~\u2212$2.3B TTM",
+   "nrr": "n/a",
+   "section": "Neoclouds and data centers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 630,
+   "score_parts": {
+    "growth": {
+     "pts": 35,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 91,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 60,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 86,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 74,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 58,
+   "why": "Score 630/1000. Strongest in cross-industry use and customers; weakest in growth."
+  },
+  {
+   "ticker": "CORZ",
+   "name": "Core Scientific",
+   "category": "AI DC colocation",
+   "period": "Q3'26",
+   "rev": "+187%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "n/m (~32x)",
+   "opm": "31.1%",
+   "fcf": "\u2212$1.32B TTM (capex build)",
+   "nrr": "n/a",
+   "section": "Neoclouds and data centers",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "why": "Score 482/1000. Strongest in customers and industry momentum; weakest in cash & balance sheet. Loses 16 points for AI boom risk.",
+   "score": 482,
+   "score_parts": {
+    "growth": {
+     "pts": 122,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 72,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 8,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 86,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 48,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 47,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 88,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -16,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 92
+  },
+  {
+   "ticker": "IONQ",
+   "name": "IonQ",
+   "category": "Trapped ion + foundry",
+   "period": "Q3'26",
+   "rev": "+336%",
+   "organic": "not organic (SkyWater 48%)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "~+104%",
+   "opm": "\u2212249%",
+   "fcf": "n/d (9M \u2212$605M)",
+   "nrr": "n/a",
+   "section": "Quantum computing",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "why": "Score 604/1000. Strongest in cross-industry use and customers; weakest in profitability. | This is the quantum bet. Platform revenue rose +127%, RPO is $1.2B and pro forma cash is $3.7B (~7-year runway). But 48% of revenue is the acquired SkyWater foundry, and adj. EBITDA was \u2212$133.6M (IonQ release).",
+   "score": 604,
+   "score_parts": {
+    "growth": {
+     "pts": 96,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 52,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 64,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 113,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 88,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 66
+  },
+  {
+   "ticker": "RGTI",
+   "name": "Rigetti",
+   "category": "Superconducting",
+   "period": "Q3'26 (Sep)",
+   "rev": "\u221227%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "~+125%",
+   "opm": "\u22122,371%",
+   "fcf": "n/d (9M \u2212$92M)",
+   "nrr": "n/a",
+   "section": "Quantum computing",
+   "signs": {
+    "rev": -1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 431,
+   "score_parts": {
+    "growth": {
+     "pts": 42,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 64,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 83,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 67,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 97,
+   "why": "Score 431/1000. Strongest in customers and industry momentum; weakest in profitability."
+  },
+  {
+   "ticker": "QBTS",
+   "name": "D-Wave",
+   "category": "Annealing/gate",
+   "period": "Q3'26 (Sep)",
+   "rev": "+21%",
+   "organic": "n/d",
+   "cust": ">100 cust.",
+   "revcust": "n/d",
+   "gp": "\u221211%",
+   "opm": "\u22121,189%",
+   "fcf": "n/d (9M \u2212$122M)",
+   "nrr": "n/a",
+   "section": "Quantum computing",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": -1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 457,
+   "score_parts": {
+    "growth": {
+     "pts": 52,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 64,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 99,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 67,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 93,
+   "why": "Score 457/1000. Strongest in customers and industry momentum; weakest in profitability."
+  },
+  {
+   "ticker": "QUBT",
+   "name": "Quantum Computing Inc",
+   "category": "Photonics/foundry",
+   "period": "Q3'26 (Sep)",
+   "rev": "~+2,370%",
+   "organic": "mostly acquired",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+240%",
+   "opm": "\u2212301%",
+   "fcf": "n/d",
+   "nrr": "n/a",
+   "section": "Quantum computing",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": 0,
+    "nrr": 0
+   },
+   "score": 402,
+   "score_parts": {
+    "growth": {
+     "pts": 43,
+     "max": 170,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 170,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 57,
+     "max": 57,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 29,
+     "max": 34,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 92,
+     "max": 114,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 63,
+     "max": 142,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 68,
+     "max": 85,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 50,
+     "max": 227,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 100,
+   "why": "Score 402/1000. Strongest in cash & balance sheet and customers; weakest in profitability."
+  },
+  {
+   "ticker": "NET",
+   "name": "Cloudflare",
+   "category": "Edge/SASE",
+   "period": "Q3'26",
+   "rev": "+39%",
+   "organic": "~same",
+   "cust": "$100K+ +25%",
+   "revcust": "n/d",
+   "gp": "+34%",
+   "opm": "\u22128.7% / 17.5%",
+   "fcf": "$0.08B (10%)",
+   "nrr": "122%",
+   "section": "Security software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": 1,
+    "nrr": 1
+   },
+   "score": 638,
+   "score_parts": {
+    "growth": {
+     "pts": 93,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 31,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 94,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 63,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 64,
+     "max": 100,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 77,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 75,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 140,
+     "max": 200,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 54,
+   "why": "Score 638/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta",
+   "category": "Identity",
+   "period": "FQ2'27 (Jul)",
+   "rev": "+11%",
+   "organic": "~same",
+   "cust": "$100K+ +6%",
+   "revcust": "n/d",
+   "gp": "n/d",
+   "opm": "13% / 28%",
+   "fcf": "$0.23B (28%)",
+   "nrr": "107%",
+   "section": "Security software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 0,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 1
+   },
+   "score": 557,
+   "score_parts": {
+    "growth": {
+     "pts": 29,
+     "max": 115,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 69,
+     "max": 156,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 99,
+     "max": 130,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 52,
+     "max": 78,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 67,
+     "max": 104,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 49,
+     "max": 130,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 78,
+     "max": 78,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 208,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 78,
+   "why": "Score 557/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth."
+  },
+  {
+   "ticker": "S",
+   "name": "SentinelOne",
+   "category": "Endpoint/SIEM",
+   "period": "FQ2'27 (Jul)",
+   "rev": "+21%",
+   "organic": "n/d",
+   "cust": "$100K+ +13%",
+   "revcust": "n/d",
+   "gp": "+16%",
+   "opm": "\u221231% / 10%",
+   "fcf": "\u2212$0.01B",
+   "nrr": "n/d",
+   "section": "Security software",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 533,
+   "score_parts": {
+    "growth": {
+     "pts": 58,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 27,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 83,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 67,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 77,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 84,
+   "why": "Score 533/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik",
+   "category": "Data security",
+   "period": "FQ2'27 (Jul)",
+   "rev": "+38%",
+   "organic": "n/d",
+   "cust": "$100K+ +23%",
+   "revcust": "n/d",
+   "gp": "~+36%",
+   "opm": "n/d",
+   "fcf": "$0.07B (15%)",
+   "nrr": "n/d",
+   "section": "Security software",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 0,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 668,
+   "score_parts": {
+    "growth": {
+     "pts": 118,
+     "max": 186,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 0,
+     "of": 150,
+     "missing": true
+    },
+    "cash": {
+     "pts": 118,
+     "max": 155,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 32,
+     "max": 37,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 80,
+     "max": 124,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 91,
+     "max": 155,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 93,
+     "max": 93,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 137,
+     "max": 248,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 40,
+   "why": "Score 668/1000. Strongest in cross-industry use and customers; weakest in durability & moat."
+  },
+  {
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "category": "Workflow/agents",
+   "period": "Q3'26",
+   "rev": "+20.5%",
+   "organic": "n/d",
+   "cust": ">$5M ACV +23%",
+   "revcust": "n/d",
+   "gp": "+10%",
+   "opm": "9.5% / 32.5%",
+   "fcf": "$0.82B (20%)",
+   "nrr": "n/d",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 647,
+   "score_parts": {
+    "growth": {
+     "pts": 58,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 41,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 124,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 74,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 66,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 50,
+   "why": "Score 647/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "category": "CRM/agents",
+   "period": "FQ2'27 (Jul)",
+   "rev": "+11%",
+   "organic": "~+6%",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+9%",
+   "opm": "20.5% / 34.1%",
+   "fcf": "~$1.1B",
+   "nrr": "n/d",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 599,
+   "score_parts": {
+    "growth": {
+     "pts": 28,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 76,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 112,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 74,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 56,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 67,
+   "why": "Score 599/1000. Strongest in cross-industry use and customers; weakest in growth."
+  },
+  {
+   "ticker": "SNOW",
+   "name": "Snowflake",
+   "category": "Data cloud",
+   "period": "FQ2'27 (Jul)",
+   "rev": "+35%",
+   "organic": "n/d (small M&A)",
+   "cust": "$1M+ +27%",
+   "revcust": "~$427K",
+   "gp": "+34%",
+   "opm": "\u221217% / 15.3%",
+   "fcf": "$0.08B (5%)",
+   "nrr": "126%",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": 1,
+    "nrr": 1
+   },
+   "score": 660,
+   "score_parts": {
+    "growth": {
+     "pts": 88,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 46,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 110,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 67,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 71,
+     "max": 100,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 64,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 75,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 140,
+     "max": 200,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 46,
+   "why": "Score 660/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "category": "Observability",
+   "period": "Q3'26",
+   "rev": "+35%",
+   "organic": "~same",
+   "cust": "+4.7%",
+   "revcust": "~$143K (+29%)",
+   "gp": "+35%",
+   "opm": "6% / 28%",
+   "fcf": "$0.25B (21%)",
+   "nrr": "low-120s",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 1,
+    "revcust": 1,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 1
+   },
+   "why": "Score 673/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Revenue rose +35%, NRR is in the low-120s and rising, revenue per customer +29% and FCF margin 21%. The Q4 guide is flat because its largest customer cut usage (Datadog 8-K; sec-api).",
+   "score": 673,
+   "score_parts": {
+    "growth": {
+     "pts": 91,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 62,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 122,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 52,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 71,
+     "max": 100,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 59,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 75,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 140,
+     "max": 200,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 37
+  },
+  {
+   "ticker": "MDB",
+   "name": "MongoDB",
+   "category": "Database",
+   "period": "FQ2'27 (Jul)",
+   "rev": "+30%",
+   "organic": "~same",
+   "cust": "+17.9%",
+   "revcust": "~$43.7K (+11%)",
+   "gp": "+36%",
+   "opm": "4% / 24%",
+   "fcf": "$0.14B (18%)",
+   "nrr": "n/d",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 1,
+    "revcust": 1,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 674,
+   "score_parts": {
+    "growth": {
+     "pts": 78,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 69,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 115,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 53,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 71,
+     "max": 100,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 72,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 75,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 140,
+     "max": 200,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 33,
+   "why": "Score 674/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+  },
+  {
+   "ticker": "IOT",
+   "name": "Samsara",
+   "category": "IoT/physical ops",
+   "period": "FQ2'27 (Aug)",
+   "rev": "+30%",
+   "organic": "~same",
+   "cust": "n/d ($1M+ ARR >+50%)",
+   "revcust": "n/d",
+   "gp": "+30%",
+   "opm": "1% / 21%",
+   "fcf": "$0.06B (13%)",
+   "nrr": "n/d",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 616,
+   "score_parts": {
+    "growth": {
+     "pts": 89,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 48,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 103,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 74,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 81,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 62,
+   "why": "Score 616/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "FIG",
+   "name": "Figma",
+   "category": "Design software",
+   "period": "Q3'26",
+   "rev": "+43%",
+   "organic": "~same",
+   "cust": ">$10K ARR +28%",
+   "revcust": "n/d",
+   "gp": "+65%",
+   "opm": "\u221230% / 12%",
+   "fcf": "$0.04B (11%)",
+   "nrr": "131%",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": 1,
+    "nrr": 1
+   },
+   "score": 674,
+   "score_parts": {
+    "growth": {
+     "pts": 123,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 50,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 102,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 70,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 71,
+     "max": 100,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 72,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 75,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 110,
+     "max": 200,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 34,
+   "why": "Score 674/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "TEM",
+   "name": "Tempus AI",
+   "category": "AI diagnostics/data",
+   "period": "Q3'26",
+   "rev": "+23%",
+   "organic": "n/d",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+27%",
+   "opm": "~\u221214%",
+   "fcf": "n/d (9M OCF \u2212$72M)",
+   "nrr": "n/d",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 539,
+   "score_parts": {
+    "growth": {
+     "pts": 100,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 7,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 60,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 74,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 94,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 82,
+   "why": "Score 539/1000. Strongest in customers and cross-industry use; weakest in profitability."
+  },
+  {
+   "ticker": "GTLB",
+   "name": "GitLab",
+   "category": "DevSecOps",
+   "period": "FQ2'27 (Jul)",
+   "rev": "+21%",
+   "organic": "~same",
+   "cust": ">$5K +8%",
+   "revcust": "~$103K",
+   "gp": "+16%",
+   "opm": "\u221220% / 15%",
+   "fcf": "$0.01B adj. (3%)",
+   "nrr": "117%",
+   "section": "Data, AI and application software",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": 1,
+    "nrr": 1
+   },
+   "score": 542,
+   "score_parts": {
+    "growth": {
+     "pts": 59,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 10,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 108,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 48,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 71,
+     "max": 100,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 61,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 75,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 110,
+     "max": 200,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 81,
+   "why": "Score 542/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra",
+   "category": "Nuclear/gas IPP",
+   "period": "Q3'26",
+   "rev": "+28%",
+   "organic": "n/d (Lotus)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+47% (proxy)",
+   "opm": "26.9%",
+   "fcf": "$2.61B TTM (13%)",
+   "nrr": "n/a",
+   "section": "Power generation and nuclear",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 621,
+   "score_parts": {
+    "growth": {
+     "pts": 79,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 112,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 51,
+     "max": 83,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 54,
+     "max": 110,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 94,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 50,
+     "max": 83,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 155,
+     "max": 221,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 59,
+   "why": "Score 621/1000. Strongest in customers and durability & moat; weakest in growth."
+  },
+  {
+   "ticker": "BWXT",
+   "name": "BWX Technologies",
+   "category": "Naval/commercial nuclear",
+   "period": "Q3'26",
+   "rev": "+10%",
+   "organic": "n/d (small M&A)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+20%",
+   "opm": "13.9%",
+   "fcf": "$0.37B TTM (10%)",
+   "nrr": "n/a",
+   "section": "Power generation and nuclear",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 607/1000. Strongest in cross-industry use and customers; weakest in growth. | Revenue rose +10% and gross profit +20%. FCF rose +59% to $150.5M and backlog +16% to $8.56B (BWXT 8-K). It is the sole-source naval-reactor supplier and the cleanest profile in nuclear, though growth is slow.",
+   "score": 607,
+   "score_parts": {
+    "growth": {
+     "pts": 47,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 77,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 86,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 51,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 63,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 178,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 64
+  },
+  {
+   "ticker": "CCJ",
+   "name": "Cameco",
+   "category": "Uranium + Westinghouse",
+   "period": "Q3'26",
+   "rev": "+0.7% (C$)",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "\u221228%",
+   "opm": "n/d",
+   "fcf": "n/d (9M OCF C$112M)",
+   "nrr": "n/a",
+   "section": "Power generation and nuclear",
+   "signs": {
+    "rev": 0,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": -1,
+    "opm": 0,
+    "fcf": 0,
+    "nrr": 0
+   },
+   "score": 505,
+   "score_parts": {
+    "growth": {
+     "pts": 2,
+     "max": 205,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 0,
+     "of": 150,
+     "missing": true
+    },
+    "cash": {
+     "pts": 65,
+     "max": 68,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 35,
+     "max": 41,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 67,
+     "max": 137,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 21,
+     "max": 171,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 82,
+     "max": 103,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 233,
+     "max": 274,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 89,
+   "why": "Score 505/1000. Strongest in cash & balance sheet and customers; weakest in growth."
+  },
+  {
+   "ticker": "STDN",
+   "name": "Standard Nuclear",
+   "category": "TRISO fuel",
+   "period": "Q3'26 (Sep)",
+   "rev": "+582%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "n/m (to +$1.8M)",
+   "opm": "\u2212253%",
+   "fcf": "n/d (9M \u2212$49M)",
+   "nrr": "n/a",
+   "section": "Power generation and nuclear",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 0,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 426,
+   "score_parts": {
+    "growth": {
+     "pts": 60,
+     "max": 120,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 55,
+     "max": 164,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 67,
+     "max": 137,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 53,
+     "max": 109,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 44,
+     "max": 137,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 49,
+     "max": 82,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 70,
+     "max": 219,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 98,
+   "why": "Score 426/1000. Strongest in customers and cross-industry use; weakest in durability & moat."
+  },
+  {
+   "ticker": "TLN",
+   "name": "Talen Energy",
+   "category": "Nuclear/gas IPP",
+   "period": "Q3'26",
+   "rev": "+63%",
+   "organic": "n/d (Cornerstone-driven)",
+   "cust": "n/a",
+   "revcust": "n/a",
+   "gp": "~+28% (rev less energy exp.)",
+   "opm": "19.2%",
+   "fcf": "~$0.28B TTM (7%; adj $433M Q3)",
+   "nrr": "n/a",
+   "section": "Power generation and nuclear",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": 0,
+    "nrr": 0
+   },
+   "why": "Score 509/1000. Strongest in customers and growth; weakest in profitability. Loses 5 points for AI boom risk.",
+   "score": 509,
+   "score_parts": {
+    "growth": {
+     "pts": 105,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 45,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 49,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 51,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 75,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 47,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": -5,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 87
+  },
+  {
+   "ticker": "EOSE",
+   "name": "Eos Energy",
+   "category": "Zinc LDES",
+   "period": "Q3'26",
+   "rev": "+171%",
+   "organic": "~same",
+   "cust": "4 new cust.",
+   "revcust": "n/d",
+   "gp": "n/m (gross loss \u2212$44M)",
+   "opm": "\u221295.9%",
+   "fcf": "\u2212$0.44B TTM",
+   "nrr": "n/a",
+   "section": "Batteries, solar and critical materials",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 0,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 433,
+   "score_parts": {
+    "growth": {
+     "pts": 120,
+     "max": 120,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 164,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 11,
+     "max": 137,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 58,
+     "max": 109,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 59,
+     "max": 137,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 66,
+     "max": 82,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 92,
+     "max": 219,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 96,
+   "why": "Score 433/1000. Strongest in growth and customers; weakest in profitability."
+  },
+  {
+   "ticker": "FSLR",
+   "name": "First Solar",
+   "category": "Solar modules",
+   "period": "Q3'26",
+   "rev": "\u221223%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+17%",
+   "opm": "44.4%",
+   "fcf": "$0.23B TTM (5%)",
+   "nrr": "n/a",
+   "section": "Batteries, solar and critical materials",
+   "signs": {
+    "rev": -1,
+    "organic": -1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 0,
+    "nrr": 0
+   },
+   "score": 569,
+   "score_parts": {
+    "growth": {
+     "pts": 32,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 145,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 86,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 55,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 30,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 47,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 76,
+   "why": "Score 569/1000. Strongest in profitability and customers; weakest in growth."
+  },
+  {
+   "ticker": "ALB",
+   "name": "Albemarle",
+   "category": "Lithium",
+   "period": "Q3'26",
+   "rev": "+19%",
+   "organic": "+43% ex-divest. (price-led)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+156%",
+   "opm": "~9.5%",
+   "fcf": "$1.44B TTM (23%)",
+   "nrr": "n/a",
+   "section": "Batteries, solar and critical materials",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 649,
+   "score_parts": {
+    "growth": {
+     "pts": 61,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 82,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 119,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 55,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 80,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 49,
+   "why": "Score 649/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth."
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials",
+   "category": "Rare earths/magnets",
+   "period": "Q3'26",
+   "rev": "+176%",
+   "organic": "~same (incl. $32M one-off)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+1,122% (proxy)",
+   "opm": "\u221214.9%",
+   "fcf": "\u2212$0.54B TTM",
+   "nrr": "n/a",
+   "section": "Batteries, solar and critical materials",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 590,
+   "score_parts": {
+    "growth": {
+     "pts": 131,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 60,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 33,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 55,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 60,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 69,
+   "why": "Score 590/1000. Strongest in cross-industry use and customers; weakest in cash & balance sheet."
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "category": "Launch/space systems",
+   "period": "Q3'26",
+   "rev": "+73%",
+   "organic": "n/d",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+57%",
+   "opm": "\u221229.6%",
+   "fcf": "\u2212$0.33B TTM (\u221237%)",
+   "nrr": "n/a",
+   "section": "Space",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "why": "Score 639/1000. Strongest in cross-industry use and customers; weakest in profitability. | Revenue rose +62% and gross profit +82%, backlog reached $2.36B (+137%), adj. EBITDA was near break-even (\u22123.8%) and cash is ~$2.39B (Rocket Lab 8-K). It is a high-risk bet on Neutron.",
+   "score": 639,
+   "score_parts": {
+    "growth": {
+     "pts": 131,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 22,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 59,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 90,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 53
+  },
+  {
+   "ticker": "ASTS",
+   "name": "AST SpaceMobile",
+   "category": "Direct-to-cell",
+   "period": "Q3'26",
+   "rev": "+187%",
+   "organic": "~same",
+   "cust": "60+ MNO partners",
+   "revcust": "n/d",
+   "gp": "+84% (ex-D&A)",
+   "opm": "\u2212399%",
+   "fcf": "\u2212$1.80B TTM",
+   "nrr": "n/a",
+   "section": "Space",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 549,
+   "score_parts": {
+    "growth": {
+     "pts": 157,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 0,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 20,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 82,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 79,
+   "why": "Score 549/1000. Strongest in growth and customers; weakest in profitability."
+  },
+  {
+   "ticker": "FLY",
+   "name": "Firefly Aerospace",
+   "category": "Launch/lunar",
+   "period": "Q3'26",
+   "rev": "+260%",
+   "organic": "n/d (acquisition-inflated)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+198%",
+   "opm": "\u221291.8%",
+   "fcf": "\u2212$0.35B TTM (\u221295%)",
+   "nrr": "n/a",
+   "section": "Space",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 592,
+   "score_parts": {
+    "growth": {
+     "pts": 143,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 52,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 20,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 114,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 88,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 68,
+   "why": "Score 592/1000. Strongest in growth and customers; weakest in cash & balance sheet."
+  },
+  {
+   "ticker": "PL",
+   "name": "Planet Labs",
+   "category": "Earth observation",
+   "period": "FQ2'27 (Jul)",
+   "rev": "+58%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+55%",
+   "opm": "\u221211.6%",
+   "fcf": "$0.02B TTM (7%)",
+   "nrr": "n/d",
+   "section": "Space",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 606,
+   "score_parts": {
+    "growth": {
+     "pts": 103,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 28,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 90,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 79,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 65,
+   "why": "Score 606/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "LUNR",
+   "name": "Intuitive Machines",
+   "category": "Lunar/space infra",
+   "period": "Q3'26",
+   "rev": "+414%",
+   "organic": "n/d (Lanteris)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "n/m (~12x)",
+   "opm": "\u221212.7%",
+   "fcf": "\u2212$0.14B TTM (\u221219%)",
+   "nrr": "n/a",
+   "section": "Space",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 588,
+   "score_parts": {
+    "growth": {
+     "pts": 143,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 60,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 61,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 61,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 88,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 70,
+   "why": "Score 588/1000. Strongest in growth and customers; weakest in profitability."
+  },
+  {
+   "ticker": "RDW",
+   "name": "Redwire",
+   "category": "Space infra/drones",
+   "period": "Q3'26",
+   "rev": "+5%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+110%",
+   "opm": "\u221224.1%",
+   "fcf": "\u2212$0.07B",
+   "nrr": "n/a",
+   "section": "Space",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 573,
+   "score_parts": {
+    "growth": {
+     "pts": 98,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 60,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 53,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 85,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 100,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 88,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 75,
+   "why": "Score 573/1000. Strongest in customers and industry momentum; weakest in profitability."
+  },
+  {
+   "ticker": "KRMN",
+   "name": "Karman Space & Defense",
+   "category": "Missile/space subsystems",
+   "period": "Q3'26",
+   "rev": "+66%",
+   "organic": "+25%",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+73%",
+   "opm": "15.8%",
+   "fcf": "$13M Q3 (7%); 9M \u2212$11M",
+   "nrr": "n/a",
+   "section": "Space",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 0,
+    "fcf": 0,
+    "nrr": 0
+   },
+   "why": "Score 633/1000. Strongest in cross-industry use and customers; weakest in cash & balance sheet.",
+   "score": 633,
+   "score_parts": {
+    "growth": {
+     "pts": 92,
+     "max": 170,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 82,
+     "max": 170,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 23,
+     "max": 57,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 29,
+     "max": 34,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 92,
+     "max": 114,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 104,
+     "max": 142,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 85,
+     "max": 85,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 125,
+     "max": 227,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 56
+  },
+  {
+   "ticker": "KTOS",
+   "name": "Kratos",
+   "category": "Drones/hypersonics",
+   "period": "Q3'26",
+   "rev": "+36%",
+   "organic": "+23%",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+38%",
+   "opm": "\u22121.0%",
+   "fcf": "\u2212$0.03B",
+   "nrr": "n/a",
+   "section": "Defense tech, robotics and future mobility",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 585,
+   "score_parts": {
+    "growth": {
+     "pts": 58,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 44,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 74,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 55,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 102,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 71,
+   "why": "Score 585/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "AVAV",
+   "name": "AeroVironment",
+   "category": "Drones/loitering munitions",
+   "period": "FQ1'27 (Aug)",
+   "rev": "+6%",
+   "organic": "~same",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+31%",
+   "opm": "\u22122.3%",
+   "fcf": "\u2212$0.03B",
+   "nrr": "n/a",
+   "section": "Defense tech, robotics and future mobility",
+   "signs": {
+    "rev": 1,
+    "organic": 1,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 635,
+   "score_parts": {
+    "growth": {
+     "pts": 93,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 73,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 78,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 55,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 85,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 79,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 147,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 55,
+   "why": "Score 635/1000. Strongest in cross-industry use and customers; weakest in profitability."
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "category": "Surgical robotics",
+   "period": "Q3'26",
+   "rev": "+22%",
+   "organic": "n/d (small M&A)",
+   "cust": "procedures +15%",
+   "revcust": "n/d",
+   "gp": "+25%",
+   "opm": "19.4% / 41.6%",
+   "fcf": "$1.1B Q (TTM $3.6B, 31%)",
+   "nrr": "n/a",
+   "section": "Defense tech, robotics and future mobility",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 1,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "why": "Score 673/1000. Strongest in cash & balance sheet and durability & moat; weakest in growth. | Revenue rose +22%, procedures +15% and the installed base +12%, with a 41.6% non-GAAP operating margin. Its razor/razorblade model makes it the best robotics compounder in the set. GAAP margin (19.4%) absorbed a $450M antitrust charge (Intuitive 8-K).",
+   "score": 673,
+   "score_parts": {
+    "growth": {
+     "pts": 63,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 72,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 131,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 55,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 53,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 209,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 38
+  },
+  {
+   "ticker": "SYM",
+   "name": "Symbotic",
+   "category": "Warehouse robotics",
+   "period": "FQ4'26 (Sep)",
+   "rev": "+26%",
+   "organic": "n/d",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+36%",
+   "opm": "7.0%",
+   "fcf": "$0.60B (21%)",
+   "nrr": "n/a",
+   "section": "Defense tech, robotics and future mobility",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 610,
+   "score_parts": {
+    "growth": {
+     "pts": 73,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 71,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 116,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 55,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 91,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 63,
+   "why": "Score 610/1000. Strongest in cash & balance sheet and customers; weakest in profitability."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "category": "EV/storage/autonomy",
+   "period": "Q3'26",
+   "rev": "~0%",
+   "organic": "~same",
+   "cust": "deliveries \u22122%",
+   "revcust": "n/d",
+   "gp": "+9%",
+   "opm": "2.6%",
+   "fcf": "$1.53B (TTM $3.3B, 3%)",
+   "nrr": "n/a",
+   "section": "Defense tech, robotics and future mobility",
+   "signs": {
+    "rev": 0,
+    "organic": 0,
+    "cust": -1,
+    "revcust": 0,
+    "gp": 1,
+    "opm": 1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 486,
+   "score_parts": {
+    "growth": {
+     "pts": 29,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 57,
+     "max": 166,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 33,
+     "max": 83,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 28,
+     "max": 33,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 58,
+     "max": 110,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 42,
+     "max": 138,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 83,
+     "max": 83,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 155,
+     "max": 221,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 91,
+   "why": "Score 486/1000. Strongest in cross-industry use and customers; weakest in growth."
+  },
+  {
+   "ticker": "MBLY",
+   "name": "Mobileye",
+   "category": "ADAS chips",
+   "period": "Q3'26",
+   "rev": "\u22122%",
+   "organic": "n/d (Mentee acq.)",
+   "cust": "systems +3%",
+   "revcust": "~$52/system (\u22125%)",
+   "gp": "+7%",
+   "opm": "\u221217% / 18%",
+   "fcf": "n/d (9M ~$0.23B)",
+   "nrr": "n/a",
+   "section": "Defense tech, robotics and future mobility",
+   "signs": {
+    "rev": -1,
+    "organic": 0,
+    "cust": 1,
+    "revcust": -1,
+    "gp": 1,
+    "opm": -1,
+    "fcf": 1,
+    "nrr": 0
+   },
+   "score": 527,
+   "score_parts": {
+    "growth": {
+     "pts": 17,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 58,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 99,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 55,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 93,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 63,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 115,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 85,
+   "why": "Score 527/1000. Strongest in customers and cross-industry use; weakest in growth."
+  },
+  {
+   "ticker": "JOBY",
+   "name": "Joby Aviation",
+   "category": "eVTOL",
+   "period": "Q3'26",
+   "rev": "+144%",
+   "organic": "largely inorganic (Blade)",
+   "cust": "Blade pax 44k+",
+   "revcust": "n/d",
+   "gp": "+28%",
+   "opm": "\u2212505%",
+   "fcf": "n/d (9M \u2212$0.62B)",
+   "nrr": "n/a",
+   "section": "Defense tech, robotics and future mobility",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 0
+   },
+   "score": 539,
+   "score_parts": {
+    "growth": {
+     "pts": 123,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 52,
+     "max": 157,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 64,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 27,
+     "max": 31,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 55,
+     "max": 105,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 103,
+     "max": 131,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 47,
+     "max": 79,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 67,
+     "max": 209,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 83,
+   "why": "Score 539/1000. Strongest in customers and forward signals; weakest in durability & moat."
+  },
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "category": "Public-safety tech",
+   "period": "Q3'26",
+   "rev": "+28%",
+   "organic": "n/d (M&A)",
+   "cust": "n/d",
+   "revcust": "n/d",
+   "gp": "+21%",
+   "opm": "4.6% / adj 25.9%",
+   "fcf": "$0.08B TTM (2%); Q3 \u2212$19M",
+   "nrr": "126%",
+   "section": "Defense tech, robotics and future mobility",
+   "signs": {
+    "rev": 1,
+    "organic": 0,
+    "cust": 0,
+    "revcust": 0,
+    "gp": 1,
+    "opm": -1,
+    "fcf": -1,
+    "nrr": 1
+   },
+   "why": "Score 667/1000. Strongest in cross-industry use and customers; weakest in forward signals.",
+   "score": 667,
+   "score_parts": {
+    "growth": {
+     "pts": 74,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "profit": {
+     "pts": 98,
+     "max": 150,
+     "of": 150,
+     "missing": false
+    },
+    "cash": {
+     "pts": 70,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "customers": {
+     "pts": 67,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "momentum": {
+     "pts": 53,
+     "max": 100,
+     "of": 100,
+     "missing": false
+    },
+    "forward": {
+     "pts": 60,
+     "max": 125,
+     "of": 125,
+     "missing": false
+    },
+    "utility": {
+     "pts": 75,
+     "max": 75,
+     "of": 75,
+     "missing": false
+    },
+    "durability": {
+     "pts": 170,
+     "max": 200,
+     "of": 200,
+     "missing": false
+    },
+    "boom": {
+     "pts": 0,
+     "max": 0,
+     "of": 80,
+     "missing": false
+    }
+   },
+   "score_rank": 43
+  }
+ ],
+ "base_date": "2026-11-30"
+}

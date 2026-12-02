@@ -1,0 +1,5902 @@
+{
+ "MSFT": {
+  "score": 765,
+  "parts": {
+   "growth": {
+    "pts": 91,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 127,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 109,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 47,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 76,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "GOOGL": {
+  "score": 720,
+  "parts": {
+   "growth": {
+    "pts": 108,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 108,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 86,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 47,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 57,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "AMZN": {
+  "score": 673,
+  "parts": {
+   "growth": {
+    "pts": 88,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 79,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 75,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 47,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 70,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "META": {
+  "score": 691,
+  "parts": {
+   "growth": {
+    "pts": 90,
+    "max": 120,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 112,
+    "max": 164,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 103,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 49,
+    "max": 109,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 42,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 82,
+    "max": 82,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 186,
+    "max": 219,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "AAPL": {
+  "score": 682,
+  "parts": {
+   "growth": {
+    "pts": 65,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 107,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 127,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 47,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 54,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ORCL": {
+  "score": 651,
+  "parts": {
+   "growth": {
+    "pts": 68,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 110,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 56,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 47,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 102,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "IBM": {
+  "score": 568,
+  "parts": {
+   "growth": {
+    "pts": 16,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 76,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 94,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 47,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 82,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "NVDA": {
+  "score": 841,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 134,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 131,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 53,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 91,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -40,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "TSM": {
+  "score": 869,
+  "parts": {
+   "growth": {
+    "pts": 110,
+    "max": 127,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 116,
+    "max": 116,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 143,
+    "max": 145,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 29,
+    "max": 35,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 59,
+    "max": 116,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 93,
+    "max": 145,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 87,
+    "max": 87,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 231,
+    "max": 231,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "AVGO": {
+  "score": 840,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 156,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 120,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 53,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 55,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -17,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "AMD": {
+  "score": 686,
+  "parts": {
+   "growth": {
+    "pts": 128,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 83,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 106,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 53,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 65,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ARM": {
+  "score": 667,
+  "parts": {
+   "growth": {
+    "pts": 61,
+    "max": 127,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 52,
+    "max": 116,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 129,
+    "max": 145,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 29,
+    "max": 35,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 59,
+    "max": 116,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 53,
+    "max": 145,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 87,
+    "max": 87,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 197,
+    "max": 231,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "MRVL": {
+  "score": 644,
+  "parts": {
+   "growth": {
+    "pts": 93,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 43,
+    "max": 110,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 113,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 56,
+    "max": 110,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 72,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 83,
+    "max": 83,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 155,
+    "max": 221,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "INTC": {
+  "score": 543,
+  "parts": {
+   "growth": {
+    "pts": 65,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 30,
+    "max": 110,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 94,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 56,
+    "max": 110,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 64,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 83,
+    "max": 83,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 122,
+    "max": 221,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "MPWR": {
+  "score": 693,
+  "parts": {
+   "growth": {
+    "pts": 128,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 104,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 107,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 53,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 55,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -6,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ON": {
+  "score": 575,
+  "parts": {
+   "growth": {
+    "pts": 19,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 90,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 123,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 53,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 54,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "QCOM": {
+  "score": 508,
+  "parts": {
+   "growth": {
+    "pts": 2,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 54,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 109,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 22,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 53,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 42,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "RMBS": {
+  "score": 661,
+  "parts": {
+   "growth": {
+    "pts": 59,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 118,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 131,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 21,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 53,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 54,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "MU": {
+  "score": 672,
+  "parts": {
+   "growth": {
+    "pts": 102,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 102,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 131,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 49,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -80,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "SKHY": {
+  "score": 667,
+  "parts": {
+   "growth": {
+    "pts": 85,
+    "max": 131,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 115,
+    "max": 179,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 60,
+    "max": 60,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 30,
+    "max": 36,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 97,
+    "max": 119,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 69,
+    "max": 149,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 89,
+    "max": 89,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 202,
+    "max": 238,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -80,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "SNDK": {
+  "score": 617,
+  "parts": {
+   "growth": {
+    "pts": 102,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 102,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 131,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 56,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 47,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -80,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "P": {
+  "score": 683,
+  "parts": {
+   "growth": {
+    "pts": 93,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 95,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 91,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 83,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ASML": {
+  "score": 794,
+  "parts": {
+   "growth": {
+    "pts": 123,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 154,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 83,
+    "max": 83,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 66,
+    "max": 110,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 69,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 50,
+    "max": 83,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 221,
+    "max": 221,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "AMAT": {
+  "score": 780,
+  "parts": {
+   "growth": {
+    "pts": 102,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 133,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 110,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 62,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 90,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "LRCX": {
+  "score": 714,
+  "parts": {
+   "growth": {
+    "pts": 114,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 124,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 99,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 62,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 47,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "KLAC": {
+  "score": 732,
+  "parts": {
+   "growth": {
+    "pts": 66,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 132,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 125,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 62,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 48,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "TER": {
+  "score": 693,
+  "parts": {
+   "growth": {
+    "pts": 113,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 119,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 114,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 62,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 54,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -5,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "SNPS": {
+  "score": 663,
+  "parts": {
+   "growth": {
+    "pts": 46,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 85,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 82,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 62,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 74,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CDNS": {
+  "score": 693,
+  "parts": {
+   "growth": {
+    "pts": 50,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 86,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 94,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 62,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 86,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ANET": {
+  "score": 807,
+  "parts": {
+   "growth": {
+    "pts": 134,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 129,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 131,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 60,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -5,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ALAB": {
+  "score": 574,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 47,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 116,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 54,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 31,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -80,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CRDO": {
+  "score": 576,
+  "parts": {
+   "growth": {
+    "pts": 151,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 58,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 79,
+    "max": 83,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 80,
+    "max": 110,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 57,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 50,
+    "max": 83,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 155,
+    "max": 221,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -80,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "COHR": {
+  "score": 619,
+  "parts": {
+   "growth": {
+    "pts": 101,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 65,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 52,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 74,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "LITE": {
+  "score": 713,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 100,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 95,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 90,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -56,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CIEN": {
+  "score": 698,
+  "parts": {
+   "growth": {
+    "pts": 93,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 97,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 99,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 81,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CBRS": {
+  "score": 456,
+  "parts": {
+   "growth": {
+    "pts": 115,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 52,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 89,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -80,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "SMCI": {
+  "score": 521,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 83,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 34,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 48,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -80,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "DELL": {
+  "score": 723,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 77,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 86,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 95,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -19,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CLS": {
+  "score": 673,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 51,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 84,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 74,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -20,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "FN": {
+  "score": 630,
+  "parts": {
+   "growth": {
+    "pts": 127,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 66,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 76,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 24,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 48,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -12,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "GLW": {
+  "score": 639,
+  "parts": {
+   "growth": {
+    "pts": 46,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 86,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 100,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 75,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 79,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "VRT": {
+  "score": 783,
+  "parts": {
+   "growth": {
+    "pts": 136,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 87,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 120,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 84,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 80,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -8,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ETN": {
+  "score": 650,
+  "parts": {
+   "growth": {
+    "pts": 55,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 72,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 83,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 84,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 72,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "GEV": {
+  "score": 783,
+  "parts": {
+   "growth": {
+    "pts": 55,
+    "max": 154,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 0,
+    "of": 150,
+    "missing": true
+   },
+   "cash": {
+    "pts": 105,
+    "max": 105,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 36,
+    "max": 42,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 113,
+    "max": 140,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 132,
+    "max": 175,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 105,
+    "max": 105,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 238,
+    "max": 280,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "BE": {
+  "score": 674,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 94,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 98,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 84,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 74,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -54,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "NVT": {
+  "score": 728,
+  "parts": {
+   "growth": {
+    "pts": 116,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 83,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 95,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 84,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 102,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -5,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CRWV": {
+  "score": 501,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 60,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 3,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 16,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 86,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 81,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -80,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "NBIS": {
+  "score": 448,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 8,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 86,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 56,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -80,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "IREN": {
+  "score": 420,
+  "parts": {
+   "growth": {
+    "pts": 114,
+    "max": 120,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 164,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 8,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 90,
+    "max": 109,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 59,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 66,
+    "max": 82,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 92,
+    "max": 219,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -36,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "EQIX": {
+  "score": 630,
+  "parts": {
+   "growth": {
+    "pts": 35,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 91,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 60,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 86,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 74,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CORZ": {
+  "score": 482,
+  "parts": {
+   "growth": {
+    "pts": 122,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 72,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 8,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 86,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 48,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 47,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 88,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -16,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "IONQ": {
+  "score": 604,
+  "parts": {
+   "growth": {
+    "pts": 96,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 52,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 64,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 113,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 88,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "RGTI": {
+  "score": 431,
+  "parts": {
+   "growth": {
+    "pts": 42,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 64,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 83,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 67,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "QBTS": {
+  "score": 457,
+  "parts": {
+   "growth": {
+    "pts": 52,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 64,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 99,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 67,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "QUBT": {
+  "score": 402,
+  "parts": {
+   "growth": {
+    "pts": 43,
+    "max": 170,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 170,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 57,
+    "max": 57,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 29,
+    "max": 34,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 92,
+    "max": 114,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 63,
+    "max": 142,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 68,
+    "max": 85,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 50,
+    "max": 227,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CRWD": {
+  "score": 779,
+  "parts": {
+   "growth": {
+    "pts": 80,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 99,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 130,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 67,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 120,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "NET": {
+  "score": 638,
+  "parts": {
+   "growth": {
+    "pts": 93,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 31,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 94,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 63,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 64,
+    "max": 100,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 77,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 75,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 140,
+    "max": 200,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ZS": {
+  "score": 696,
+  "parts": {
+   "growth": {
+    "pts": 71,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 97,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 117,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 67,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 91,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "PANW": {
+  "score": 743,
+  "parts": {
+   "growth": {
+    "pts": 81,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 106,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 131,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 67,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 75,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "OKTA": {
+  "score": 557,
+  "parts": {
+   "growth": {
+    "pts": 29,
+    "max": 115,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 69,
+    "max": 156,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 99,
+    "max": 130,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 52,
+    "max": 78,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 67,
+    "max": 104,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 49,
+    "max": 130,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 78,
+    "max": 78,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 208,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "S": {
+  "score": 533,
+  "parts": {
+   "growth": {
+    "pts": 58,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 27,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 83,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 67,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 77,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "RBRK": {
+  "score": 668,
+  "parts": {
+   "growth": {
+    "pts": 118,
+    "max": 186,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 0,
+    "of": 150,
+    "missing": true
+   },
+   "cash": {
+    "pts": 118,
+    "max": 155,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 32,
+    "max": 37,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 80,
+    "max": 124,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 91,
+    "max": 155,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 93,
+    "max": 93,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 137,
+    "max": 248,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "PLTR": {
+  "score": 847,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 116,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 131,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 74,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 86,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "NOW": {
+  "score": 647,
+  "parts": {
+   "growth": {
+    "pts": 58,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 41,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 124,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 74,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 66,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CRM": {
+  "score": 599,
+  "parts": {
+   "growth": {
+    "pts": 28,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 76,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 112,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 74,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 56,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "SNOW": {
+  "score": 660,
+  "parts": {
+   "growth": {
+    "pts": 88,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 46,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 110,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 67,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 71,
+    "max": 100,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 64,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 75,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 140,
+    "max": 200,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "DDOG": {
+  "score": 673,
+  "parts": {
+   "growth": {
+    "pts": 91,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 62,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 122,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 52,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 71,
+    "max": 100,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 59,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 75,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 140,
+    "max": 200,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "MDB": {
+  "score": 674,
+  "parts": {
+   "growth": {
+    "pts": 78,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 69,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 115,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 53,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 71,
+    "max": 100,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 72,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 75,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 140,
+    "max": 200,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "IOT": {
+  "score": 616,
+  "parts": {
+   "growth": {
+    "pts": 89,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 48,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 103,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 74,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 81,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "APP": {
+  "score": 832,
+  "parts": {
+   "growth": {
+    "pts": 166,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 110,
+    "max": 110,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 137,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 78,
+    "max": 110,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 58,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 66,
+    "max": 83,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 188,
+    "max": 221,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "FIG": {
+  "score": 674,
+  "parts": {
+   "growth": {
+    "pts": 123,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 50,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 102,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 70,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 71,
+    "max": 100,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 72,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 75,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 110,
+    "max": 200,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "TEM": {
+  "score": 539,
+  "parts": {
+   "growth": {
+    "pts": 100,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 7,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 60,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 74,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 94,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "GTLB": {
+  "score": 542,
+  "parts": {
+   "growth": {
+    "pts": 59,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 10,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 108,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 48,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 71,
+    "max": 100,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 61,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 75,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 110,
+    "max": 200,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "SHOP": {
+  "score": 698,
+  "parts": {
+   "growth": {
+    "pts": 106,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 81,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 62,
+    "max": 83,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 78,
+    "max": 110,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 71,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 83,
+    "max": 83,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 188,
+    "max": 221,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CEG": {
+  "score": 720,
+  "parts": {
+   "growth": {
+    "pts": 100,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 112,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 82,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 51,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 106,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "VST": {
+  "score": 621,
+  "parts": {
+   "growth": {
+    "pts": 79,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 112,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 51,
+    "max": 83,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 54,
+    "max": 110,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 94,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 50,
+    "max": 83,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 155,
+    "max": 221,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "BWXT": {
+  "score": 607,
+  "parts": {
+   "growth": {
+    "pts": 47,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 77,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 86,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 51,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 63,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CCJ": {
+  "score": 505,
+  "parts": {
+   "growth": {
+    "pts": 2,
+    "max": 205,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 0,
+    "of": 150,
+    "missing": true
+   },
+   "cash": {
+    "pts": 65,
+    "max": 68,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 35,
+    "max": 41,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 67,
+    "max": 137,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 21,
+    "max": 171,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 82,
+    "max": 103,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 233,
+    "max": 274,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "STDN": {
+  "score": 426,
+  "parts": {
+   "growth": {
+    "pts": 60,
+    "max": 120,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 55,
+    "max": 164,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 67,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 53,
+    "max": 109,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 44,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 49,
+    "max": 82,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 70,
+    "max": 219,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "TLN": {
+  "score": 509,
+  "parts": {
+   "growth": {
+    "pts": 105,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 45,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 49,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 51,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 75,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 47,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -5,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "EOSE": {
+  "score": 433,
+  "parts": {
+   "growth": {
+    "pts": 120,
+    "max": 120,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 164,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 11,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 58,
+    "max": 109,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 59,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 66,
+    "max": 82,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 92,
+    "max": 219,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "FSLR": {
+  "score": 569,
+  "parts": {
+   "growth": {
+    "pts": 32,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 145,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 86,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 55,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 30,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 47,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ALB": {
+  "score": 649,
+  "parts": {
+   "growth": {
+    "pts": 61,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 82,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 119,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 55,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 80,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "MP": {
+  "score": 590,
+  "parts": {
+   "growth": {
+    "pts": 131,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 60,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 33,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 55,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 60,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "SPCX": {
+  "score": 759,
+  "parts": {
+   "growth": {
+    "pts": 150,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 95,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 69,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 76,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 178,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "RKLB": {
+  "score": 639,
+  "parts": {
+   "growth": {
+    "pts": 131,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 22,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 59,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 90,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ASTS": {
+  "score": 549,
+  "parts": {
+   "growth": {
+    "pts": 157,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 20,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 82,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "FLY": {
+  "score": 592,
+  "parts": {
+   "growth": {
+    "pts": 143,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 52,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 20,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 114,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 88,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "PL": {
+  "score": 606,
+  "parts": {
+   "growth": {
+    "pts": 103,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 28,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 90,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 79,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "LUNR": {
+  "score": 588,
+  "parts": {
+   "growth": {
+    "pts": 143,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 60,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 61,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 61,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 88,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "RDW": {
+  "score": 573,
+  "parts": {
+   "growth": {
+    "pts": 98,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 60,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 53,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 100,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 88,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "KRMN": {
+  "score": 633,
+  "parts": {
+   "growth": {
+    "pts": 92,
+    "max": 170,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 82,
+    "max": 170,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 23,
+    "max": 57,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 29,
+    "max": 34,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 92,
+    "max": 114,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 104,
+    "max": 142,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 85,
+    "max": 85,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 125,
+    "max": 227,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "KTOS": {
+  "score": 585,
+  "parts": {
+   "growth": {
+    "pts": 58,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 44,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 74,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 55,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 102,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "AVAV": {
+  "score": 635,
+  "parts": {
+   "growth": {
+    "pts": 93,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 73,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 78,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 55,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 85,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "ISRG": {
+  "score": 673,
+  "parts": {
+   "growth": {
+    "pts": 63,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 72,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 131,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 55,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 53,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "SYM": {
+  "score": 610,
+  "parts": {
+   "growth": {
+    "pts": 73,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 71,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 116,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 55,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 91,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "TSLA": {
+  "score": 486,
+  "parts": {
+   "growth": {
+    "pts": 29,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 57,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 33,
+    "max": 83,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 58,
+    "max": 110,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 42,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 83,
+    "max": 83,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 155,
+    "max": 221,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "MBLY": {
+  "score": 527,
+  "parts": {
+   "growth": {
+    "pts": 17,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 58,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 99,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 55,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 93,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "JOBY": {
+  "score": 539,
+  "parts": {
+   "growth": {
+    "pts": 123,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 52,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 64,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 55,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 103,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 47,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 67,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "AXON": {
+  "score": 667,
+  "parts": {
+   "growth": {
+    "pts": 74,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 98,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 70,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 67,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 53,
+    "max": 100,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 60,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 75,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 170,
+    "max": 200,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ }
+}

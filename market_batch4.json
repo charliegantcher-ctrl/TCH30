@@ -1,0 +1,154 @@
+[
+ {
+  "ticker": "ZS",
+  "name": "Zscaler",
+  "price": 260.46,
+  "price_date": "2026-11-30",
+  "mcap_b": 42.47,
+  "mcap_date": "2026-11-30",
+  "chg_1m_pct": 9.52,
+  "chg_1m_basis": "close 237.83 on 2026-10-30 -> 260.46 on 2026-11-30",
+  "chg_1y_pct": 3.56,
+  "rev_ttm_b": 3.51,
+  "ni_ttm_b": -0.079,
+  "book_b": 2.79,
+  "div_ttm_b": 0,
+  "asof": "2026-11-30 close (pages fetched 2026-12-01)",
+  "sources": [
+   "https://www.stockanalysis.com/stocks/zs/statistics/",
+   "https://www.stockanalysis.com/stocks/zs/history/"
+  ],
+  "notes": "No dividend. GAAP net loss TTM (-$79M). Stock +17.7% on Nov 23 (earnings reaction; an older cached page listed next earnings Dec 2 -- conflicting). Rev TTM 3.51B on Dec 1 page vs 3.35B on a Nov 14 snapshot, so financials were just updated. mcap check 260.46 x 163.05M = 42.47B ok."
+ },
+ {
+  "ticker": "MPWR",
+  "name": "Monolithic Power Systems",
+  "price": 1315.85,
+  "price_date": "2026-11-30",
+  "mcap_b": 64.17,
+  "mcap_date": "2026-11-30",
+  "chg_1m_pct": 8.6,
+  "chg_1m_basis": "close 1211.63 on 2026-10-30 -> 1315.85 on 2026-11-30",
+  "chg_1y_pct": 41.77,
+  "rev_ttm_b": 3.74,
+  "ni_ttm_b": 0.893,
+  "book_b": 3.73,
+  "div_ttm_b": 0.39,
+  "div_basis": "annual DPS $8.00 x 48.77M shares; run-rate",
+  "asof": "2026-11-30 close (pages fetched 2026-12-01)",
+  "sources": [
+   "https://www.stockanalysis.com/stocks/mpwr/statistics/",
+   "https://www.stockanalysis.com/stocks/mpwr/history/"
+  ],
+  "notes": "Very volatile month (1142 to 1478 range). mcap check ok."
+ },
+ {
+  "ticker": "TER",
+  "name": "Teradyne",
+  "price": 236.6,
+  "price_date": "2026-11-30",
+  "mcap_b": 36.94,
+  "mcap_date": "2026-11-30",
+  "chg_1m_pct": -13.77,
+  "chg_1m_basis": "close 274.37 on 2026-10-30 -> 236.6 on 2026-11-30",
+  "chg_1y_pct": 30.08,
+  "rev_ttm_b": 5.0,
+  "ni_ttm_b": 1.37,
+  "book_b": 3.74,
+  "div_ttm_b": 0.081,
+  "div_basis": "annual DPS $0.52 x 156.12M shares; run-rate",
+  "asof": "2026-11-30 close (pages fetched 2026-12-01)",
+  "sources": [
+   "https://www.stockanalysis.com/stocks/ter/statistics/",
+   "https://www.stockanalysis.com/stocks/ter/history/"
+  ],
+  "notes": "Down ~14% on month after peaking near 323 in late Oct. Stats page last updated Nov 30. mcap check ok."
+ },
+ {
+  "ticker": "CDNS",
+  "name": "Cadence Design Systems",
+  "price": 306.92,
+  "price_date": "2026-11-30",
+  "mcap_b": 84.21,
+  "mcap_date": "2026-11-30",
+  "chg_1m_pct": -6.4,
+  "chg_1m_basis": "close 327.89 on 2026-10-30 -> 306.92 on 2026-11-30",
+  "chg_1y_pct": -1.58,
+  "rev_ttm_b": 6.13,
+  "ni_ttm_b": 1.38,
+  "book_b": 6.88,
+  "div_ttm_b": 0,
+  "asof": "2026-11-30 close (pages fetched 2026-12-01)",
+  "sources": [
+   "https://www.stockanalysis.com/stocks/cdns/statistics/",
+   "https://www.stockanalysis.com/stocks/cdns/history/"
+  ],
+  "notes": "No dividend. mcap check 306.92 x 274.38M = 84.21B ok."
+ },
+ {
+  "ticker": "META",
+  "name": "Meta Platforms",
+  "price": 633.47,
+  "price_date": "2026-11-30",
+  "mcap_b": 1620.0,
+  "mcap_date": "2026-11-30",
+  "chg_1m_pct": 3.0,
+  "chg_1m_basis": "close 614.99 on 2026-10-30 -> 633.47 on 2026-11-30",
+  "chg_1y_pct": -2.23,
+  "rev_ttm_b": 241.61,
+  "ni_ttm_b": 75.25,
+  "book_b": 272.39,
+  "div_ttm_b": 5.38,
+  "div_basis": "annual DPS $2.10 x 2.56B shares; run-rate",
+  "asof": "2026-11-30 close (pages fetched 2026-12-01)",
+  "sources": [
+   "https://www.stockanalysis.com/stocks/meta/statistics/",
+   "https://www.stockanalysis.com/stocks/meta/history/"
+  ],
+  "notes": "mcap shown as 1.62T (rounded). mcap check 633.47 x 2.56B = 1,622B ok."
+ },
+ {
+  "ticker": "AMD",
+  "name": "Advanced Micro Devices",
+  "price": 427.78,
+  "price_date": "2026-11-30",
+  "mcap_b": 708.54,
+  "mcap_date": "2026-11-30",
+  "chg_1m_pct": -15.26,
+  "chg_1m_basis": "close 504.8 on 2026-10-30 -> 427.78 on 2026-11-30",
+  "chg_1y_pct": 96.65,
+  "rev_ttm_b": 45.44,
+  "ni_ttm_b": 7.62,
+  "book_b": 68.39,
+  "div_ttm_b": 0,
+  "asof": "2026-11-30 close (pages fetched 2026-12-01)",
+  "sources": [
+   "https://www.stockanalysis.com/stocks/amd/statistics/",
+   "https://www.stockanalysis.com/stocks/amd/history/"
+  ],
+  "notes": "No dividend. Down ~15% on month; peaked 585.30 on Nov 12. mcap check 427.78 x 1.656B ok."
+ },
+ {
+  "ticker": "AAPL",
+  "name": "Apple",
+  "price": 354.0,
+  "price_date": "2026-11-30",
+  "mcap_b": 5143.6,
+  "mcap_date": "2026-11-30",
+  "chg_1m_pct": 2.72,
+  "chg_1m_basis": "close 344.63 on 2026-10-30 -> 354.0 on 2026-11-30",
+  "chg_1y_pct": 27.54,
+  "rev_ttm_b": 478.83,
+  "ni_ttm_b": 132.18,
+  "book_b": 112.09,
+  "div_ttm_b": 15.69,
+  "div_basis": "annual DPS $1.08 x 14.53B shares; run-rate",
+  "asof": "price 2026-11-30 close; fundamentals from Nov 27/28 snapshot",
+  "sources": [
+   "https://www.stockanalysis.com/stocks/aapl/statistics/",
+   "https://www.stockanalysis.com/stocks/aapl/history/",
+   "https://stockanalysis.com/stocks/aapl/statistics/"
+  ],
+  "notes": "Stats from Nov 27 snapshot (stockanalysis.com non-www, price 358.54, mcap 5.21T, last updated Nov 28); mcap rescaled to Nov 30 close (354.00 x 14.53B). 1y change was +29.18% as of Nov 27; rescaled to Nov 30 = +27.54%. The www statistics page served a STALE version (implied price ~$313, mcap 4.57T, rev 466.82B) -- ignored."
+ }
+]

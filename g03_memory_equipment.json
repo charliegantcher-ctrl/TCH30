@@ -1,0 +1,798 @@
+[
+ {
+  "ticker": "MU",
+  "period": "FQ4 FY26 (qtr ended Sep 3, 2026); TTM = FY26",
+  "rev_ttm_b": 133.19,
+  "rev_growth_ttm_pct": 256.3,
+  "rev_growth_q_pct": 379.3,
+  "organic_share": 1.0,
+  "gross_margin_pct": 86.8,
+  "gross_margin_prior_pct": 44.7,
+  "op_margin_pct": 80.7,
+  "op_margin_prior_pct": 32.3,
+  "fcf_ttm_b": 62.31,
+  "cash_b": 73.45,
+  "debt_b": 5.18,
+  "pre_revenue": false,
+  "peak_cycle": true,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 150.0,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [
+   {
+    "what": "26 strategic customer agreements signed, expected to cover >35% of revenue through 2030; ~$12.7B of customer deposits received in FY26",
+    "value_b": null,
+    "date": "2026-09-30",
+    "source": "Micron earnings call via Mitrade / SEC 8-K",
+    "url": "https://www.mitrade.com/insights/news/live-news/article-0-2129335-20261001"
+   }
+  ],
+  "investments": "FY26 net capex $27.4B and rising; FQ4 R&D $1.9B (~3.5% of revenue). A $4.5B Taiwan fab was reportedly paused (Bloomberg, unverified).",
+  "news_90d": [
+   {
+    "what": "Record FQ4: revenue $54.2B, GAAP GM 86.8%; FQ1 FY27 guide $61.5B +/- $1.5B",
+    "tone": "good",
+    "date": "2026-09-30",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+   },
+   {
+    "what": "Stock fell ~17.5% in one day amid AI-infrastructure and semis selloff (SOX ~-12%)",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "INDmoney",
+    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   },
+   {
+    "what": "Bloomberg reported Micron suspended work on a $4.5B Taiwan memory plant amid a labor dispute (not confirmed by Reuters)",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "Bloomberg via INDmoney",
+    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   }
+  ],
+  "industries_served": [
+   "AI data centers (HBM, server DRAM)",
+   "PCs",
+   "smartphones",
+   "automotive",
+   "industrial",
+   "SSD storage"
+  ],
+  "bottleneck_note": "One of three scaled DRAM/HBM makers (oligopoly with SK Hynix and Samsung) and the only US-based one; CXMT is an emerging China rival.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+   "https://www.mitrade.com/insights/news/live-news/article-0-2129335-20261001",
+   "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+  ],
+  "rev_growth_hist_pct": [
+   256.3,
+   48.9,
+   61.6
+  ],
+  "op_margin_hist_pct": [
+   74.6,
+   26.1,
+   5.2
+  ]
+ },
+ {
+  "ticker": "SKHY",
+  "period": "Q3 2026 (qtr ended Sep 30, 2026); TTM Q4-25 to Q3-26; KRW converted at ~1,331 KRW/USD",
+  "rev_ttm_b": 202.4,
+  "rev_growth_ttm_pct": 220.3,
+  "rev_growth_q_pct": 327.9,
+  "organic_share": 1.0,
+  "gross_margin_pct": null,
+  "gross_margin_prior_pct": null,
+  "op_margin_pct": 79.7,
+  "op_margin_prior_pct": 46.6,
+  "fcf_ttm_b": null,
+  "cash_b": 86.0,
+  "debt_b": 11.9,
+  "pre_revenue": false,
+  "peak_cycle": true,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [
+   {
+    "what": "Long-term agreements (typically 5-year) with 14 major customers covering >50% of 2027-28 capacity",
+    "value_b": null,
+    "date": "2026-10-27",
+    "source": "SK hynix release via Webull/PR Newswire",
+    "url": "https://www.webull.com/news/15822865136734208"
+   }
+  ],
+  "investments": "Yongin Phase 1 enters full operation in 2027; M15X ramping to max capacity by end-2026 for HBM4; infrastructure capex to rise significantly in 2027. ~KRW100T 2026 shareholder return (>=30T dividends, >=60T buybacks).",
+  "news_90d": [
+   {
+    "what": "Record Q3: revenue KRW104.6T (+328%), op profit KRW83.3T; memory supply seen short of demand through 2030",
+    "tone": "good",
+    "date": "2026-10-27",
+    "source": "Korea Times",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261028/sk-hynix-logs-record-q3-operating-profit-of-628-bil"
+   },
+   {
+    "what": "Reportedly adding >=20k wafers/month of HBM back-end capacity at Cheongju P&T6 for 1H27, citing AMD/Broadcom demand (unconfirmed by company)",
+    "tone": "good",
+    "date": "2026-11-15",
+    "source": "TechPowerUp",
+    "url": "https://www.techpowerup.com/354861/sk-hynix-bets-on-hbm4-demand-beyond-nvidia-with-new-equipment-orders"
+   },
+   {
+    "what": "Memory stocks routed in broad AI/semis selloff after South Korean market rout",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "INDmoney",
+    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   }
+  ],
+  "industries_served": [
+   "AI accelerators (HBM)",
+   "data center servers",
+   "smartphones",
+   "PCs",
+   "enterprise SSD"
+  ],
+  "bottleneck_note": "HBM share leader for Nvidia-class accelerators; DRAM oligopoly with Samsung and Micron; long-term agreements raise switching costs.",
+  "sources": [
+   "https://www.webull.com/news/15822865136734208",
+   "https://www.koreatimes.co.kr/business/companies/20261028/sk-hynix-logs-record-q3-operating-profit-of-628-bil",
+   "https://www.storagenewsletter.com/2026/02/10/sk-hynix-fiscal-4q25-and-fy25-financial-results/",
+   "https://index.vn/en/news/sk-hynix-reports-first-quarter-2026-revenue-of-525763-trillion-won-operating-profit-of-376103-trillion-won-and-net-profit-of-403459-trillion-won",
+   "https://www.techpowerup.com/354861/sk-hynix-bets-on-hbm4-demand-beyond-nvidia-with-new-equipment-orders"
+  ],
+  "rev_growth_hist_pct": [
+   46.8,
+   102.0,
+   -26.6
+  ],
+  "op_margin_hist_pct": [
+   48.6,
+   35.5,
+   -23.6
+  ]
+ },
+ {
+  "ticker": "SNDK",
+  "period": "FQ1 FY27 (qtr ended Oct 2, 2026); TTM = FQ2 FY26 to FQ1 FY27",
+  "rev_ttm_b": 28.97,
+  "rev_growth_ttm_pct": 272.4,
+  "rev_growth_q_pct": 377.9,
+  "organic_share": 1.0,
+  "gross_margin_pct": 85.0,
+  "gross_margin_prior_pct": 29.8,
+  "op_margin_pct": 79.6,
+  "op_margin_prior_pct": 7.6,
+  "fcf_ttm_b": 17.37,
+  "cash_b": 5.14,
+  "debt_b": 0.0,
+  "pre_revenue": false,
+  "peak_cycle": true,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [
+   {
+    "what": "Agreements with eight customers expected to cover about half of FY27 bit volumes",
+    "value_b": null,
+    "date": "2026-10-29",
+    "source": "INDmoney (citing Q1 results)",
+    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   }
+  ],
+  "investments": "Minimal capex ($54M in FQ1); NAND output via Kioxia JV. Spent $5.0B on buybacks in the quarter; 8-for-1 split trades Nov 20, 2026.",
+  "news_90d": [
+   {
+    "what": "FQ1 revenue $11.0B (+378%), GAAP GM 85%; FQ2 guide $12.2-12.6B",
+    "tone": "good",
+    "date": "2026-10-29",
+    "source": "SanDisk release",
+    "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results"
+   },
+   {
+    "what": "Stock fell ~22% in one day in AI/semis selloff; already ~56% below its high",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "INDmoney",
+    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   }
+  ],
+  "industries_served": [
+   "AI/data center enterprise SSD",
+   "PCs and smartphones (edge)",
+   "consumer storage"
+  ],
+  "bottleneck_note": "One of a handful of scaled NAND makers (vs Samsung, SK Hynix/Solidigm, Kioxia partner, Micron, YMTC); commodity product with low switching costs.",
+  "sources": [
+   "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+   "https://www.sec.gov/Archives/edgar/data/0002023554/000162828026028879/sndkq3-26ex991xpressrelease.htm",
+   "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash",
+   "https://www.sec.gov/Archives/edgar/data/0002023554/000162828026053346/sndkq4-26ex991xpressrelease.htm"
+  ],
+  "rev_growth_hist_pct": [
+   175.3,
+   10.4,
+   9.5
+  ],
+  "op_margin_hist_pct": [
+   61.2,
+   -18.7,
+   null
+  ]
+ },
+ {
+  "ticker": "P",
+  "period": "Q3 FY27 (qtr ended Nov 1, 2026); TTM to Nov-26",
+  "rev_ttm_b": 4.76,
+  "rev_growth_ttm_pct": 36.6,
+  "rev_growth_q_pct": 51.4,
+  "organic_share": 1.0,
+  "gross_margin_pct": 68.0,
+  "gross_margin_prior_pct": 72.3,
+  "op_margin_pct": 10.3,
+  "op_margin_prior_pct": 5.6,
+  "fcf_ttm_b": 0.34,
+  "cash_b": 1.14,
+  "debt_b": 0.0,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 4.2,
+  "backlog_growth_pct": 44.0,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "Capex rising ($178M in Q3 vs $63M a year ago); acquired 1touch ($125M cash, FY27 YTD). Subscription ARR $2.2B (+20%); RPO $4.2B (+44%).",
+  "news_90d": [
+   {
+    "what": "Q3 FY27 revenue $1.46B (+51%, product +77%); raised FY27 revenue guide to $5.20-5.21B from $5.03-5.07B; GAAP gross margin fell to 68.0% from 72.3% on NAND costs",
+    "tone": "good",
+    "date": "2026-11-18",
+    "source": "Everpure release",
+    "url": "https://www.placera.se/pressmeddelanden/everpure-everpure-announces-third-quarter-fiscal-2027-financial-results-20261118"
+   },
+   {
+    "what": "Free cash flow recovered to $265M in Q3 after negative Q2",
+    "tone": "good",
+    "date": "2026-11-18",
+    "source": "Everpure release",
+    "url": "https://www.placera.se/pressmeddelanden/everpure-everpure-announces-third-quarter-fiscal-2027-financial-results-20261118"
+   }
+  ],
+  "industries_served": [
+   "hyperscale data centers",
+   "enterprise storage",
+   "AI data pipelines",
+   "cloud"
+  ],
+  "bottleneck_note": "Leading all-flash array vendor with Evergreen subscription lock-in; competes with Dell, NetApp, HPE and hyperscaler in-house storage.",
+  "sources": [
+   "https://www.placera.se/pressmeddelanden/everpure-everpure-announces-third-quarter-fiscal-2027-financial-results-20261118",
+   "https://www.placera.se/pressmeddelanden/everpure-everpure-announces-second-quarter-fiscal-2027-financial-results-20260826",
+   "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000015/pstg-ex991q4fy2026.htm"
+  ],
+  "op_margin_adj_pct": 23.6,
+  "rev_growth_hist_pct": [
+   15.6,
+   11.9,
+   2.8
+  ],
+  "op_margin_hist_pct": [
+   3.1,
+   2.7,
+   null
+  ]
+ },
+ {
+  "ticker": "ASML",
+  "period": "Q3 2026 (qtr ended Sep 27, 2026); TTM to Sep-26; EUR converted at assumed ~1.16 USD/EUR",
+  "rev_ttm_b": 45.8,
+  "rev_growth_ttm_pct": 22.6,
+  "rev_growth_q_pct": 55.2,
+  "organic_share": 1.0,
+  "gross_margin_pct": 57.5,
+  "gross_margin_prior_pct": 51.6,
+  "op_margin_pct": 44.4,
+  "op_margin_prior_pct": 32.8,
+  "fcf_ttm_b": 24.36,
+  "cash_b": 14.8,
+  "debt_b": null,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "Plans +30% low-NA EUV and DUV immersion capacity in 2027, studying more for 2028; Q4 R&D ~EUR1.2B (~8% of sales). Customer prepayments (non-current contract liabilities) up to EUR9.3B.",
+  "news_90d": [
+   {
+    "what": "Q3 sales EUR11.7B (+55%); CEO says 2027-28 supply will not fully meet demand; some customers seek 2029-30 orders",
+    "tone": "good",
+    "date": "2026-10-14",
+    "source": "ASML 6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm"
+   },
+   {
+    "what": "Shares fell ~3% on narrow revenue miss vs consensus",
+    "tone": "bad",
+    "date": "2026-10-15",
+    "source": "Beancount analysis",
+    "url": "https://beancount.io/blog/2026/10/20/asml-fy2026-q3-earnings-analysis"
+   },
+   {
+    "what": "Dutch government formally rejected the proposed US MATCH Act (would force allies to align DUV/tool export curbs on China within 150 days); bill still pending",
+    "tone": "mixed",
+    "date": "2026-11-18",
+    "source": "IO+",
+    "url": "https://ioplus.nl/en/posts/dutch-reject-us-match-act-over-asml-export-controls"
+   }
+  ],
+  "industries_served": [
+   "semiconductor foundry/logic",
+   "DRAM/HBM",
+   "NAND"
+  ],
+  "bottleneck_note": "Sole supplier of EUV lithography (monopoly); DUV competitors Nikon and Canon.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm",
+   "https://beancount.io/blog/2026/10/20/asml-fy2026-q3-earnings-analysis",
+   "https://www.asml.com/en/news/press-releases/2026/q1-2026-financial-results",
+   "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/a2026_10x14xpresentation.htm",
+   "https://investor.asml.com/news-releases/news-release-details/q4-2025-financial-results",
+   "https://ioplus.nl/en/posts/dutch-reject-us-match-act-over-asml-export-controls"
+  ],
+  "rev_growth_hist_pct": [
+   15.6,
+   2.6,
+   30.2
+  ],
+  "op_margin_hist_pct": [
+   null,
+   31.9,
+   32.8
+  ]
+ },
+ {
+  "ticker": "AMAT",
+  "period": "FQ4 FY26 (qtr ended Oct 25, 2026); TTM = FY26",
+  "rev_ttm_b": 34.45,
+  "rev_growth_ttm_pct": 21.4,
+  "rev_growth_q_pct": 53.1,
+  "organic_share": 1.0,
+  "gross_margin_pct": 50.4,
+  "gross_margin_prior_pct": 48.0,
+  "op_margin_pct": 35.1,
+  "op_margin_prior_pct": 25.2,
+  "fcf_ttm_b": 6.2,
+  "cash_b": 9.34,
+  "debt_b": 6.53,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "New EPIC Center partners incl. Intel (founding partner), KIOXIA, Besi, UCLA; 15 EPIC engagements total",
+    "value_b": null,
+    "date": "2026-11-12",
+    "source": "AMAT 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/exhibit991q42026earningsre.htm"
+   },
+   {
+    "what": "Accelerated share purchase to raise Besi (hybrid bonding) stake to ~20%",
+    "value_b": null,
+    "date": "2026-11-12",
+    "source": "AMAT 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/exhibit991q42026earningsre.htm"
+   }
+  ],
+  "investments": "FY26 capex $2.67B (incl. Singapore Tampines campus); R&D ~$1.1B/qtr (~11% of revenue); record ~$2.0B Q4 buyback; Besi stake to ~20%.",
+  "news_90d": [
+   {
+    "what": "FQ4 revenue $10.41B (+53%), GAAP op margin 35.1%; FQ1 FY27 guide $11.1B +/- $0.5B, EPS guide above consensus; China share fell to 25%",
+    "tone": "good",
+    "date": "2026-11-12",
+    "source": "AMAT 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/exhibit991q42026earningsre.htm"
+   },
+   {
+    "what": "Semis selloff: Philadelphia Semiconductor Index fell ~12% in a day",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "INDmoney",
+    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   },
+   {
+    "what": "Dutch government formally rejected the proposed US MATCH Act (would force allies to align DUV/tool export curbs on China within 150 days); bill still pending",
+    "tone": "mixed",
+    "date": "2026-11-18",
+    "source": "IO+",
+    "url": "https://ioplus.nl/en/posts/dutch-reject-us-match-act-over-asml-export-controls"
+   }
+  ],
+  "industries_served": [
+   "semiconductor foundry/logic",
+   "DRAM/HBM",
+   "NAND",
+   "advanced packaging",
+   "displays"
+  ],
+  "bottleneck_note": "Largest WFE supplier with broadest deposition/materials-engineering portfolio; competes with Lam, Tokyo Electron, KLA.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000006951/000162828026073360/exhibit991q42026earningsre.htm",
+   "https://investinglive.com/stocks/applied-materials-beats-on-q4-and-guides-above-forecasts-as-chip-equipment-demand-holds/",
+   "https://ioplus.nl/en/posts/dutch-reject-us-match-act-over-asml-export-controls"
+  ],
+  "rev_growth_hist_pct": [
+   21.4,
+   4.4,
+   2.5
+  ],
+  "op_margin_hist_pct": [
+   32.2,
+   29.2,
+   28.9
+  ]
+ },
+ {
+  "ticker": "LRCX",
+  "period": "FQ1 FY27 (qtr ended Sep 27, 2026); TTM to Sep-26",
+  "rev_ttm_b": 26.13,
+  "rev_growth_ttm_pct": 33.4,
+  "rev_growth_q_pct": 54.4,
+  "organic_share": 1.0,
+  "gross_margin_pct": 52.3,
+  "gross_margin_prior_pct": 50.4,
+  "op_margin_pct": 40.0,
+  "op_margin_prior_pct": 34.4,
+  "fcf_ttm_b": null,
+  "cash_b": 7.44,
+  "debt_b": 3.73,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "R&D $666M/qtr (~8% of revenue); capex $258M in quarter.",
+  "news_90d": [
+   {
+    "what": "Sep-qtr revenue $8.22B (+54%); Dec-qtr guide $8.60B; China 35% of revenue",
+    "tone": "good",
+    "date": "2026-10-21",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm"
+   },
+   {
+    "what": "Stock fell 6.7% in chip selloff ahead of Nvidia results, no company-specific news",
+    "tone": "bad",
+    "date": "2026-11-16",
+    "source": "Trefis",
+    "url": "https://www.trefis.com/stock/lrcx/articles/625813/why-did-lam-research-stock-fall-nearly-7/2026-11-17"
+   },
+   {
+    "what": "Dutch government formally rejected the proposed US MATCH Act (would force allies to align DUV/tool export curbs on China within 150 days); bill still pending",
+    "tone": "mixed",
+    "date": "2026-11-18",
+    "source": "IO+",
+    "url": "https://ioplus.nl/en/posts/dutch-reject-us-match-act-over-asml-export-controls"
+   }
+  ],
+  "industries_served": [
+   "NAND",
+   "DRAM/HBM",
+   "semiconductor foundry/logic",
+   "advanced packaging"
+  ],
+  "bottleneck_note": "Etch/deposition leader, dominant in high-aspect-ratio NAND etch; competes with Applied Materials and Tokyo Electron.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
+   "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000033/lrcx_exhibitx991xq4x2026.htm",
+   "https://www.trefis.com/stock/lrcx/articles/625813/why-did-lam-research-stock-fall-nearly-7/2026-11-17"
+  ],
+  "rev_growth_hist_pct": [
+   26.0,
+   23.7,
+   -14.5
+  ],
+  "op_margin_hist_pct": [
+   35.3,
+   32.0,
+   28.6
+  ]
+ },
+ {
+  "ticker": "KLAC",
+  "period": "FQ1 FY27 (qtr ended Sep 30, 2026); TTM to Sep-26",
+  "rev_ttm_b": 14.51,
+  "rev_growth_ttm_pct": 15.8,
+  "rev_growth_q_pct": 28.9,
+  "organic_share": 1.0,
+  "gross_margin_pct": 61.8,
+  "gross_margin_prior_pct": 61.3,
+  "op_margin_pct": 45.0,
+  "op_margin_prior_pct": 41.7,
+  "fcf_ttm_b": 4.04,
+  "cash_b": 4.74,
+  "debt_b": 5.72,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "R&D $395M/qtr (~10% of revenue); 10-for-1 stock split effective Jun 2026.",
+  "news_90d": [
+   {
+    "what": "FQ1 revenue $4.14B (+29%); Dec-qtr guide $4.7B (+/-0.2B)",
+    "tone": "good",
+    "date": "2026-10-28",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000319201/000031920126000032/exhibit991earningsrelease0.htm"
+   },
+   {
+    "what": "Semis selloff: Philadelphia Semiconductor Index fell ~12% in a day",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "INDmoney",
+    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   }
+  ],
+  "industries_served": [
+   "semiconductor foundry/logic",
+   "DRAM/HBM",
+   "NAND",
+   "advanced packaging"
+  ],
+  "bottleneck_note": "Dominant process-control/inspection supplier (majority share), highest margins in WFE; competitors Applied Materials, Onto, Hitachi High-Tech.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000319201/000031920126000032/exhibit991earningsrelease0.htm",
+   "https://www.placera.se/pressmeddelanden/kla-corporation-reports-fiscal-2026-fourth-quarter-and-full-year-results-20260728"
+  ],
+  "rev_growth_hist_pct": [
+   11.7,
+   23.9,
+   -6.5
+  ],
+  "op_margin_hist_pct": [
+   41.7,
+   39.3,
+   null
+  ]
+ },
+ {
+  "ticker": "TER",
+  "period": "Q3 2026 (qtr ended Sep 27, 2026); TTM to Sep-26",
+  "rev_ttm_b": 5.0,
+  "rev_growth_ttm_pct": 74.9,
+  "rev_growth_q_pct": 69.8,
+  "organic_share": null,
+  "gross_margin_pct": 59.1,
+  "gross_margin_prior_pct": 58.4,
+  "op_margin_pct": 30.8,
+  "op_margin_prior_pct": 18.9,
+  "fcf_ttm_b": 1.02,
+  "cash_b": 0.62,
+  "debt_b": 0.0,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "R&D $163M/qtr (~12% of revenue); $166M of acquisitions in 9M 2026; repaid revolver to zero debt.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue $1.31B (+70%) beat high end of guidance; memory test records; robotics turned profitable",
+    "tone": "good",
+    "date": "2026-10-27",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000097210/000119312526434981/ter-ex99_1.htm"
+   },
+   {
+    "what": "Q4 guide $1.25-1.35B, roughly flat sequentially",
+    "tone": "mixed",
+    "date": "2026-10-27",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000097210/000119312526434981/ter-ex99_1.htm"
+   }
+  ],
+  "industries_served": [
+   "AI/compute SoC test",
+   "memory/HBM test",
+   "hard disk drive test",
+   "industrial robotics"
+  ],
+  "bottleneck_note": "ATE duopoly with Advantest (Advantest stronger in GPU/HBM test); robotics faces many competitors.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000097210/000119312526434981/ter-ex99_1.htm",
+   "https://www.sec.gov/Archives/edgar/data/97210/000119312526034348/ter-ex99_1.htm"
+  ],
+  "rev_growth_hist_pct": [
+   13.1,
+   5.4,
+   -15.2
+  ],
+  "op_margin_hist_pct": [
+   20.4,
+   21.1,
+   null
+  ]
+ },
+ {
+  "ticker": "SNPS",
+  "period": "FQ3 FY26 (qtr ended Jul 31, 2026); TTM to Jul-26 (FQ4 due Dec 8, 2026)",
+  "rev_ttm_b": 9.42,
+  "rev_growth_ttm_pct": 46.3,
+  "rev_growth_q_pct": 42.4,
+  "organic_share": 0.1,
+  "gross_margin_pct": 72.6,
+  "gross_margin_prior_pct": 78.1,
+  "op_margin_pct": 14.4,
+  "op_margin_prior_pct": 9.5,
+  "fcf_ttm_b": null,
+  "cash_b": 3.61,
+  "debt_b": 10.04,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "R&D $720M/qtr (~29% of revenue); $2.0B private-placement equity raised in FY26; repaid $3.5B debt; divested Optical Solutions and Processor IP.",
+  "news_90d": [
+   {
+    "what": "Raised FY26 revenue guide to $9.69-9.74B and FCF to ~$2.6B; Q3 beat high end of guidance",
+    "tone": "good",
+    "date": "2026-08-26",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526368620/d157153dex991.htm"
+   },
+   {
+    "what": "FY26 restructuring charges guided to $380-410M",
+    "tone": "bad",
+    "date": "2026-08-26",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526368620/d157153dex991.htm"
+   }
+  ],
+  "industries_served": [
+   "semiconductor design",
+   "AI chip design",
+   "automotive",
+   "aerospace/simulation",
+   "industrial"
+  ],
+  "bottleneck_note": "EDA duopoly with Cadence (Siemens EDA distant third) plus Ansys simulation; very high switching costs.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526368620/d157153dex991.htm",
+   "https://www.sec.gov/Archives/edgar/data/883241/000119312525314200/d29055dex991.htm"
+  ],
+  "rev_growth_hist_pct": [
+   15.1,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   13.0,
+   22.1,
+   null
+  ]
+ },
+ {
+  "ticker": "CDNS",
+  "period": "Q3 2026 (qtr ended Sep 30, 2026); TTM to Sep-26",
+  "rev_ttm_b": 6.13,
+  "rev_growth_ttm_pct": 17.6,
+  "rev_growth_q_pct": 22.0,
+  "organic_share": null,
+  "gross_margin_pct": 85.6,
+  "gross_margin_prior_pct": 86.4,
+  "op_margin_pct": 26.2,
+  "op_margin_prior_pct": 31.8,
+  "fcf_ttm_b": null,
+  "cash_b": 1.45,
+  "debt_b": 2.63,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 8.2,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "R&D $538M/qtr (~33% of revenue); $2.14B spent on acquisitions in 9M 2026; new $2.5B buyback authorization.",
+  "news_90d": [
+   {
+    "what": "Raised FY26 revenue guide to $6.387-6.417B (~21% growth); record $8.2B backlog",
+    "tone": "good",
+    "date": "2026-10-26",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm"
+   },
+   {
+    "what": "Launched Maestro domain-specific AI models; >100 AI Super Agent customer engagements",
+    "tone": "good",
+    "date": "2026-10-26",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm"
+   }
+  ],
+  "industries_served": [
+   "semiconductor design",
+   "AI chip design",
+   "systems analysis",
+   "automotive",
+   "aerospace"
+  ],
+  "bottleneck_note": "EDA duopoly with Synopsys (Siemens EDA third); deep workflow lock-in and subscription model.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm",
+   "https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Financial-Results/default.aspx"
+  ],
+  "rev_growth_hist_pct": [
+   14.1,
+   13.5,
+   14.8
+  ],
+  "op_margin_hist_pct": [
+   28.2,
+   29.1,
+   30.6
+  ]
+ }
+]

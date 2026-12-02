@@ -1,0 +1,788 @@
+[
+ {
+  "ticker": "CRWD",
+  "period": "Q3 FY27 (qtr ended Oct 31, 2026); TTM to Oct-26",
+  "rev_ttm_b": 5.75,
+  "rev_growth_ttm_pct": 25.9,
+  "rev_growth_q_pct": 28.3,
+  "organic_share": null,
+  "gross_margin_pct": 75.9,
+  "gross_margin_prior_pct": 75.2,
+  "op_margin_pct": -0.1,
+  "op_margin_prior_pct": -5.0,
+  "fcf_ttm_b": 1.7,
+  "cash_b": 5.37,
+  "debt_b": 0.75,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "Definitive agreement to acquire Zscaler in all-stock deal (1.135 CRWD shares per ZS share; close expected 2H FY28)",
+    "value_b": 43.9,
+    "date": "2026-11-23",
+    "source": "Zscaler 8-K / AP",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm"
+   },
+   {
+    "what": "Agreed to acquire Fiddler (AI observability); completed Dreadnode (AI security testing) acquisition",
+    "value_b": null,
+    "date": "2026-11-23",
+    "source": "CrowdStrike 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm"
+   }
+  ],
+  "investments": "9M FY27 capex $385M (~1.9x prior year) plus $881M cash acquisitions; pending ~$43.9B all-stock Zscaler deal (CRWD holders ~84% pro forma), Fiddler deal; Dreadnode acquired.",
+  "news_90d": [
+   {
+    "what": "Agreed to buy Zscaler for ~$43.9B in stock (34% premium, ~$500M cost synergy target); CRWD fell >7% premarket",
+    "tone": "mixed",
+    "date": "2026-11-23",
+    "source": "AP via ABC News",
+    "url": "https://abcnews.com/Business/wireStory/crowdstrike-acquire-zscaler-44-billion-deal-create-cybersecurity-138373706"
+   },
+   {
+    "what": "Q3 FY27 revenue +28% to $1.58B, record net new ARR $419M (+58%), ARR $6.26B (+27%); FY27 net new ARR growth guide raised to ~45%; GAAP op loss near breakeven",
+    "tone": "good",
+    "date": "2026-11-23",
+    "source": "CrowdStrike 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm"
+   }
+  ],
+  "industries_served": [
+   "enterprise endpoint security",
+   "cloud security",
+   "identity protection",
+   "SIEM/SecOps",
+   "AI security",
+   "government"
+  ],
+  "bottleneck_note": "Leading endpoint/XDR platform with telemetry data moat and high multi-module adoption; moderate-high switching costs. Competitors: Microsoft Defender, Palo Alto, SentinelOne.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm",
+   "https://abcnews.com/Business/wireStory/crowdstrike-acquire-zscaler-44-billion-deal-create-cybersecurity-138373706",
+   "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000007/crwd-20260303xex991.htm"
+  ],
+  "op_margin_adj_pct": 25.6,
+  "rev_growth_hist_pct": [
+   21.7,
+   29.4,
+   36.3
+  ],
+  "op_margin_hist_pct": [
+   -6.1,
+   -2.9,
+   null
+  ]
+ },
+ {
+  "ticker": "NET",
+  "period": "Q3 2026 (qtr ended Sep 30, 2026); TTM to Sep-26",
+  "rev_ttm_b": 2.73,
+  "rev_growth_ttm_pct": 35.7,
+  "rev_growth_q_pct": 39.2,
+  "organic_share": 1.0,
+  "gross_margin_pct": 71.2,
+  "gross_margin_prior_pct": 74.0,
+  "op_margin_pct": -8.7,
+  "op_margin_prior_pct": -6.7,
+  "fcf_ttm_b": 0.32,
+  "cash_b": 5.13,
+  "debt_b": 4.44,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": 122.0,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 2.88,
+  "backlog_growth_pct": 34.0,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "Acquired Deno Land (Deno JavaScript runtime) for ~$26.5M cash",
+    "value_b": 0.0265,
+    "date": "2026-10-08",
+    "source": "The New Stack",
+    "url": "https://thenewstack.io/cloudflare-acquires-deno-ryan-dahl/"
+   }
+  ],
+  "investments": "Capex up ~44% YoY for AI inference capacity; Oct 2026 compute/colocation commitments ~$461M over 3-10 years; acquired VoidZero (Jun) and Deno (Oct); convertibles $4.4B.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +39% to $782.5M; FY26 guide raised to ~$2.96B (+37%); now expects GAAP profitability in Q4 2026; long-term op margin target raised to 30%+; GAAP gross margin down ~3 pts on AI capex",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "Cloudflare 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000060/q326exhibit991.htm"
+   },
+   {
+    "what": "Former Splunk CRO Christian Smith named President of Revenue, succeeding Mark Anderson",
+    "tone": "mixed",
+    "date": "2026-11-05",
+    "source": "PPC Land",
+    "url": "https://ppc.land/cloudflare-revenue-gains-39-to-782-5m-fastest-growth-in-nearly-four-years/"
+   }
+  ],
+  "industries_served": [
+   "CDN/edge networking",
+   "zero trust/SASE",
+   "application security",
+   "developer platform/AI inference",
+   "enterprise"
+  ],
+  "bottleneck_note": "One of few global edge networks at scale (~20% of web traffic); strong network effects. Competitors: Akamai, Zscaler, Fastly, hyperscalers.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000060/q326exhibit991.htm",
+   "https://www.businesswire.com/news/home/20260210624682/en/Cloudflare-Announces-Fourth-Quarter-and-Fiscal-Year-2025-Financial-Results/",
+   "https://247wallst.com/cards/cloudflare-q3-2026-earnings-net-01m6psg0byw1kqkd514aq3zgkb",
+   "https://ppc.land/cloudflare-revenue-gains-39-to-782-5m-fastest-growth-in-nearly-four-years/"
+  ],
+  "rev_growth_hist_pct": [
+   29.8,
+   28.8,
+   33.0
+  ],
+  "op_margin_hist_pct": [
+   -9.6,
+   -9.3,
+   null
+  ]
+ },
+ {
+  "ticker": "ZS",
+  "period": "Q1 FY27 (qtr ended Oct 31, 2026); TTM to Oct-26",
+  "rev_ttm_b": 3.51,
+  "rev_growth_ttm_pct": 24.0,
+  "rev_growth_q_pct": 20.5,
+  "organic_share": 1.0,
+  "gross_margin_pct": 77.1,
+  "gross_margin_prior_pct": 76.6,
+  "op_margin_pct": -3.5,
+  "op_margin_prior_pct": -4.6,
+  "fcf_ttm_b": 0.78,
+  "cash_b": 3.89,
+  "debt_b": 1.7,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 7.29,
+  "backlog_growth_pct": 23.0,
+  "guidance": "none",
+  "contracts_90d": [
+   {
+    "what": "Definitive agreement to be acquired by CrowdStrike in all-stock deal (~$260/share implied, 34% premium; founder holding ~34% signed voting agreement)",
+    "value_b": 43.9,
+    "date": "2026-11-23",
+    "source": "Zscaler 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm"
+   }
+  ],
+  "investments": "Q1 capex $107M vs $17M a year ago (FCF margin 44% vs 52%); Red Canary (MDR) acquired in Q1 FY26 now lapped; pending sale to CrowdStrike.",
+  "news_90d": [
+   {
+    "what": "Agreed to be acquired by CrowdStrike for ~$43.9B in stock; ZS shares rose ~20% premarket",
+    "tone": "good",
+    "date": "2026-11-23",
+    "source": "AP via ABC News",
+    "url": "https://abcnews.com/Business/wireStory/crowdstrike-acquire-zscaler-44-billion-deal-create-cybersecurity-138373706"
+   },
+   {
+    "what": "Q1 FY27 revenue +20%, ARR $3.88B (+21%), RPO $7.3B (+23%); withdrew FY27 guidance and canceled earnings call due to pending deal",
+    "tone": "mixed",
+    "date": "2026-11-23",
+    "source": "Zscaler 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526470942/d255961dex991.htm"
+   }
+  ],
+  "industries_served": [
+   "enterprise network security",
+   "zero trust/SSE",
+   "cloud workload security",
+   "SecOps/MDR",
+   "government"
+  ],
+  "bottleneck_note": "Largest pure-play security service edge cloud; sticky inline deployment. Competitors: Palo Alto (Prisma), Netskope, Cloudflare, Cisco.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526470942/d255961dex991.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm",
+   "https://abcnews.com/Business/wireStory/crowdstrike-acquire-zscaler-44-billion-deal-create-cybersecurity-138373706",
+   "https://www.sec.gov/Archives/edgar/data/0001713683/000171368326000156/zs-07312026_991.htm"
+  ],
+  "op_margin_adj_pct": 24.3,
+  "rev_growth_hist_pct": [
+   25.4,
+   23.3,
+   34.1
+  ],
+  "op_margin_hist_pct": [
+   -4.0,
+   -4.8,
+   null
+  ]
+ },
+ {
+  "ticker": "PANW",
+  "period": "Q1 FY27 (qtr ended Oct 31, 2026); TTM to Oct-26",
+  "rev_ttm_b": 12.45,
+  "rev_growth_ttm_pct": 30.3,
+  "rev_growth_q_pct": 39.2,
+  "organic_share": null,
+  "gross_margin_pct": 68.0,
+  "gross_margin_prior_pct": 74.2,
+  "op_margin_pct": 2.8,
+  "op_margin_prior_pct": 12.5,
+  "fcf_ttm_b": 4.27,
+  "cash_b": 3.06,
+  "debt_b": 1.93,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 21.0,
+  "backlog_growth_pct": 35.0,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "Announced intent to acquire Applied Compute (terms not disclosed)",
+    "value_b": null,
+    "date": "2026-11-18",
+    "source": "PANW 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm"
+   }
+  ],
+  "investments": "CyberArk integration (goodwill ~$22B); long-term investments rose to $6.1B; serial AI-security tuck-ins (Console, Koi, Applied Compute pending). R&D % not collected.",
+  "news_90d": [
+   {
+    "what": "Q1 FY27 revenue +39% to $3.45B, NGS ARR $9.73B (+66%); FY27 guide materially raised to $14.52-14.57B revenue",
+    "tone": "good",
+    "date": "2026-11-18",
+    "source": "PANW 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm"
+   },
+   {
+    "what": "GAAP operating margin fell to 2.8% from 12.5% on CyberArk amortization/integration costs; $1.93B convertibles now current",
+    "tone": "bad",
+    "date": "2026-11-18",
+    "source": "PANW 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm"
+   }
+  ],
+  "industries_served": [
+   "network security/firewalls",
+   "cloud security",
+   "SecOps",
+   "identity/privileged access",
+   "enterprise",
+   "government"
+  ],
+  "bottleneck_note": "Largest security platform consolidator; firewall installed base and broad platform create high switching costs. Competitors: Fortinet, Cisco, CrowdStrike, Zscaler, Microsoft.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000019/ex991q426earningsrelease.htm"
+  ],
+  "op_margin_adj_pct": 30.7,
+  "rev_growth_hist_pct": [
+   24.5,
+   14.9,
+   16.5
+  ],
+  "op_margin_hist_pct": [
+   6.1,
+   13.5,
+   null
+  ]
+ },
+ {
+  "ticker": "OKTA",
+  "period": "Q2 FY27 (qtr ended Jul 31, 2026)",
+  "rev_ttm_b": null,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 11.0,
+  "organic_share": 1.0,
+  "gross_margin_pct": null,
+  "gross_margin_prior_pct": null,
+  "op_margin_pct": 13.3,
+  "op_margin_prior_pct": 6.0,
+  "fcf_ttm_b": null,
+  "cash_b": 2.3,
+  "debt_b": 0.0,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": 107.0,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 4.86,
+  "backlog_growth_pct": 17.0,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "Shifting professional services to partners (~1pt revenue headwind); settled remaining $350M 2026 convertible notes in cash.",
+  "news_90d": [],
+  "industries_served": [
+   "workforce identity",
+   "customer identity (Auth0)",
+   "AI agent identity",
+   "enterprise",
+   "public sector"
+  ],
+  "bottleneck_note": "Leading independent identity provider; meaningful switching costs but Microsoft Entra bundling and Palo Alto/CyberArk compete hard.",
+  "sources": [
+   "https://www.okta.com/newsroom/press-releases/okta-announces-second-quarter-2027-financial-results/",
+   "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000016/okta-1312026_ex991.htm",
+   "https://s205.q4cdn.com/566291348/files/doc_financials/2027/q2/Q2FY27PostedCommentaryforwebsite.pdf"
+  ],
+  "rev_size_est_b": 2.9,
+  "rev_growth_hist_pct": [
+   11.8,
+   15.3,
+   21.8
+  ],
+  "op_margin_hist_pct": [
+   5.1,
+   -2.8,
+   null
+  ]
+ },
+ {
+  "ticker": "S",
+  "period": "Q2 FY27 (qtr ended Jul 31, 2026); TTM to Jul-26",
+  "rev_ttm_b": 1.1,
+  "rev_growth_ttm_pct": 21.1,
+  "rev_growth_q_pct": 20.6,
+  "organic_share": null,
+  "gross_margin_pct": 72.1,
+  "gross_margin_prior_pct": 75.0,
+  "op_margin_pct": -31.1,
+  "op_margin_prior_pct": -33.3,
+  "fcf_ttm_b": 0.031,
+  "cash_b": 0.81,
+  "debt_b": 0.0,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "Expanding into AI SIEM/data lake and AI-prompt security (Prompt Security, Observo AI); FY27 includes ~$31M ITA cash tax payments.",
+  "news_90d": [],
+  "industries_served": [
+   "endpoint/XDR security",
+   "cloud security",
+   "SIEM/data lake",
+   "AI security",
+   "enterprise",
+   "SMB/MSSP"
+  ],
+  "bottleneck_note": "Credible #3 endpoint vendor but sub-scale; low switching barrier vs CrowdStrike, Microsoft and Palo Alto.",
+  "sources": [
+   "https://s28.q4cdn.com/399982429/files/doc_financials/2027/q2/SentinelOne-Q2-27-Earnings-Press-Release.pdf",
+   "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000014/sentineloneq426exhibit991.htm"
+  ],
+  "rev_growth_hist_pct": [
+   21.9,
+   32.2,
+   47.1
+  ],
+  "op_margin_hist_pct": [
+   -32.1,
+   -40.1,
+   null
+  ]
+ },
+ {
+  "ticker": "RBRK",
+  "period": "Q2 FY27 (qtr ended Jul 31, 2026)",
+  "rev_ttm_b": null,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 37.9,
+  "organic_share": null,
+  "gross_margin_pct": 78.4,
+  "gross_margin_prior_pct": 79.5,
+  "op_margin_pct": null,
+  "op_margin_prior_pct": null,
+  "fcf_ttm_b": null,
+  "cash_b": 1.75,
+  "debt_b": 1.13,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "Acquired Strata.io for identity resilience; FY27 FCF guide $323-333M. Subscription ARR $1.66B (+33%), Cloud ARR $1.48B (+39%).",
+  "news_90d": [],
+  "industries_served": [
+   "data backup/cyber recovery",
+   "data security posture",
+   "identity resilience",
+   "AI data governance",
+   "enterprise"
+  ],
+  "bottleneck_note": "Strong cyber-recovery position with sticky backup data; competitors Cohesity/Veritas, Commvault, Veeam, and platform vendors.",
+  "sources": [
+   "https://www.rubrik.com/company/newsroom/press-releases/26/rubrik-reports-second-quarter-fiscal-year-2027-financial-results",
+   "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000004/rubrikinc-991pressrelease1.htm"
+  ],
+  "rev_size_est_b": 1.6,
+  "rev_growth_hist_pct": [
+   48.5,
+   41.2,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -26.2,
+   -127.9,
+   null
+  ]
+ },
+ {
+  "ticker": "IONQ",
+  "period": "Q3 2026 (qtr ended Sep 30, 2026); TTM to Sep-26",
+  "rev_ttm_b": 0.38,
+  "rev_growth_ttm_pct": 377.0,
+  "rev_growth_q_pct": 336.0,
+  "organic_share": 0.35,
+  "gross_margin_pct": 21.9,
+  "gross_margin_prior_pct": 46.7,
+  "op_margin_pct": -249.0,
+  "op_margin_prior_pct": -423.0,
+  "fcf_ttm_b": null,
+  "cash_b": 1.66,
+  "debt_b": 0.07,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 1.2,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "SDT multi-product contract (Superion 256 + quantum memory)",
+    "value_b": 0.033,
+    "date": "2026-11-05",
+    "source": "IonQ 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm"
+   },
+   {
+    "what": "DARPA optical atomic clocks contract ($28M + $30M option)",
+    "value_b": 0.028,
+    "date": "2026-11-05",
+    "source": "IonQ 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm"
+   },
+   {
+    "what": "Florida International University Superion 256 deployment",
+    "value_b": 0.025,
+    "date": "2026-11-05",
+    "source": "IonQ 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm"
+   }
+  ],
+  "investments": "Roll-up strategy: SkyWater foundry ($926M cash for acquisitions in 9M), Elisity announced; $2.0B equity offering closed Oct 16, 2026 (pro forma cash $3.7B). 9M 2026 operating cash burn $570M plus $35M capex.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue $174M (48% from SkyWater foundry); FY26 guide raised to $505-515M; RPO $1.2B",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "IonQ release",
+    "url": "https://ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion"
+   },
+   {
+    "what": "$2.0B equity offering closed (dilution)",
+    "tone": "bad",
+    "date": "2026-10-16",
+    "source": "IonQ release",
+    "url": "https://ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion"
+   },
+   {
+    "what": "Advanced to Stage C of DARPA Quantum Benchmarking Initiative (up to $300M potential)",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "IonQ 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm"
+   }
+  ],
+  "industries_served": [
+   "quantum computing",
+   "quantum networking/security",
+   "sensing/timing",
+   "semiconductor foundry",
+   "government/defense",
+   "academia"
+  ],
+  "bottleneck_note": "Largest quantum pure-play by revenue; trapped-ion tech competes with IBM, Google, Quantinuum, and other modalities; moat unproven.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm",
+   "https://ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion",
+   "https://ionq.com/news/ionq-announces-fourth-quarter-and-full-year-2025-financial-results"
+  ],
+  "rev_growth_hist_pct": [
+   202.0,
+   95.0,
+   null
+  ],
+  "op_margin_hist_pct": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "ticker": "RGTI",
+  "period": "Q3 2026 (qtr ended Sep 30, 2026); TTM to Sep-26",
+  "rev_ttm_b": 0.0128,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": -27.5,
+  "organic_share": 1.0,
+  "gross_margin_pct": 61.0,
+  "gross_margin_prior_pct": 21.0,
+  "op_margin_pct": -2371.0,
+  "op_margin_prior_pct": -1079.0,
+  "fcf_ttm_b": null,
+  "cash_b": 0.5,
+  "debt_b": 0.0,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [
+   {
+    "what": "Definitive CHIPS Act R&D agreement with US Commerce Dept for up to $100M (signed Sep 2026; government takes minority equity stake)",
+    "value_b": 0.1,
+    "date": "2026-11-10",
+    "source": "Rigetti 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001838359/000110465926125152/rgti-ex99d1.htm"
+   },
+   {
+    "what": "C-DAC (India) system sale; customer acceptance expected Q4 2026",
+    "value_b": null,
+    "date": "2026-11-10",
+    "source": "Rigetti 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001838359/000110465926125152/rgti-ex99d1.htm"
+   }
+  ],
+  "investments": "9M 2026 capex $42.6M (3x prior year) and operating cash burn $49M; up to $100M CHIPS Act funding for readout electronics, cryogenics and fab.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue fell to $1.4M from $1.9M; operating loss widened to $33M; FY26 revenue ~ $20M expected if C-DAC accepted",
+    "tone": "bad",
+    "date": "2026-11-10",
+    "source": "Rigetti 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001838359/000110465926125152/rgti-ex99d1.htm"
+   },
+   {
+    "what": "Cepheus-1-108Q hit 99.5% median two-qubit fidelity; roadmap to 300+ qubits by mid-2028",
+    "tone": "good",
+    "date": "2026-11-10",
+    "source": "The Quantum Insider",
+    "url": "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/"
+   }
+  ],
+  "industries_served": [
+   "quantum computing",
+   "government/defense research",
+   "academia",
+   "HPC"
+  ],
+  "bottleneck_note": "Small superconducting QPU maker; competes with IBM and Google on fidelity with far less scale; low moat.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001838359/000110465926125152/rgti-ex99d1.htm",
+   "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/",
+   "https://quantumcomputingreport.com/rigetti-computing-reports-fourth-quarter-and-full-year-2025-financial-results/"
+  ],
+  "rev_size_est_b": 0.02,
+  "rev_growth_hist_pct": [
+   -34.3,
+   -10.0,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -1193.0,
+   -634.0,
+   null
+  ]
+ },
+ {
+  "ticker": "QBTS",
+  "period": "Q3 2026 (qtr ended Sep 30, 2026); TTM to Sep-26",
+  "rev_ttm_b": 0.0132,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 21.0,
+  "organic_share": null,
+  "gross_margin_pct": 52.9,
+  "gross_margin_prior_pct": 71.4,
+  "op_margin_pct": -1189.0,
+  "op_margin_prior_pct": -749.0,
+  "fcf_ttm_b": null,
+  "cash_b": 0.5,
+  "debt_b": 0.042,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 0.0383,
+  "backlog_growth_pct": 1221.0,
+  "guidance": "none",
+  "contracts_90d": [
+   {
+    "what": "Definitive agreement with US Commerce Dept for up to $100M CHIPS Act funding (milestone-based)",
+    "value_b": 0.1,
+    "date": "2026-11-10",
+    "source": "D-Wave 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
+   },
+   {
+    "what": "Multi-year process development/manufacturing agreement with SkyWater; CGI partnership; LG CNS MOU",
+    "value_b": null,
+    "date": "2026-11-10",
+    "source": "D-Wave 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
+   }
+  ],
+  "investments": "Quantum Circuits acquisition ($253M net cash, Jan 2026) adds gate-model roadmap; 9M 2026 operating cash burn $109M plus $13M capex; up to $100M CHIPS funding.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +21% to $4.5M but gross margin fell to 53% and operating loss nearly doubled to $53.5M; Q3 bookings -19%",
+    "tone": "bad",
+    "date": "2026-11-10",
+    "source": "D-Wave 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
+   },
+   {
+    "what": "Delivered Italy's first annealing system; NTT DOCOMO put second app into production",
+    "tone": "good",
+    "date": "2026-11-10",
+    "source": "D-Wave 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
+   }
+  ],
+  "industries_served": [
+   "quantum annealing/optimization",
+   "logistics/manufacturing",
+   "government",
+   "research"
+  ],
+  "bottleneck_note": "Only commercial-scale quantum annealer vendor (niche moat), but gate-model rivals (IBM, Google, IonQ) threaten; lumpy system sales.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm",
+   "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-reports-fourth-quarter-and-year-end-2025-results/"
+  ],
+  "rev_growth_hist_pct": [
+   179.5,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -408.0,
+   -877.0,
+   null
+  ]
+ },
+ {
+  "ticker": "QUBT",
+  "period": "Q3 2026 (qtr ended Sep 30, 2026); TTM to Sep-26",
+  "rev_ttm_b": 0.0189,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 2374.0,
+  "organic_share": 0.0,
+  "gross_margin_pct": 4.5,
+  "gross_margin_prior_pct": 32.8,
+  "op_margin_pct": -301.0,
+  "op_margin_prior_pct": -2708.0,
+  "fcf_ttm_b": null,
+  "cash_b": 1.3,
+  "debt_b": 0.0,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 0.0391,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [
+   {
+    "what": "Framework agreement with Hamad Bin Khalifa University (Qatar) incl. Dirac-3 cloud access (signed Sep 2026)",
+    "value_b": null,
+    "date": "2026-11-09",
+    "source": "QCi 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001758009/000162828026072163/q3-26earningspressreleasex.htm"
+   }
+  ],
+  "investments": "Three acquisitions in H1 2026 (LSI, NuCrypt, NHanced); PP&E rose to $43M from $13M building TFLN photonic foundry; ~$1.3B cash and investments.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue $9.5M (vs $0.4M) driven mainly by acquired LSI/NuCrypt/NHanced units; gross margin 4.5%; operating loss $28.6M",
+    "tone": "mixed",
+    "date": "2026-11-09",
+    "source": "QCi 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001758009/000162828026072163/q3-26earningspressreleasex.htm"
+   }
+  ],
+  "industries_served": [
+   "photonic chips/foundry",
+   "quantum computing",
+   "sensing",
+   "government research"
+  ],
+  "bottleneck_note": "Early-stage photonics/foundry player with mostly acquired revenue and unproven tech; no meaningful moat.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001758009/000162828026072163/q3-26earningspressreleasex.htm",
+   "https://www.sec.gov/Archives/edgar/data/1758009/000121390026022316/ea027921901ex99-1_quantum.htm"
+  ],
+  "rev_size_est_b": 0.02,
+  "rev_growth_hist_pct": [
+   82.8,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -7489.0,
+   -6954.0,
+   null
+  ]
+ }
+]

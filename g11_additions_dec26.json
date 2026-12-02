@@ -1,0 +1,722 @@
+[
+ {
+  "ticker": "QCOM",
+  "period": "Q4 FY26 (Sep-26)",
+  "rev_ttm_b": 43.12,
+  "rev_growth_ttm_pct": -2.6,
+  "rev_growth_q_pct": -8.4,
+  "organic_share": null,
+  "gross_margin_pct": 50.7,
+  "gross_margin_prior_pct": 55.3,
+  "op_margin_pct": 13.1,
+  "op_margin_prior_pct": 25.9,
+  "rev_growth_hist_pct": [
+   -2.6,
+   13.7,
+   8.8
+  ],
+  "op_margin_hist_pct": [
+   20.1,
+   27.9,
+   25.9
+  ],
+  "fcf_ttm_b": 8.65,
+  "cash_b": 7.68,
+  "debt_b": 15.11,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": 22.0,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "FY26 R&D $10.2B (~24% of revenue, +13%); capex $2.5B; acquisitions incl. Alphawave ($2.3B, Dec-25) and Modular ($2.6B, Jul-26) for data center; FY26 buybacks $7.8B.",
+  "news_90d": [
+   {
+    "what": "Q4 FY26 revenue fell 8% to $10.3B as handset chips dropped 26% (Apple modem exit) while auto rose 89% to $2.0B; Q1 FY27 guide $10.4-11.2B",
+    "tone": "mixed",
+    "date": "2026-11-04",
+    "source": "RTTNews",
+    "url": "https://www.rttnews.com/3709746/qualcomm-swings-to-q4-profit.aspx"
+   },
+   {
+    "what": "Shares fell ~10% on rising wafer, packaging and memory costs pressuring gross margin; price increases not fully effective until 2H FY27",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "Finviz",
+    "url": "https://finviz.com/news/416603/qualcomm-shares-drop-10-as-rising-chip-costs-and-handset-revenue-decline-pressure-margins"
+   }
+  ],
+  "industries_served": [
+   "smartphones",
+   "automotive",
+   "IoT/industrial",
+   "PCs",
+   "AI data centers",
+   "XR/wearables"
+  ],
+  "bottleneck_note": "Dominant premium Android SoC and cellular modem vendor with a large essential-patent licensing (QTL) moat; competes with MediaTek, Apple in-house modems/SoCs, Samsung Exynos, Nvidia/AMD/Broadcom in data center, NXP/Mobileye in auto.",
+  "sources": [
+   "https://sec-api.io/insights/qualcomm-qcom-fy2026-and-q4-fy2026-earnings-sec-filing-analysis-apple-modem-exit-and-data-center-ramp",
+   "https://www.rttnews.com/3709746/qualcomm-swings-to-q4-profit.aspx",
+   "https://finviz.com/news/416603/qualcomm-shares-drop-10-as-rising-chip-costs-and-handset-revenue-decline-pressure-margins"
+  ]
+ },
+ {
+  "ticker": "FN",
+  "period": "Q1 FY27 (Sep-26)",
+  "rev_ttm_b": 5.14,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 50.7,
+  "organic_share": 1.0,
+  "gross_margin_pct": 11.8,
+  "gross_margin_prior_pct": 11.9,
+  "op_margin_pct": 9.9,
+  "op_margin_prior_pct": 9.6,
+  "rev_growth_hist_pct": [
+   35.7,
+   18.6,
+   null
+  ],
+  "op_margin_hist_pct": [
+   10.0,
+   9.5,
+   null
+  ],
+  "fcf_ttm_b": -0.19,
+  "cash_b": 0.76,
+  "debt_b": 0.07,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": 19.9,
+  "top3_customers_pct": 46.9,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": null,
+  "contracts_90d": [],
+  "investments": "Heavy capacity build: Q1 FY27 capex $159M (vs $45M) after $253M in FY26, driving negative quarterly FCF (-$137M); R&D minimal (contract manufacturer).",
+  "news_90d": [
+   {
+    "what": "Q1 FY27 revenue up 51% to $1.47B with GAAP EPS $2.86; Q2 guide $1.60-1.65B; FCF negative on capex",
+    "tone": "good",
+    "date": "2026-11-02",
+    "source": "Fabrinet 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001408710/000140871026000034/fn-20261102xex991q127.htm"
+   },
+   {
+    "what": "Shares down about 28% year to date despite growth; weak momentum rating",
+    "tone": "bad",
+    "date": "2026-11-30",
+    "source": "AAII",
+    "url": "https://www.aaii.com/investingideas/article/562663-why-fabrinet8217s-fn-stock-is-down-832"
+   }
+  ],
+  "industries_served": [
+   "AI data centers",
+   "optical networking/telecom",
+   "automotive",
+   "industrial lasers",
+   "medical"
+  ],
+  "bottleneck_note": "Leading precision optical contract manufacturer (Thailand) for 800G/1.6T transceivers and coherent optics; switching costs in qualified lines but thin margins; competes with Jabil, Celestica, Innolight/Eoptolink in-house, Coherent/Lumentum captive fabs.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001408710/000140871026000034/fn-20261102xex991q127.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001408710/000140871026000026/fn-2026811xex991q426.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001408710/000140871026000028/fn-20260626.htm"
+  ]
+ },
+ {
+  "ticker": "GLW",
+  "period": "Q3 FY26 (Sep-26)",
+  "rev_ttm_b": 17.72,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 18.4,
+  "organic_share": 1.0,
+  "gross_margin_pct": 37.3,
+  "gross_margin_prior_pct": 37.1,
+  "op_margin_pct": 18.8,
+  "op_margin_prior_pct": 14.4,
+  "rev_growth_hist_pct": [
+   19.1,
+   4.2,
+   -11.3
+  ],
+  "op_margin_hist_pct": [
+   14.6,
+   null,
+   null
+  ],
+  "fcf_ttm_b": 3.0,
+  "cash_b": 2.54,
+  "debt_b": 8.2,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": null,
+  "contracts_90d": [
+   {
+    "what": "Multi-year fiber and connectivity supply deal with Verizon through 2032 (80M+ fiber miles)",
+    "value_b": null,
+    "date": "2026-09-08",
+    "source": "Finviz",
+    "url": "https://finviz.com/news/389724/corning-shares-rise-on-multi-billion-dollar-verizon-fibre-agreement"
+   },
+   {
+    "what": "Multiyear fiber-optic cable materials supply deal with AT&T",
+    "value_b": 3.0,
+    "date": "2026-09-29",
+    "source": "Nasdaq/Motley Fool",
+    "url": "https://nasdaq.com/articles/why-corning-stock-topped-market-tuesday"
+   }
+  ],
+  "investments": "Q3 capex $545M (9M $1.3B vs $0.85B) for optical and solar capacity; Springboard plan targets $40B annualized sales run rate by end-2030 and >$3B solar.",
+  "news_90d": [
+   {
+    "what": "Q3 GAAP sales +18% to $4.86B; Optical Communications +44% with gen-AI sales roughly doubling; four multibillion long-term customer agreements; Q4 core sales guide $5.2-5.3B",
+    "tone": "good",
+    "date": "2026-10-27",
+    "source": "Corning release",
+    "url": "https://finviz.com/news/408572/corning-delivers-outstanding-third-quarter-results1"
+   }
+  ],
+  "industries_served": [
+   "AI data centers",
+   "telecom/broadband",
+   "consumer electronics",
+   "automotive",
+   "solar",
+   "life sciences"
+  ],
+  "bottleneck_note": "Largest optical fiber/connectivity maker and leading specialty glass supplier (Gorilla Glass, display glass) with deep process know-how; competes with Prysmian, CommScope (sold to Amphenol), Fujikura, Sumitomo, YOFC, AGC, NEG, Schott.",
+  "sources": [
+   "https://finviz.com/news/408572/corning-delivers-outstanding-third-quarter-results1",
+   "https://last10k.com/sec-filings/glw/0000024741-26-000273.htm",
+   "https://www.businesswire.com/news/home/20260127020453/en",
+   "https://stocktwits.com/news-articles/markets/equity/glw-stock-gains-as-corning-tops-q3-earnings-estimates-company-targets-40-b-annualized-sales-run-rate-by-2030/cZUeJ5FRBCa"
+  ]
+ },
+ {
+  "ticker": "RMBS",
+  "period": "Q3 FY26 (Sep-26)",
+  "rev_ttm_b": 0.8,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 22.3,
+  "organic_share": 1.0,
+  "gross_margin_pct": 78.3,
+  "gross_margin_prior_pct": 79.5,
+  "op_margin_pct": 38.3,
+  "op_margin_prior_pct": 35.5,
+  "rev_growth_hist_pct": [
+   27.1,
+   20.7,
+   null
+  ],
+  "op_margin_hist_pct": [
+   36.8,
+   32.9,
+   null
+  ],
+  "fcf_ttm_b": 0.31,
+  "cash_b": 0.78,
+  "debt_b": 0.0,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": 23.0,
+  "top3_customers_pct": null,
+  "backlog_b": 0.04,
+  "backlog_growth_pct": null,
+  "guidance": null,
+  "contracts_90d": [],
+  "investments": "Fabless; capex ~$27M over 9M; investing in MRDIMM, PMIC (LPDDR6/SOCAMM2), HBM and security IP; strategic investment in ChipAgents; returning 40-50% of FCF ($100M ASR completed).",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +22% to $218M on DDR5 RCD and companion chips; Q4 guide $227-233M; warns of tight supply and input cost pressure into 2027",
+    "tone": "good",
+    "date": "2026-10-27",
+    "source": "Rambus 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000917273/000119312526431918/rmbs-ex99_1.htm"
+   },
+   {
+    "what": "Product gross margins near low end of 60-63% range; MRDIMM adoption slower than RCD",
+    "tone": "mixed",
+    "date": "2026-10-27",
+    "source": "Zacks",
+    "url": "https://zacks.com/stock/news/3016328/rambus-q3-earnings-call-highlights-ai-demand-and-supply-pressures"
+   }
+  ],
+  "industries_served": [
+   "AI/cloud servers",
+   "memory modules",
+   "semiconductor IP licensing",
+   "automotive",
+   "security"
+  ],
+  "bottleneck_note": "One of three DDR5 RCD/memory-interface chip suppliers (with Montage, Renesas) plus a deep memory-interface patent portfolio licensed to DRAM makers; revenue concentrated in a few memory/module makers.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000917273/000119312526431918/rmbs-ex99_1.htm",
+   "https://www.sec.gov/Archives/edgar/data/0000917273/000119312526431941/rmbs-20260930.htm",
+   "https://www.businesswire.com/news/home/20260202262886/en",
+   "https://zacks.com/stock/news/3016328/rambus-q3-earnings-call-highlights-ai-demand-and-supply-pressures"
+  ]
+ },
+ {
+  "ticker": "NVT",
+  "period": "Q3 FY26 (Sep-26)",
+  "rev_ttm_b": 5.29,
+  "rev_growth_ttm_pct": 48.0,
+  "rev_growth_q_pct": 43.7,
+  "organic_share": 1.0,
+  "gross_margin_pct": 35.8,
+  "gross_margin_prior_pct": 37.4,
+  "op_margin_pct": 18.6,
+  "op_margin_prior_pct": 15.8,
+  "rev_growth_hist_pct": [
+   29.5,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   15.8,
+   17.5,
+   null
+  ],
+  "fcf_ttm_b": 0.67,
+  "cash_b": 1.12,
+  "debt_b": 2.18,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 2.6,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "Closed $1.75B acquisition of Maverick Power (data-center power distribution), plus up to $0.55B earnout",
+    "value_b": 1.75,
+    "date": "2026-10-01",
+    "source": "nVent release",
+    "url": "https://finviz.com/news/397601/nvent-completes-acquisition-of-maverick-power"
+   }
+  ],
+  "investments": "2026 capex ~$140M; new 400k sq ft Arizona plant and Blaine 2 (MN) to start ~mid-2027; Maverick ($1.75B) closed Oct-26 adds ~19 pts to Q4 growth.",
+  "news_90d": [
+   {
+    "what": "Q3 sales +44% (organic +44%) to $1.51B on data-center liquid cooling/infrastructure; FY26 guide raised to 48-49% reported growth",
+    "tone": "good",
+    "date": "2026-10-30",
+    "source": "nVent 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001720635/000162828026068391/q32026nvtpressrelease.htm"
+   },
+   {
+    "what": "Organic orders up only low double digits vs 65% a year ago; backlog $2.6B",
+    "tone": "mixed",
+    "date": "2026-11-02",
+    "source": "Zacks",
+    "url": "https://zacks.com/stock/news/3020626/nvt-q3-earnings-call-highlights-data-center-growth-outlook-raised"
+   }
+  ],
+  "industries_served": [
+   "AI data centers",
+   "utilities/power",
+   "industrial",
+   "commercial buildings",
+   "energy"
+  ],
+  "bottleneck_note": "Enclosures, liquid-cooling CDUs/manifolds and electrical connections with strong channel and spec positions; competes with Vertiv, Schneider, Eaton, ABB, Rittal, CoolIT, Hubbell.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001720635/000162828026068391/q32026nvtpressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001720635/000162828026068596/nvt-20260930.htm",
+   "https://last10k.com/sec-filings/nvt/0001628280-26-005930.htm",
+   "https://finviz.com/news/397601/nvent-completes-acquisition-of-maverick-power"
+  ]
+ },
+ {
+  "ticker": "TLN",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 3.95,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 63.4,
+  "organic_share": null,
+  "gross_margin_pct": 50.3,
+  "gross_margin_prior_pct": 64.0,
+  "op_margin_pct": 19.2,
+  "op_margin_prior_pct": 32.4,
+  "rev_growth_hist_pct": [
+   22.0,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -3.5,
+   10.7,
+   null
+  ],
+  "fcf_ttm_b": 0.28,
+  "cash_b": 0.335,
+  "debt_b": 9.57,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "maintained",
+  "contracts_90d": [
+   {
+    "what": "7-year 750 MW PJM capacity agreement for Guernsey plant with unnamed investment-grade buyer (~$100M/yr, DY2029/30-2035/36)",
+    "value_b": 0.7,
+    "date": "2026-11-11",
+    "source": "Finviz/company release",
+    "url": "https://finviz.com/news/421067/talen-energy-signs-seven-year-750-mw-capacity-agreement-expected-to-generate-100-million-annually"
+   }
+  ],
+  "investments": "Bought Cornerstone gas fleet (Freedom, Guernsey CCGTs; ~$2.6B net cash in 9M26) funded by $4B new debt; PP&E capex $348M 9M26 vs $72M; $1.5B ASR inside a $3.0B buyback; sold $1.5B of future PJM capacity cash flows for $1.3B.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +63% on Cornerstone, GAAP op income slightly down; 2026 adj. guidance reaffirmed, 2027 adj. EBITDA guide $2.5-2.85B introduced; buyback upsized to $3B",
+    "tone": "mixed",
+    "date": "2026-11-03",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm"
+   },
+   {
+    "what": "Signed 750 MW seven-year capacity deal worth ~$100M a year",
+    "tone": "good",
+    "date": "2026-11-11",
+    "source": "Finviz",
+    "url": "https://finviz.com/news/421067/talen-energy-signs-seven-year-750-mw-capacity-agreement-expected-to-generate-100-million-annually"
+   }
+  ],
+  "industries_served": [
+   "wholesale power (PJM)",
+   "AI/hyperscale data centers (Amazon)",
+   "capacity markets"
+  ],
+  "bottleneck_note": "Owns Susquehanna nuclear plus dispatchable PJM gas in a capacity-short grid; behind-the-meter/large PPAs with Amazon are hard to replicate quickly; competes with Constellation, Vistra, NRG, PSEG.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm",
+   "https://finviz.com/news/324221/talen-energy-reports-fourth-quarter-and-full-year-2025-results",
+   "https://stockanalysis.com/stocks/tln/statistics"
+  ]
+ },
+ {
+  "ticker": "CORZ",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 0.59,
+  "rev_growth_ttm_pct": 77.1,
+  "rev_growth_q_pct": 187.2,
+  "organic_share": 1.0,
+  "gross_margin_pct": 52.9,
+  "gross_margin_prior_pct": 4.8,
+  "op_margin_pct": 31.1,
+  "op_margin_prior_pct": -67.6,
+  "rev_growth_hist_pct": [
+   -37.5,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -77.0,
+   -27.8,
+   null
+  ],
+  "fcf_ttm_b": -1.32,
+  "cash_b": 0.804,
+  "debt_b": 4.3,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "Q3 capex $985M (9M $1.5B, part customer-funded) converting mining sites to HPC colocation; 485 MW billing, ~1.1 GW contracted; ~$6B AMD project-bond financing not yet secured; $1.125B bridge credit facility.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue nearly tripled to $233M as colocation hit 92% of sales and turned a GAAP operating profit; net income inflated by $1.0B non-cash warrant gain",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "Business Wire",
+    "url": "https://www.morningstar.com/news/business-wire/20261105707046/core-scientific-announces-third-quarter-2026-results"
+   },
+   {
+    "what": "~$6B financing for AMD buildout still unsecured; lenders' diligence extended, shares near 52-week low",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "Finviz",
+    "url": "https://finviz.com/news/417254/core-scientifics-colocation-ramp-delivers-a-real-operating-inflection-but-a-warrant-driven-eps-beat-and-unfunded-amd-buildout-leave-financing-as-the-story"
+   }
+  ],
+  "industries_served": [
+   "AI/HPC colocation",
+   "GPU cloud providers",
+   "bitcoin mining"
+  ],
+  "bottleneck_note": "Owns energized, permitted power sites (scarce) leased to CoreWeave and AMD; little technology moat and heavy tenant concentration; competes with IREN, Applied Digital, TeraWulf, Cipher, Galaxy, hyperscaler self-build.",
+  "sources": [
+   "https://www.morningstar.com/news/business-wire/20261105707046/core-scientific-announces-third-quarter-2026-results",
+   "https://investors.corescientific.com/news-events/press-releases/detail/127/core-scientific-announces-fourth-quarter-fiscal-year-2025-results",
+   "https://finviz.com/news/417254/core-scientifics-colocation-ramp-delivers-a-real-operating-inflection-but-a-warrant-driven-eps-beat-and-unfunded-amd-buildout-leave-financing-as-the-story"
+  ]
+ },
+ {
+  "ticker": "KRMN",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 0.67,
+  "rev_growth_ttm_pct": 56.3,
+  "rev_growth_q_pct": 65.5,
+  "organic_share": 0.38,
+  "gross_margin_pct": 42.8,
+  "gross_margin_prior_pct": 41.0,
+  "op_margin_pct": 15.8,
+  "op_margin_prior_pct": 17.9,
+  "rev_growth_hist_pct": [
+   36.6,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   15.5,
+   18.4,
+   null
+  ],
+  "fcf_ttm_b": null,
+  "cash_b": 0.068,
+  "debt_b": 0.86,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 1.7,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "7-year long-term agreement with Lockheed Martin for THAAD interceptor shrouds",
+    "value_b": 0.218,
+    "date": "2026-10-20",
+    "source": "Business Wire via Finviz",
+    "url": "https://finviz.com/news/404447/karman-space-defense-awarded-218-million-long-term-agreement-to-support-thaad-production"
+   }
+  ],
+  "investments": "Roll-up strategy: $304M cash on acquisitions in 9M26 (Seemann Composites/Materials Sciences, Walker Precision UK ~$94M); capex $35M 9M26 vs $16M.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +66% (25% organic), FY26 revenue guide raised to $755-760M, backlog $1.7B (+108% vs YE25); stock +42% next day",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002040127/000119312526449899/krmn-ex99_1.htm"
+   },
+   {
+    "what": "Space & Launch revenue fell 7% YoY as ULA shifted Vulcan launch schedule",
+    "tone": "bad",
+    "date": "2026-11-09",
+    "source": "Trefis",
+    "url": "https://www.trefis.com/stock/krmn/articles/623717/why-did-karman-stock-jump/2026-11-09"
+   }
+  ],
+  "industries_served": [
+   "missile defense",
+   "hypersonics",
+   "space launch",
+   "naval/undersea",
+   "tactical munitions"
+  ],
+  "bottleneck_note": "Tier-2 supplier of qualified energetics/structures/propulsion subsystems on 130+ programs; requalification costs give stickiness; competes with Northrop/L3Harris (Aerojet) in-house, Moog, Ducommun, Mercury, X-Bow.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0002040127/000119312526449899/krmn-ex99_1.htm",
+   "https://www.businesswire.com/news/home/20260325074947/en/Karman-Space-Defense-Reports-Fourth-Quarter-and-Full-Fiscal-Year-2025-Financial-Results",
+   "https://www.trefis.com/stock/krmn/articles/623717/why-did-karman-stock-jump/2026-11-09"
+  ]
+ },
+ {
+  "ticker": "SHOP",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 14.17,
+  "rev_growth_ttm_pct": 32.5,
+  "rev_growth_q_pct": 31.6,
+  "organic_share": 1.0,
+  "gross_margin_pct": 47.6,
+  "gross_margin_prior_pct": 48.9,
+  "op_margin_pct": 15.2,
+  "op_margin_prior_pct": 12.1,
+  "rev_growth_hist_pct": [
+   30.1,
+   26.0,
+   null
+  ],
+  "op_margin_hist_pct": [
+   12.7,
+   12.2,
+   null
+  ],
+  "fcf_ttm_b": 2.66,
+  "cash_b": 4.73,
+  "debt_b": null,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "maintained",
+  "contracts_90d": [
+   {
+    "what": "Meta's Muse AI assistant can check out at all Shopify merchants via Shop Pay",
+    "value_b": null,
+    "date": "2026-09-23",
+    "source": "Retail Insight Network",
+    "url": "https://www.retail-insight-network.com/newsletters/shopify-meta-deal-ai-agent-shopping"
+   }
+  ],
+  "investments": "Capex negligible ($2M in Q3); spending on AI/agentic checkout (Fall '26 Edition), $2B buyback authorized Feb 2026.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +32%, GMV +29%, FCF margin 22%; Q4 guided to low-30s% growth but shares fell ~5%",
+    "tone": "mixed",
+    "date": "2026-11-03",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001594805/000159480526000067/exhibit991pressreleaseq320.htm"
+   },
+   {
+    "what": "Opened checkout to browser-based AI agents",
+    "tone": "good",
+    "date": "2026-09-28",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/09/28/shopify-opens-checkout-to-browser-based-ai-agents/"
+   }
+  ],
+  "industries_served": [
+   "e-commerce/retail",
+   "payments",
+   "B2B commerce",
+   "offline POS",
+   "agentic commerce"
+  ],
+  "bottleneck_note": "Default commerce OS for independent brands with ~$380B+ GMV, app ecosystem and Shop Pay network effects; competes with Amazon, Salesforce Commerce Cloud, Adobe, BigCommerce, WooCommerce, Wix.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001594805/000159480526000067/exhibit991pressreleaseq320.htm",
+   "https://www.digitalcommerce360.com/2026/02/17/shopify-revenue-gmv-q4-2025/",
+   "https://finance.yahoo.com/news/shopify-posts-30-revenue-growth-113122526.html",
+   "https://finance.yahoo.com/markets/stocks/articles/shopify-q1-revenue-rises-34-093101628.html",
+   "https://www.sec.gov/Archives/edgar/data/0001594805/000159480526000046/exhibit991pressreleaseq220.htm"
+  ]
+ },
+ {
+  "ticker": "AXON",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 3.42,
+  "rev_growth_ttm_pct": 33.7,
+  "rev_growth_q_pct": 27.9,
+  "organic_share": null,
+  "gross_margin_pct": 56.7,
+  "gross_margin_prior_pct": 60.1,
+  "op_margin_pct": 4.6,
+  "op_margin_prior_pct": -0.3,
+  "op_margin_adj_pct": 25.9,
+  "rev_growth_hist_pct": [
+   33.0,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -2.2,
+   2.8,
+   null
+  ],
+  "fcf_ttm_b": 0.08,
+  "cash_b": 1.66,
+  "debt_b": 2.9,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": 126.0,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 15.8,
+  "backlog_growth_pct": 39.0,
+  "guidance": "cut",
+  "contracts_90d": [
+   {
+    "what": "$1.2B investment in Skydio (at $5.2B pre-money) with exclusive public-safety drone distribution rights",
+    "value_b": 1.2,
+    "date": "2026-11-05",
+    "source": "PR Newswire via Finviz",
+    "url": "https://finviz.com/news/417564/axon-invests-12-billion-in-skydio-to-build-the-future-of-drone-as-first-responder"
+   }
+  ],
+  "investments": "$552M on acquisitions 9M26, $1.2B Skydio stake; FY26 capex guide cut to $130-150M; ~$225M inventory build; raised notes to $2.9B. R&D ~21% of Q3 revenue.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +28% but missed; FY26 growth guide cut to ~30% from 32-34% and FCF guide to $350-400M as ~$130M federal Dedrone work slipped",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "PR Newswire via Finviz",
+    "url": "https://finviz.com/news/417562/axon-reports-record-q3-2026-revenue-of-909-million-up-28-year-over-year"
+   },
+   {
+    "what": "Shares fell ~18% the next session; down ~36% YTD",
+    "tone": "bad",
+    "date": "2026-11-06",
+    "source": "Trefis",
+    "url": "https://www.trefis.com/stock/axon/articles/623979/should-axon-stocks-drop-after-earnings-worry-you/2026-11-10"
+   },
+   {
+    "what": "ARR +40% to $1.75B, NRR 126%, future contracted bookings $15.8B (+39%)",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "Zacks",
+    "url": "https://zacks.com/stock/news/3025433/axon-enterprise-q3-earnings-miss-estimates-as-margins-narrow"
+   }
+  ],
+  "industries_served": [
+   "law enforcement",
+   "federal/defense",
+   "corrections",
+   "enterprise/retail security",
+   "public-safety drones/counter-UAS"
+  ],
+  "bottleneck_note": "Near-monopoly in US police TASER/body cameras plus Evidence.com cloud with 10-year bundled contracts; high switching costs; competes with Motorola Solutions, Flock Safety, Wrap, Skydio/DJI in drones.",
+  "sources": [
+   "https://finviz.com/news/417562/axon-reports-record-q3-2026-revenue-of-909-million-up-28-year-over-year",
+   "https://zacks.com/stock/news/3025433/axon-enterprise-q3-earnings-miss-estimates-as-margins-narrow",
+   "https://finviz.com/news/322796/axon-reports-q4-2025-revenue-of-797-million-up-39-year-over-year",
+   "https://finviz.com/news/377771/axon-reports-q2-2026-revenue-of-904-million-up-35-year-over-year"
+  ]
+ }
+]

@@ -1,0 +1,154 @@
+{
+ "value": 990.1086830068651,
+ "asof": "Nov 30, 2026 close",
+ "history": [
+  {
+   "asof": "Nov 6, 2026 close",
+   "value": 1000.0,
+   "sectors": {
+    "Semiconductors: compute, IP and power chips": {
+     "count": 7,
+     "weight": 0.282421
+    },
+    "Data, AI and application software": {
+     "count": 2,
+     "weight": 0.043074
+    },
+    "Semiconductor equipment and EDA": {
+     "count": 6,
+     "weight": 0.125747
+    },
+    "AI networking, optics and servers": {
+     "count": 4,
+     "weight": 0.076256
+    },
+    "Data-center power, cooling and grid equipment": {
+     "count": 3,
+     "weight": 0.057683
+    },
+    "Space": {
+     "count": 2,
+     "weight": 0.067774
+    },
+    "Power generation and nuclear": {
+     "count": 1,
+     "weight": 0.018338
+    },
+    "Megacap platforms and enterprise cloud": {
+     "count": 4,
+     "weight": 0.307842
+    },
+    "Security software": {
+     "count": 1,
+     "weight": 0.020868
+    }
+   }
+  },
+  {
+   "asof": "Nov 30, 2026 close",
+   "value": 990.11,
+   "sectors": {
+    "Semiconductors: compute, IP and power chips": {
+     "count": 5,
+     "weight": 0.226057
+    },
+    "Data, AI and application software": {
+     "count": 3,
+     "weight": 0.06318
+    },
+    "AI networking, optics and servers": {
+     "count": 4,
+     "weight": 0.076369
+    },
+    "Semiconductor equipment and EDA": {
+     "count": 6,
+     "weight": 0.124241
+    },
+    "Data-center power, cooling and grid equipment": {
+     "count": 3,
+     "weight": 0.055418
+    },
+    "Security software": {
+     "count": 3,
+     "weight": 0.061328
+    },
+    "Megacap platforms and enterprise cloud": {
+     "count": 4,
+     "weight": 0.324109
+    },
+    "Space": {
+     "count": 1,
+     "weight": 0.051081
+    },
+    "Power generation and nuclear": {
+     "count": 1,
+     "weight": 0.018215
+    }
+   }
+  }
+ ],
+ "weights": {
+  "TSM": 0.04915615024002111,
+  "PLTR": 0.02412159771043786,
+  "NVDA": 0.08427772626899929,
+  "AVGO": 0.045092346481484955,
+  "APP": 0.01915580848141954,
+  "ANET": 0.020894551302192144,
+  "ASML": 0.025805769399669783,
+  "VRT": 0.01799511542437415,
+  "GEV": 0.02042178523668988,
+  "AMAT": 0.021502367137668815,
+  "CRWD": 0.021121287922802243,
+  "MSFT": 0.08318097514386016,
+  "SPCX": 0.05108139036218695,
+  "PANW": 0.022760443022042692,
+  "KLAC": 0.020161423979473906,
+  "NVT": 0.017001259362072658,
+  "DELL": 0.020503182581041807,
+  "GOOGL": 0.08331914851395643,
+  "CEG": 0.01821523736237326,
+  "LRCX": 0.02121315851462157,
+  "LITE": 0.017584270137758116,
+  "CIEN": 0.0173869321065302,
+  "SHOP": 0.019901981428176122,
+  "ZS": 0.01744701547358004,
+  "MPWR": 0.017845733842075922,
+  "TER": 0.017345406599027863,
+  "CDNS": 0.01821395117408779,
+  "META": 0.04643273841612895,
+  "AMD": 0.029685464492200005,
+  "AAPL": 0.1111757818830458
+ },
+ "prices": {
+  "TSM": 365.37,
+  "PLTR": 168.39,
+  "NVDA": 152.55,
+  "AVGO": 324.3,
+  "APP": 408.9,
+  "ANET": 182.13,
+  "ASML": 1316.13,
+  "VRT": 187.74,
+  "GEV": 776.26,
+  "AMAT": 331.63,
+  "CRWD": 235.24,
+  "MSFT": 487.2,
+  "SPCX": 137.92,
+  "PANW": 403.96,
+  "KLAC": 145.97,
+  "NVT": 112.7,
+  "DELL": 328.4,
+  "GOOGL": 295.16,
+  "CEG": 239.7,
+  "LRCX": 198.08,
+  "LITE": 550.74,
+  "CIEN": 276.41,
+  "SHOP": 136.86,
+  "ZS": 260.46,
+  "MPWR": 1315.85,
+  "TER": 236.6,
+  "CDNS": 306.92,
+  "META": 633.47,
+  "AMD": 427.78,
+  "AAPL": 354.0
+ }
+}
