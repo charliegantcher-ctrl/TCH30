@@ -1,6 +1,6 @@
 {
  "MSFT": {
-  "score": 757,
+  "score": 755,
   "parts": {
    "growth": {
     "pts": 95,
@@ -33,7 +33,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 68,
+    "pts": 67,
     "max": 131,
     "of": 125,
     "missing": false
@@ -59,7 +59,7 @@
   }
  },
  "GOOGL": {
-  "score": 741,
+  "score": 739,
   "parts": {
    "growth": {
     "pts": 130,
@@ -92,7 +92,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 53,
+    "pts": 52,
     "max": 131,
     "of": 125,
     "missing": false
@@ -236,7 +236,7 @@
   }
  },
  "AAPL": {
-  "score": 695,
+  "score": 694,
   "parts": {
    "growth": {
     "pts": 77,
@@ -269,7 +269,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 55,
+    "pts": 54,
     "max": 131,
     "of": 125,
     "missing": false
@@ -413,7 +413,7 @@
   }
  },
  "NVDA": {
-  "score": 889,
+  "score": 862,
   "parts": {
    "growth": {
     "pts": 157,
@@ -446,7 +446,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 111,
+    "pts": 85,
     "max": 131,
     "of": 125,
     "missing": false
@@ -531,7 +531,7 @@
   }
  },
  "AVGO": {
-  "score": 834,
+  "score": 827,
   "parts": {
    "growth": {
     "pts": 157,
@@ -564,7 +564,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 55,
+    "pts": 48,
     "max": 131,
     "of": 125,
     "missing": false
@@ -590,7 +590,7 @@
   }
  },
  "AMD": {
-  "score": 745,
+  "score": 738,
   "parts": {
    "growth": {
     "pts": 157,
@@ -623,7 +623,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 65,
+    "pts": 57,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1180,7 +1180,7 @@
   }
  },
  "ASML": {
-  "score": 826,
+  "score": 834,
   "parts": {
    "growth": {
     "pts": 166,
@@ -1213,7 +1213,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 77,
+    "pts": 85,
     "max": 151,
     "of": 125,
     "missing": false
@@ -1829,7 +1829,7 @@
   }
  },
  "LITE": {
-  "score": 753,
+  "score": 758,
   "parts": {
    "growth": {
     "pts": 170,
@@ -1862,7 +1862,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 99,
+    "pts": 103,
     "max": 142,
     "of": 125,
     "missing": false
@@ -2065,7 +2065,7 @@
   }
  },
  "DELL": {
-  "score": 695,
+  "score": 691,
   "parts": {
    "growth": {
     "pts": 157,
@@ -2098,7 +2098,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 90,
+    "pts": 86,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2950,7 +2950,7 @@
   }
  },
  "CRWD": {
-  "score": 711,
+  "score": 707,
   "parts": {
    "growth": {
     "pts": 71,
@@ -2983,7 +2983,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 103,
+    "pts": 98,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3363,7 +3363,7 @@
   }
  },
  "PLTR": {
-  "score": 876,
+  "score": 871,
   "parts": {
    "growth": {
     "pts": 157,
@@ -3396,7 +3396,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 81,
+    "pts": 77,
     "max": 131,
     "of": 125,
     "missing": false

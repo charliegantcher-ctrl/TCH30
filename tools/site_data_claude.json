@@ -181,8 +181,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 889/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +106% and data center +117%, with a 66.2% operating margin and $21.3B of quarterly FCF. Its Q3 guide is $108B. No other company in the set combines growth, margin and cash at this scale.",
-   "score": 889,
+   "why": "Score 862/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +106% and data center +117%, with a 66.2% operating margin and $21.3B of quarterly FCF. Its Q3 guide is $108B. No other company in the set combines growth, margin and cash at this scale.",
+   "score": 862,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -215,7 +215,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 111,
+     "pts": 85,
      "max": 131,
      "of": 125,
      "missing": false
@@ -239,7 +239,7 @@
      "missing": false
     }
    },
-   "score_rank": 1,
+   "score_rank": 3,
    "tier": 1,
    "rank": 1,
    "w_mcap": 0.1702592243880672,
@@ -288,8 +288,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 876/1000. Strongest in growth and profitability; weakest in forward signals. | Revenue rose +96% organically, US commercial +148%. GAAP operating margin was 47% and adjusted FCF margin 53%, and FY26 is guided to +91% ([Palantir 8-K](https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm)). Reliance on government revenue and the difficulty of sustaining this pace are the main risks.",
-   "score": 876,
+   "why": "Score 871/1000. Strongest in growth and profitability; weakest in forward signals. | Revenue rose +96% organically, US commercial +148%. GAAP operating margin was 47% and adjusted FCF margin 53%, and FY26 is guided to +91% ([Palantir 8-K](https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm)). Reliance on government revenue and the difficulty of sustaining this pace are the main risks.",
+   "score": 871,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -322,7 +322,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 81,
+     "pts": 77,
      "max": 131,
      "of": 125,
      "missing": false
@@ -346,7 +346,7 @@
      "missing": false
     }
    },
-   "score_rank": 2,
+   "score_rank": 1,
    "tier": 1,
    "rank": 2,
    "w_mcap": 0.014588686180160685,
@@ -453,7 +453,7 @@
      "missing": false
     }
    },
-   "score_rank": 3,
+   "score_rank": 2,
    "tier": 1,
    "rank": 3,
    "w_mcap": 0.06665025735191411,
@@ -502,8 +502,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 834/1000. Strongest in growth and profitability; weakest in forward signals. Loses 37 points for AI boom risk. | Revenue rose +86% and AI semis +221%. FCF was $13.7B, 46% of revenue. VMware is already in the base, so the growth is effectively organic.",
-   "score": 834,
+   "why": "Score 827/1000. Strongest in growth and profitability; weakest in forward signals. Loses 37 points for AI boom risk. | Revenue rose +86% and AI semis +221%. FCF was $13.7B, 46% of revenue. VMware is already in the base, so the growth is effectively organic.",
+   "score": 827,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -536,7 +536,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 55,
+     "pts": 48,
      "max": 131,
      "of": 125,
      "missing": false
@@ -560,7 +560,7 @@
      "missing": false
     }
    },
-   "score_rank": 4,
+   "score_rank": 5,
    "tier": 1,
    "rank": 4,
    "w_mcap": 0.052852087393191596,
@@ -609,8 +609,8 @@
     "fcf": 0,
     "nrr": 0
    },
-   "why": "Score 826/1000. Strongest in durability & moat and profitability; weakest in forward signals. Loses 4 points for AI boom risk. | Revenue rose +55% and gross margin widened to 57.5% from 51.6%. Management says supply stays short of demand through 2028. Its EUV monopoly makes it the most durable 15-year asset in semis.",
-   "score": 826,
+   "why": "Score 834/1000. Strongest in durability & moat and profitability; weakest in forward signals. Loses 4 points for AI boom risk. | Revenue rose +55% and gross margin widened to 57.5% from 51.6%. Management says supply stays short of demand through 2028. Its EUV monopoly makes it the most durable 15-year asset in semis.",
+   "score": 834,
    "score_parts": {
     "growth": {
      "pts": 166,
@@ -643,7 +643,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 77,
+     "pts": 85,
      "max": 151,
      "of": 125,
      "missing": false
@@ -667,7 +667,7 @@
      "missing": false
     }
    },
-   "score_rank": 5,
+   "score_rank": 4,
    "tier": 1,
    "rank": 5,
    "w_mcap": 0.020660258476908545,
@@ -1465,8 +1465,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 757/1000. Strongest in cross-industry use and durability & moat; weakest in industry momentum. | Revenue grew +19% on a very large base, with a 49.7% operating margin. Azure grew +48% and RPO reached $677B (+73%). Quarterly capex of $39.4B is the main watch item.",
-   "score": 757,
+   "why": "Score 755/1000. Strongest in cross-industry use and durability & moat; weakest in industry momentum. | Revenue grew +19% on a very large base, with a 49.7% operating margin. Azure grew +48% and RPO reached $677B (+73%). Quarterly capex of $39.4B is the main watch item.",
+   "score": 755,
    "score_parts": {
     "growth": {
      "pts": 95,
@@ -1499,7 +1499,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 68,
+     "pts": 67,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1523,7 +1523,7 @@
      "missing": false
     }
    },
-   "score_rank": 14,
+   "score_rank": 15,
    "tier": 3,
    "rank": 13,
    "w_mcap": 0.1487408745208392,
@@ -1679,7 +1679,7 @@
     "fcf": 0,
     "nrr": 0
    },
-   "score": 753,
+   "score": 758,
    "score_parts": {
     "growth": {
      "pts": 170,
@@ -1712,7 +1712,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 99,
+     "pts": 103,
      "max": 142,
      "of": 125,
      "missing": false
@@ -1736,8 +1736,8 @@
      "missing": false
     }
    },
-   "score_rank": 15,
-   "why": "Score 753/1000. Strongest in growth and cash & balance sheet; weakest in forward signals. Loses 80 points for AI boom risk.",
+   "score_rank": 14,
+   "why": "Score 758/1000. Strongest in growth and cash & balance sheet; weakest in durability & moat. Loses 80 points for AI boom risk.",
    "tier": 3,
    "rank": 15,
    "w_mcap": 0.001843782820202484,
@@ -1786,8 +1786,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 745/1000. Strongest in growth and cross-industry use; weakest in forward signals. Loses 10 points for AI boom risk. | Revenue rose +45%, data center +97%, and Q4 is guided at +66%. FCF was only $554M because of inventory build, and GAAP operating margin was 21%.",
-   "score": 745,
+   "why": "Score 738/1000. Strongest in growth and cross-industry use; weakest in forward signals. Loses 10 points for AI boom risk. | Revenue rose +45%, data center +97%, and Q4 is guided at +66%. FCF was only $554M because of inventory build, and GAAP operating margin was 21%.",
+   "score": 738,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -1820,7 +1820,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 65,
+     "pts": 57,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1844,7 +1844,7 @@
      "missing": false
     }
    },
-   "score_rank": 16,
+   "score_rank": 17,
    "tier": 3,
    "rank": 16,
    "w_mcap": 0.02780246305827849,
@@ -1893,8 +1893,8 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 741/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +25% with a 31.8% operating margin, and Cloud grew +103% at a 36% margin. AI capex pushed quarterly FCF to \u2212$9.1B (TTM still +$19.7B), the main watch item.",
-   "score": 741,
+   "why": "Score 739/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +25% with a 31.8% operating margin, and Cloud grew +103% at a 36% margin. AI capex pushed quarterly FCF to \u2212$9.1B (TTM still +$19.7B), the main watch item.",
+   "score": 739,
    "score_parts": {
     "growth": {
      "pts": 130,
@@ -1927,7 +1927,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 53,
+     "pts": 52,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1951,7 +1951,7 @@
      "missing": false
     }
    },
-   "score_rank": 17,
+   "score_rank": 16,
    "tier": 3,
    "rank": 17,
    "w_mcap": 0.13213021848297898,
@@ -2749,8 +2749,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 711/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Revenue rose +26%, ARR +25% and net new ARR +51%, with a 26% FCF margin and rising retention. GAAP operating margin is still \u22122.3% ([CrowdStrike IR](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-second-quarter-fiscal-year-2027-financial)).",
-   "score": 711,
+   "why": "Score 707/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Revenue rose +26%, ARR +25% and net new ARR +51%, with a 26% FCF margin and rising retention. GAAP operating margin is still \u22122.3% ([CrowdStrike IR](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-second-quarter-fiscal-year-2027-financial)).",
+   "score": 707,
    "score_parts": {
     "growth": {
      "pts": 71,
@@ -2783,7 +2783,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 103,
+     "pts": 98,
      "max": 131,
      "of": 125,
      "missing": false
@@ -3177,7 +3177,7 @@
     "fcf": 0,
     "nrr": 0
    },
-   "score": 695,
+   "score": 694,
    "score_parts": {
     "growth": {
      "pts": 77,
@@ -3210,7 +3210,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 55,
+     "pts": 54,
      "max": 131,
      "of": 125,
      "missing": false
@@ -3235,7 +3235,7 @@
     }
    },
    "score_rank": 29,
-   "why": "Score 695/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals.",
+   "why": "Score 694/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals.",
    "tier": 5,
    "rank": 29,
    "w_mcap": 0.18781366770080585,
@@ -3284,7 +3284,7 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 695,
+   "score": 691,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -3317,7 +3317,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 90,
+     "pts": 86,
      "max": 131,
      "of": 125,
      "missing": false
@@ -3342,7 +3342,7 @@
     }
    },
    "score_rank": 30,
-   "why": "Score 695/1000. Strongest in growth and cross-industry use; weakest in cash & balance sheet. Loses 37 points for AI boom risk.",
+   "why": "Score 691/1000. Strongest in growth and cross-industry use; weakest in cash & balance sheet. Loses 37 points for AI boom risk.",
    "tier": 5,
    "rank": 30,
    "w_mcap": 0.007885531439064185,

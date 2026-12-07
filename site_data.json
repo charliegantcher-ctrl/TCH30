@@ -199,11 +199,11 @@
     "fcf": 0,
     "nrr": 0
    },
-   "why": "Score 869/1000. Strongest in profitability and cross-industry use; weakest in industry momentum. | Revenue rose +41% in USD, gross profit +69% and operating margin reached 58.7%. Q4 is guided at +58% YoY. It is the leading-edge foundry that every AI chip in this list depends on.",
+   "why": "Score 869/1000. Strongest in growth and profitability; weakest in forward signals. Loses 4 points for AI boom risk. | Revenue rose +41% in USD, gross profit +69% and operating margin reached 58.7%. Q4 is guided at +58% YoY. It is the leading-edge foundry that every AI chip in this list depends on.",
    "score": 869,
    "score_parts": {
     "growth": {
-     "pts": 110,
+     "pts": 127,
      "max": 127,
      "of": 150,
      "missing": false
@@ -227,13 +227,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 59,
+     "pts": 74,
      "max": 116,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 93,
+     "pts": 66,
      "max": 145,
      "of": 125,
      "missing": false
@@ -251,13 +251,13 @@
      "missing": false
     },
     "boom": {
-     "pts": 0,
+     "pts": -4,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 1,
+   "score_rank": 2,
    "tier": 1,
    "rank": 1,
    "w_mcap": 0.0649789671467089,
@@ -306,8 +306,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 847/1000. Strongest in growth and cash & balance sheet; weakest in forward signals. | Revenue rose +96% organically, US commercial +148%. GAAP operating margin was 47% and adjusted FCF margin 53%, and FY26 is guided to +91% ([Palantir 8-K](https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm)). Reliance on government revenue and the difficulty of sustaining this pace are the main risks.",
-   "score": 847,
+   "why": "Score 871/1000. Strongest in growth and profitability; weakest in forward signals. | Revenue rose +96% organically, US commercial +148%. GAAP operating margin was 47% and adjusted FCF margin 53%, and FY26 is guided to +91% ([Palantir 8-K](https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm)). Reliance on government revenue and the difficulty of sustaining this pace are the main risks.",
+   "score": 871,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -316,7 +316,7 @@
      "missing": false
     },
     "profit": {
-     "pts": 116,
+     "pts": 157,
      "max": 157,
      "of": 150,
      "missing": false
@@ -334,13 +334,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 74,
+     "pts": 66,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 86,
+     "pts": 77,
      "max": 131,
      "of": 125,
      "missing": false
@@ -364,7 +364,7 @@
      "missing": false
     }
    },
-   "score_rank": 2,
+   "score_rank": 1,
    "tier": 1,
    "rank": 2,
    "w_mcap": 0.014909862087542386,
@@ -413,8 +413,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 841/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +103% to a $361.8B TTM run with a 66.9% GAAP operating margin and $148.7B of TTM FCF. Huang resigned Nov 12 and was reinstated Nov 23 while an independent investigation continues, and Nvidia stopped licensed Hopper shipments to China ($2.4B in Q3); the Q4 outlook excludes China.",
-   "score": 841,
+   "why": "Score 862/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +106% and data center +117%, with a 66.2% operating margin and $21.3B of quarterly FCF. Its Q3 guide is $108B. No other company in the set combines growth, margin and cash at this scale.",
+   "score": 862,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -423,7 +423,7 @@
      "missing": false
     },
     "profit": {
-     "pts": 134,
+     "pts": 148,
      "max": 157,
      "of": 150,
      "missing": false
@@ -441,13 +441,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 53,
+     "pts": 67,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 91,
+     "pts": 85,
      "max": 131,
      "of": 125,
      "missing": false
@@ -520,8 +520,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 840/1000. Strongest in growth and cross-industry use; weakest in forward signals. Loses 17 points for AI boom risk. | Revenue rose +86% and AI semis +221%. FCF was $13.7B, 46% of revenue. VMware is already in the base, so the growth is effectively organic.",
-   "score": 840,
+   "why": "Score 827/1000. Strongest in growth and profitability; weakest in forward signals. Loses 37 points for AI boom risk. | Revenue rose +86% and AI semis +221%. FCF was $13.7B, 46% of revenue. VMware is already in the base, so the growth is effectively organic.",
+   "score": 827,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -530,7 +530,7 @@
      "missing": false
     },
     "profit": {
-     "pts": 156,
+     "pts": 157,
      "max": 157,
      "of": 150,
      "missing": false
@@ -548,13 +548,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 53,
+     "pts": 67,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 55,
+     "pts": 48,
      "max": 131,
      "of": 125,
      "missing": false
@@ -572,13 +572,13 @@
      "missing": false
     },
     "boom": {
-     "pts": -17,
+     "pts": -37,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 4,
+   "score_rank": 5,
    "tier": 1,
    "rank": 4,
    "w_mcap": 0.05685135962963657,
@@ -627,8 +627,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 832/1000. Strongest in growth and profitability; weakest in forward signals. | Revenue rose +55% with a ~78% GAAP operating margin and $1.42B FCF (65%) ([AppLovin 8-K](https://www.sec.gov/Archives/edgar/data/0001751008/000175100826000068/exhibit991-3q26earningspre.htm)). Its financials are top-tier, but ad-tech is less clearly \"necessary\" in 15 years, and it depends on the Apple and Google platforms.",
-   "score": 832,
+   "why": "Score 824/1000. Strongest in growth and profitability; weakest in forward signals. | Revenue rose +55% with a ~78% GAAP operating margin and $1.42B FCF (65%) ([AppLovin 8-K](https://www.sec.gov/Archives/edgar/data/0001751008/000175100826000068/exhibit991-3q26earningspre.htm)). Its financials are top-tier, but ad-tech is less clearly \"necessary\" in 15 years, and it depends on the Apple and Google platforms.",
+   "score": 824,
    "score_parts": {
     "growth": {
      "pts": 166,
@@ -655,7 +655,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 78,
+     "pts": 70,
      "max": 110,
      "of": 100,
      "missing": false
@@ -685,7 +685,7 @@
      "missing": false
     }
    },
-   "score_rank": 5,
+   "score_rank": 6,
    "tier": 1,
    "rank": 5,
    "w_mcap": 0.004978283629505747,
@@ -734,23 +734,23 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 807/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 5 points for AI boom risk. | Revenue rose +58.5% with no acquisitions, at a 44.9% GAAP operating margin and ~$3.8B of 9-month FCF ([Arista 8-K](https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm)). Concentration in a few large buyers is the flagged risk.",
-   "score": 807,
+   "why": "Score 801/1000. Strongest in growth and cross-industry use; weakest in forward signals. Loses 19 points for AI boom risk. | Revenue rose +58.5% with no acquisitions, at a 44.9% GAAP operating margin and ~$3.8B of 9-month FCF ([Arista 8-K](https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm)). Concentration in a few large buyers is the flagged risk.",
+   "score": 801,
    "score_parts": {
     "growth": {
-     "pts": 134,
+     "pts": 157,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 129,
+     "pts": 136,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 131,
+     "pts": 99,
      "max": 131,
      "of": 125,
      "missing": false
@@ -762,13 +762,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 75,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 60,
+     "pts": 55,
      "max": 131,
      "of": 125,
      "missing": false
@@ -786,13 +786,13 @@
      "missing": false
     },
     "boom": {
-     "pts": -5,
+     "pts": -19,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 6,
+   "score_rank": 7,
    "tier": 1,
    "rank": 6,
    "w_mcap": 0.008455769271050953,
@@ -841,65 +841,65 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 794/1000. Strongest in cash & balance sheet and durability & moat; weakest in forward signals. | Revenue rose +55% and gross margin widened to 57.5% from 51.6%. Management says supply stays short of demand through 2028. Its EUV monopoly makes it the most durable 15-year asset in semis.",
-   "score": 794,
+   "why": "Score 834/1000. Strongest in durability & moat and profitability; weakest in forward signals. Loses 4 points for AI boom risk. | Revenue rose +55% and gross margin widened to 57.5% from 51.6%. Management says supply stays short of demand through 2028. Its EUV monopoly makes it the most durable 15-year asset in semis.",
+   "score": 834,
    "score_parts": {
     "growth": {
-     "pts": 123,
-     "max": 166,
+     "pts": 166,
+     "max": 181,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 154,
-     "max": 166,
+     "pts": 179,
+     "max": 181,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 83,
-     "max": 83,
+     "pts": 0,
+     "max": 0,
      "of": 125,
-     "missing": false
+     "missing": true
     },
     "customers": {
-     "pts": 28,
-     "max": 33,
+     "pts": 31,
+     "max": 36,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 66,
-     "max": 110,
+     "pts": 82,
+     "max": 120,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 69,
-     "max": 138,
+     "pts": 85,
+     "max": 151,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 50,
-     "max": 83,
+     "pts": 54,
+     "max": 90,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 221,
-     "max": 221,
+     "pts": 241,
+     "max": 241,
      "of": 200,
      "missing": false
     },
     "boom": {
-     "pts": 0,
+     "pts": -4,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 7,
+   "score_rank": 4,
    "tier": 2,
    "rank": 7,
    "w_mcap": 0.01827820546600623,
@@ -948,23 +948,23 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 783/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. Loses 8 points for AI boom risk. | Revenue rose +61% (+55% organic), organic orders more than doubled, GAAP operating margin was 22.8% and adjusted FCF $652M ([Vertiv 8-K](https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067707/q32026exhibit991vrt10282026.htm)). It has the most diversified customer base among the AI-hardware names.",
-   "score": 783,
+   "why": "Score 780/1000. Strongest in cross-industry use and growth; weakest in forward signals. Loses 21 points for AI boom risk. | Revenue rose +61% (+55% organic), organic orders more than doubled, GAAP operating margin was 22.8% and adjusted FCF $652M ([Vertiv 8-K](https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067707/q32026exhibit991vrt10282026.htm)). It has the most diversified customer base among the AI-hardware names.",
+   "score": 780,
    "score_parts": {
     "growth": {
-     "pts": 136,
+     "pts": 148,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 87,
+     "pts": 99,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 120,
+     "pts": 99,
      "max": 131,
      "of": 125,
      "missing": false
@@ -976,13 +976,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 84,
+     "pts": 91,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 80,
+     "pts": 81,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1000,7 +1000,7 @@
      "missing": false
     },
     "boom": {
-     "pts": -8,
+     "pts": -21,
      "max": 0,
      "of": 80,
      "missing": false
@@ -1055,11 +1055,11 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 783/1000. Strongest in cash & balance sheet and cross-industry use; weakest in growth. | Revenue rose +27% (+18% organic) and orders +96% organic. Backlog is $197B and quarterly FCF $5.4B ([GE Vernova 8-K](https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm)). Customer deposits inflate that FCF, and wind still loses money.",
-   "score": 783,
+   "why": "Score 777/1000. Strongest in cross-industry use and industry momentum; weakest in growth. | Revenue rose +27% (+18% organic) and orders +96% organic. Backlog is $197B and quarterly FCF $5.4B ([GE Vernova 8-K](https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm)). Customer deposits inflate that FCF, and wind still loses money.",
+   "score": 777,
    "score_parts": {
     "growth": {
-     "pts": 55,
+     "pts": 83,
      "max": 154,
      "of": 150,
      "missing": false
@@ -1071,7 +1071,7 @@
      "missing": true
     },
     "cash": {
-     "pts": 105,
+     "pts": 63,
      "max": 105,
      "of": 125,
      "missing": false
@@ -1083,7 +1083,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 113,
+     "pts": 121,
      "max": 140,
      "of": 100,
      "missing": false
@@ -1162,23 +1162,23 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 780/1000. Strongest in cross-industry use and customers; weakest in industry momentum. | FQ4 revenue rose +53% to $10.41B with a 35.1% GAAP operating margin and $6.2B of FY26 FCF; FQ1 is guided to $11.1B. China fell to 25% of revenue. The proposed US MATCH Act on tool exports is a policy risk (the Dutch government rejected it Nov 18).",
-   "score": 780,
+   "why": "Score 725/1000. Strongest in cross-industry use and customers; weakest in growth. | Revenue rose +25% with a 33.7% GAAP operating margin and $2.33B FCF, and next quarter is guided ~+12% sequentially ([AMAT release](https://www.appliedmaterials.com/us/en/newsroom/press-releases/081326-applied-materials-announces-third-quarter-2026-results.html)). It is solid but grows slower than Lam and KLA.",
+   "score": 725,
    "score_parts": {
     "growth": {
-     "pts": 102,
+     "pts": 68,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 133,
+     "pts": 120,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 110,
+     "pts": 99,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1190,13 +1190,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 62,
+     "pts": 71,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 90,
+     "pts": 82,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1220,7 +1220,7 @@
      "missing": false
     }
    },
-   "score_rank": 10,
+   "score_rank": 19,
    "tier": 2,
    "rank": 10,
    "w_mcap": 0.009671400942004301,
@@ -1269,23 +1269,23 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 779/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth. | Revenue rose +28% to $1.58B with record net new ARR of $419M, and FY27 net new ARR guidance was raised. GAAP operating margin is still about breakeven. It agreed on Nov 23 to buy Zscaler for ~$43.9B in stock, which brings dilution and integration risk.",
-   "score": 779,
+   "why": "Score 707/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Revenue rose +26%, ARR +25% and net new ARR +51%, with a 26% FCF margin and rising retention. GAAP operating margin is still \u22122.3% ([CrowdStrike IR](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-second-quarter-fiscal-year-2027-financial)).",
+   "score": 707,
    "score_parts": {
     "growth": {
-     "pts": 80,
+     "pts": 71,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 99,
+     "pts": 65,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 130,
+     "pts": 128,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1297,13 +1297,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 67,
+     "pts": 62,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 120,
+     "pts": 98,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1327,7 +1327,7 @@
      "missing": false
     }
    },
-   "score_rank": 11,
+   "score_rank": 25,
    "tier": 2,
    "rank": 11,
    "w_mcap": 0.008909242512271156,
@@ -1376,23 +1376,23 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 765/1000. Strongest in cross-industry use and durability & moat; weakest in industry momentum. | Revenue grew +19% on a very large base, with a 49.7% operating margin. Azure grew +48% and RPO reached $677B (+73%). Quarterly capex of $39.4B is the main watch item.",
-   "score": 765,
+   "why": "Score 755/1000. Strongest in cross-industry use and durability & moat; weakest in industry momentum. | Revenue grew +19% on a very large base, with a 49.7% operating margin. Azure grew +48% and RPO reached $677B (+73%). Quarterly capex of $39.4B is the main watch item.",
+   "score": 755,
    "score_parts": {
     "growth": {
-     "pts": 91,
+     "pts": 95,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 127,
+     "pts": 132,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 109,
+     "pts": 99,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1404,13 +1404,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 47,
+     "pts": 48,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 76,
+     "pts": 67,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1434,7 +1434,7 @@
      "missing": false
     }
    },
-   "score_rank": 12,
+   "score_rank": 15,
    "tier": 2,
    "rank": 12,
    "w_mcap": 0.133028616954387,
@@ -1483,54 +1483,54 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 759/1000. Strongest in cross-industry use and growth; weakest in cash & balance sheet. | Revenue rose +161% (~+150% excluding the Cursor acquisition), Starlink reached 13.6M subscribers with ARPU of $69, and operating margin was ~19%. Q3 capex of $19.6B vs $8.8B adj. EBITDA means deep burn, funded by $89.9B of cash and securities ([TeslaNorth](https://teslanorth.com/2026/10/20/spacex-q3-2026-results/)). This is a long-dated space bet.",
-   "score": 759,
+   "why": "Score 769/1000. Strongest in cross-industry use and growth; weakest in cash & balance sheet. | Revenue rose +161% (~+150% excluding the Cursor acquisition), Starlink reached 13.6M subscribers with ARPU of $69, and operating margin was ~19%. Q3 capex of $19.6B vs $8.8B adj. EBITDA means deep burn, funded by $89.9B of cash and securities ([TeslaNorth](https://teslanorth.com/2026/10/20/spacex-q3-2026-results/)). This is a long-dated space bet.",
+   "score": 769,
    "score_parts": {
     "growth": {
-     "pts": 150,
-     "max": 157,
+     "pts": 129,
+     "max": 135,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 95,
-     "max": 157,
+     "pts": 66,
+     "max": 123,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 69,
-     "max": 131,
+     "pts": 46,
+     "max": 92,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 31,
+     "max": 37,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 85,
-     "max": 105,
+     "pts": 92,
+     "max": 123,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 76,
-     "max": 131,
+     "pts": 103,
+     "max": 153,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 79,
-     "max": 79,
+     "pts": 92,
+     "max": 92,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 178,
-     "max": 209,
+     "pts": 209,
+     "max": 245,
      "of": 200,
      "missing": false
     },
@@ -1541,7 +1541,7 @@
      "missing": false
     }
    },
-   "score_rank": 13,
+   "score_rank": 11,
    "tier": 3,
    "rank": 13,
    "w_mcap": 0.06882944739104056,
@@ -1590,16 +1590,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 743,
+   "score": 648,
    "score_parts": {
     "growth": {
-     "pts": 81,
+     "pts": 83,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 106,
+     "pts": 30,
      "max": 157,
      "of": 150,
      "missing": false
@@ -1617,13 +1617,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 67,
+     "pts": 62,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 75,
+     "pts": 59,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1647,8 +1647,8 @@
      "missing": false
     }
    },
-   "score_rank": 14,
-   "why": "Score 743/1000. Strongest in cash & balance sheet and cross-industry use; weakest in growth. | FQ1 revenue rose +39% to $3.45B (CyberArk included, so not all organic) and next-gen security ARR +66%, and FY27 guidance was raised. GAAP operating margin fell to 2.8% from 12.5% on deal amortization; FCF stays strong (~$4.3B TTM).",
+   "score_rank": 47,
+   "why": "Score 648/1000. Strongest in cash & balance sheet and cross-industry use; weakest in profitability.",
    "tier": 3,
    "rank": 14,
    "w_mcap": 0.012187552710752055,
@@ -1697,17 +1697,17 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 732/1000. Strongest in durability & moat and cash & balance sheet; weakest in forward signals. | Revenue rose +29% at a 45% GAAP operating margin, the highest in wafer-fab equipment, with TTM FCF of $4.0B. Next quarter is guided ~+14% sequentially ([KLA 8-K](https://www.sec.gov/Archives/edgar/data/0000319201/000031920126000032/exhibit991earningsrelease0.htm)).",
-   "score": 732,
+   "why": "Score 763/1000. Strongest in durability & moat and cash & balance sheet; weakest in forward signals. | Revenue rose +29% at a 45% GAAP operating margin, the highest in wafer-fab equipment, with TTM FCF of $4.0B. Next quarter is guided ~+14% sequentially ([KLA 8-K](https://www.sec.gov/Archives/edgar/data/0000319201/000031920126000032/exhibit991earningsrelease0.htm)).",
+   "score": 763,
    "score_parts": {
     "growth": {
-     "pts": 66,
+     "pts": 80,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 132,
+     "pts": 140,
      "max": 157,
      "of": 150,
      "missing": false
@@ -1725,7 +1725,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 62,
+     "pts": 71,
      "max": 105,
      "of": 100,
      "missing": false
@@ -1755,7 +1755,7 @@
      "missing": false
     }
    },
-   "score_rank": 15,
+   "score_rank": 12,
    "tier": 3,
    "rank": 15,
    "w_mcap": 0.0069895146256144765,
@@ -1911,7 +1911,7 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 723,
+   "score": 691,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -1920,13 +1920,13 @@
      "missing": false
     },
     "profit": {
-     "pts": 77,
+     "pts": 86,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 86,
+     "pts": 58,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1938,13 +1938,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 75,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 95,
+     "pts": 86,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1962,14 +1962,14 @@
      "missing": false
     },
     "boom": {
-     "pts": -19,
+     "pts": -37,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 17,
-   "why": "Score 723/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 19 points for AI boom risk. | Revenue rose +103% to $54.9B, AI server orders were $60.2B and AI backlog $132.3B, and the FY27 outlook was raised to $202B. Margins are thin (13.5% GAAP operating) and shareholders' equity is negative.",
+   "score_rank": 30,
+   "why": "Score 691/1000. Strongest in growth and cross-industry use; weakest in cash & balance sheet. Loses 37 points for AI boom risk.",
    "tier": 3,
    "rank": 17,
    "w_mcap": 0.007673031828750278,
@@ -2018,17 +2018,17 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 720/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +25% with a 31.8% operating margin, and Cloud grew +103% at a 36% margin. AI capex pushed quarterly FCF to \u2212$9.1B (TTM still +$19.7B), the main watch item.",
-   "score": 720,
+   "why": "Score 739/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +25% with a 31.8% operating margin, and Cloud grew +103% at a 36% margin. AI capex pushed quarterly FCF to \u2212$9.1B (TTM still +$19.7B), the main watch item.",
+   "score": 739,
    "score_parts": {
     "growth": {
-     "pts": 108,
+     "pts": 130,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 108,
+     "pts": 110,
      "max": 157,
      "of": 150,
      "missing": false
@@ -2046,13 +2046,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 47,
+     "pts": 48,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 57,
+     "pts": 52,
      "max": 131,
      "of": 125,
      "missing": false
@@ -2076,7 +2076,7 @@
      "missing": false
     }
    },
-   "score_rank": 18,
+   "score_rank": 16,
    "tier": 3,
    "rank": 18,
    "w_mcap": 0.13330496369457953,
@@ -2125,17 +2125,17 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 720/1000. Strongest in customers and durability & moat; weakest in industry momentum. | It signed 20-year PPAs with Google and Amazon and earned a 26.1% GAAP operating margin. Its +45% growth is mostly the Calpine acquisition, and 9-month OCF less capex was only $1.5B ([Constellation 8-K](https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm)).",
-   "score": 720,
+   "why": "Score 763/1000. Strongest in growth and customers; weakest in industry momentum. Loses 4 points for AI boom risk. | It signed 20-year PPAs with Google and Amazon and earned a 26.1% GAAP operating margin. Its +45% growth is mostly the Calpine acquisition, and 9-month OCF less capex was only $1.5B ([Constellation 8-K](https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm)).",
+   "score": 763,
    "score_parts": {
     "growth": {
-     "pts": 100,
+     "pts": 141,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 112,
+     "pts": 122,
      "max": 157,
      "of": 150,
      "missing": false
@@ -2153,7 +2153,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 51,
+     "pts": 48,
      "max": 105,
      "of": 100,
      "missing": false
@@ -2177,13 +2177,13 @@
      "missing": false
     },
     "boom": {
-     "pts": 0,
+     "pts": -4,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 19,
+   "score_rank": 13,
    "tier": 4,
    "rank": 19,
    "w_mcap": 0.003097141391413187,
@@ -2232,17 +2232,17 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 714/1000. Strongest in customers and durability & moat; weakest in forward signals. | Revenue rose +54% organically with a 40% GAAP operating margin and $3.24B quarterly FCF ([Lam 8-K](https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm)). China at 35% of revenue and memory-capex cyclicality are the discounts.",
-   "score": 714,
+   "why": "Score 771/1000. Strongest in growth and profitability; weakest in forward signals. Loses 8 points for AI boom risk. | Revenue rose +54% organically with a 40% GAAP operating margin and $3.24B quarterly FCF ([Lam 8-K](https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm)). China at 35% of revenue and memory-capex cyclicality are the discounts.",
+   "score": 771,
    "score_parts": {
     "growth": {
-     "pts": 114,
+     "pts": 154,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 124,
+     "pts": 139,
      "max": 157,
      "of": 150,
      "missing": false
@@ -2260,13 +2260,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 62,
+     "pts": 71,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 47,
+     "pts": 48,
      "max": 131,
      "of": 125,
      "missing": false
@@ -2284,13 +2284,13 @@
      "missing": false
     },
     "boom": {
-     "pts": 0,
+     "pts": -8,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 20,
+   "score_rank": 10,
    "tier": 4,
    "rank": 20,
    "w_mcap": 0.009092983695909811,
@@ -2339,65 +2339,65 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 713,
+   "score": 758,
    "score_parts": {
     "growth": {
-     "pts": 157,
-     "max": 157,
+     "pts": 170,
+     "max": 170,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 100,
-     "max": 157,
+     "pts": 137,
+     "max": 170,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 95,
-     "max": 131,
+     "pts": 57,
+     "max": 57,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 29,
+     "max": 34,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 75,
-     "max": 105,
+     "pts": 97,
+     "max": 114,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 90,
-     "max": 131,
+     "pts": 103,
+     "max": 142,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 79,
-     "max": 79,
+     "pts": 85,
+     "max": 85,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 147,
-     "max": 209,
+     "pts": 159,
+     "max": 227,
      "of": 200,
      "missing": false
     },
     "boom": {
-     "pts": -56,
+     "pts": -80,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 21,
-   "why": "Score 713/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 56 points for AI boom risk. | FQ1 revenue rose +137% to $1.26B with GAAP gross margin of 51% vs 34%. Marvell agreed Nov 2 to buy Lumentum in an all-stock deal (~$115B EV, expected to close 1H 2028). TTM net income is \u2212$6.6B because of a one-off ~$7.7B charge.",
+   "score_rank": 14,
+   "why": "Score 758/1000. Strongest in growth and cash & balance sheet; weakest in durability & moat. Loses 80 points for AI boom risk.",
    "tier": 4,
    "rank": 21,
    "w_mcap": 0.0018352069421828966,
@@ -2446,22 +2446,22 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 698,
+   "score": 730,
    "score_parts": {
     "growth": {
-     "pts": 93,
+     "pts": 126,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 97,
+     "pts": 107,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 99,
+     "pts": 84,
      "max": 131,
      "of": 125,
      "missing": false
@@ -2473,7 +2473,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 75,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
@@ -2497,14 +2497,14 @@
      "missing": false
     },
     "boom": {
-     "pts": 0,
+     "pts": -9,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 22,
-   "why": "Score 698/1000. Strongest in cross-industry use and customers; weakest in growth. | Revenue rose +37% with an 18.0% GAAP operating margin and ~$0.81B TTM FCF, and guidance was raised. Two customers make up about 42% of revenue.",
+   "score_rank": 18,
+   "why": "Score 730/1000. Strongest in cross-industry use and customers; weakest in forward signals. Loses 9 points for AI boom risk.",
    "tier": 4,
    "rank": 22,
    "w_mcap": 0.0014405308797270637,
@@ -2660,22 +2660,22 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 696,
+   "score": 595,
    "score_parts": {
     "growth": {
-     "pts": 71,
+     "pts": 65,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 97,
+     "pts": 54,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 117,
+     "pts": 119,
      "max": 131,
      "of": 125,
      "missing": false
@@ -2687,13 +2687,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 67,
+     "pts": 62,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 91,
+     "pts": 43,
      "max": 131,
      "of": 125,
      "missing": false
@@ -2717,8 +2717,8 @@
      "missing": false
     }
    },
-   "score_rank": 24,
-   "why": "Score 696/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth. | Revenue rose +20%, ARR +21% to $3.88B and RPO +23%. It agreed Nov 23 to be acquired by CrowdStrike for ~$43.9B in stock and withdrew guidance; once the deal closes ZS will leave the list and the index.",
+   "score_rank": 63,
+   "why": "Score 595/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals.",
    "tier": 4,
    "rank": 24,
    "w_mcap": 0.0015606976138267446,
@@ -2767,65 +2767,65 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 693/1000. Strongest in cross-industry use and customers; weakest in forward signals. Loses 6 points for AI boom risk. | Revenue rose +63% organically, gross profit +64% and Enterprise Data +165%, at a 29.7% GAAP operating margin ([MPS 8-K](https://www.sec.gov/Archives/edgar/data/0001280452/000162828026068202/mpwr-20260930xexx991.htm)). FCF was not disclosed, and revenue is concentrated in AI-GPU power.",
-   "score": 693,
+   "why": "Score 722/1000. Strongest in growth and cross-industry use; weakest in forward signals. Loses 22 points for AI boom risk. | Revenue rose +63% organically, gross profit +64% and Enterprise Data +165%, at a 29.7% GAAP operating margin ([MPS 8-K](https://www.sec.gov/Archives/edgar/data/0001280452/000162828026068202/mpwr-20260930xexx991.htm)). FCF was not disclosed, and revenue is concentrated in AI-GPU power.",
+   "score": 722,
    "score_parts": {
     "growth": {
-     "pts": 128,
-     "max": 157,
+     "pts": 192,
+     "max": 192,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 104,
-     "max": 157,
+     "pts": 93,
+     "max": 128,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 107,
-     "max": 131,
+     "pts": 0,
+     "max": 0,
      "of": 125,
-     "missing": false
+     "missing": true
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 33,
+     "max": 38,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 53,
-     "max": 105,
+     "pts": 82,
+     "max": 128,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 55,
-     "max": 131,
+     "pts": 68,
+     "max": 160,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 79,
-     "max": 79,
+     "pts": 96,
+     "max": 96,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 147,
-     "max": 209,
+     "pts": 179,
+     "max": 256,
      "of": 200,
      "missing": false
     },
     "boom": {
-     "pts": -6,
+     "pts": -22,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 25,
+   "score_rank": 21,
    "tier": 5,
    "rank": 25,
    "w_mcap": 0.002358134350818512,
@@ -2874,16 +2874,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 693,
+   "score": 721,
    "score_parts": {
     "growth": {
-     "pts": 113,
+     "pts": 143,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 119,
+     "pts": 131,
      "max": 157,
      "of": 150,
      "missing": false
@@ -2901,13 +2901,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 62,
+     "pts": 71,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 54,
+     "pts": 55,
      "max": 131,
      "of": 125,
      "missing": false
@@ -2925,14 +2925,14 @@
      "missing": false
     },
     "boom": {
-     "pts": -5,
+     "pts": -29,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 26,
-   "why": "Score 693/1000. Strongest in customers and cash & balance sheet; weakest in forward signals. Loses 5 points for AI boom risk. | Revenue rose +70% to $1.31B on memory and AI test demand, with a 30.8% GAAP operating margin, and robotics turned profitable. Q4 is guided roughly flat sequentially.",
+   "score_rank": 22,
+   "why": "Score 721/1000. Strongest in growth and customers; weakest in forward signals. Loses 29 points for AI boom risk.",
    "tier": 5,
    "rank": 26,
    "w_mcap": 0.0013574798647223909,
@@ -2981,17 +2981,17 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 693/1000. Strongest in cross-industry use and durability & moat; weakest in growth. | Revenue rose +22% with an 85.6% gross margin and 26.2% GAAP operating margin, and backlog reached a record $8.2B ([Cadence 8-K](https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm)). It is one half of the EDA duopoly. $2.14B of 2026 acquisitions blur the organic rate.",
-   "score": 693,
+   "why": "Score 702/1000. Strongest in cross-industry use and durability & moat; weakest in growth. | Revenue rose +22% with an 85.6% gross margin and 26.2% GAAP operating margin, and backlog reached a record $8.2B ([Cadence 8-K](https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm)). It is one half of the EDA duopoly. $2.14B of 2026 acquisitions blur the organic rate.",
+   "score": 702,
    "score_parts": {
     "growth": {
-     "pts": 50,
+     "pts": 56,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 86,
+     "pts": 80,
      "max": 157,
      "of": 150,
      "missing": false
@@ -3009,7 +3009,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 62,
+     "pts": 71,
      "max": 105,
      "of": 100,
      "missing": false
@@ -3039,7 +3039,7 @@
      "missing": false
     }
    },
-   "score_rank": 27,
+   "score_rank": 26,
    "tier": 5,
    "rank": 27,
    "w_mcap": 0.003094569014842245,
@@ -3088,54 +3088,54 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 691/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +26%, with a 35% operating margin excluding a $9.9B legal charge (20% reported). Quarterly capex of $34.9B drove FCF to \u2212$2.1B.",
-   "score": 691,
+   "why": "Score 673/1000. Strongest in cross-industry use and growth; weakest in forward signals. | Revenue rose +26%, with a 35% operating margin excluding a $9.9B legal charge (20% reported). Quarterly capex of $34.9B drove FCF to \u2212$2.1B.",
+   "score": 673,
    "score_parts": {
     "growth": {
-     "pts": 90,
-     "max": 120,
+     "pts": 109,
+     "max": 127,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 112,
-     "max": 164,
+     "pts": 110,
+     "max": 173,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 103,
-     "max": 137,
+     "pts": 43,
+     "max": 87,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 28,
-     "max": 33,
+     "pts": 29,
+     "max": 35,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 49,
-     "max": 109,
+     "pts": 53,
+     "max": 116,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 42,
-     "max": 137,
+     "pts": 46,
+     "max": 145,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 82,
-     "max": 82,
+     "pts": 87,
+     "max": 87,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 186,
-     "max": 219,
+     "pts": 197,
+     "max": 231,
      "of": 200,
      "missing": false
     },
@@ -3146,7 +3146,7 @@
      "missing": false
     }
    },
-   "score_rank": 28,
+   "score_rank": 37,
    "tier": 5,
    "rank": 28,
    "w_mcap": 0.059532143498924564,
@@ -3195,17 +3195,17 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 686/1000. Strongest in cross-industry use and customers; weakest in forward signals. | Revenue rose +45%, data center +97%, and Q4 is guided at +66%. FCF was only $554M because of inventory build, and GAAP operating margin was 21%.",
-   "score": 686,
+   "why": "Score 738/1000. Strongest in growth and cross-industry use; weakest in forward signals. Loses 10 points for AI boom risk. | Revenue rose +45%, data center +97%, and Q4 is guided at +66%. FCF was only $554M because of inventory build, and GAAP operating margin was 21%.",
+   "score": 738,
    "score_parts": {
     "growth": {
-     "pts": 128,
+     "pts": 157,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 83,
+     "pts": 109,
      "max": 157,
      "of": 150,
      "missing": false
@@ -3223,13 +3223,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 53,
+     "pts": 67,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 65,
+     "pts": 57,
      "max": 131,
      "of": 125,
      "missing": false
@@ -3247,13 +3247,13 @@
      "missing": false
     },
     "boom": {
-     "pts": 0,
+     "pts": -10,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 29,
+   "score_rank": 17,
    "tier": 5,
    "rank": 29,
    "w_mcap": 0.026037595651066673,
@@ -3302,16 +3302,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 682,
+   "score": 694,
    "score_parts": {
     "growth": {
-     "pts": 65,
+     "pts": 77,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 107,
+     "pts": 105,
      "max": 157,
      "of": 150,
      "missing": false
@@ -3329,7 +3329,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 47,
+     "pts": 48,
      "max": 105,
      "of": 100,
      "missing": false
@@ -3359,8 +3359,8 @@
      "missing": false
     }
    },
-   "score_rank": 31,
-   "why": "Score 682/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals. | FQ4 revenue rose +12% to $114.5B (Mac +24%) with a 31.1% operating margin and $136B of FY26 FCF. John Ternus became CEO with Tim Cook as executive chairman. It is the weakest member, one point below Everpure.",
+   "score_rank": 29,
+   "why": "Score 694/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals.",
    "tier": 5,
    "rank": 30,
    "w_mcap": 0.18901823043275828,
@@ -3411,54 +3411,54 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 673/1000. Strongest in cross-industry use and durability & moat; weakest in industry momentum. | AWS grew +39% and backlog is $578B. A 13.9% operating margin and TTM FCF of \u2212$42.4B hold it in the middle.",
-   "score": 673,
+   "why": "Score 675/1000. Strongest in cross-industry use and durability & moat; weakest in industry momentum. | AWS grew +39% and backlog is $578B. A 13.9% operating margin and TTM FCF of \u2212$42.4B hold it in the middle.",
+   "score": 675,
    "score_parts": {
     "growth": {
-     "pts": 88,
-     "max": 157,
+     "pts": 71,
+     "max": 127,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 79,
-     "max": 157,
+     "pts": 93,
+     "max": 173,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 75,
-     "max": 131,
+     "pts": 43,
+     "max": 87,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 29,
+     "max": 35,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 47,
-     "max": 105,
+     "pts": 53,
+     "max": 116,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 70,
-     "max": 131,
+     "pts": 68,
+     "max": 145,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 79,
-     "max": 79,
+     "pts": 87,
+     "max": 87,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 209,
-     "max": 209,
+     "pts": 231,
+     "max": 231,
      "of": 200,
      "missing": false
     },
@@ -3469,7 +3469,7 @@
      "missing": false
     }
    },
-   "score_rank": 35
+   "score_rank": 34
   },
   {
    "ticker": "ORCL",
@@ -3495,53 +3495,53 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 651,
+   "score": 724,
    "score_parts": {
     "growth": {
-     "pts": 68,
-     "max": 157,
+     "pts": 84,
+     "max": 127,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 110,
-     "max": 157,
+     "pts": 141,
+     "max": 173,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 56,
-     "max": 131,
+     "pts": 43,
+     "max": 87,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 29,
+     "max": 35,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 47,
-     "max": 105,
+     "pts": 53,
+     "max": 116,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 102,
-     "max": 131,
+     "pts": 108,
+     "max": 145,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 63,
-     "max": 79,
+     "pts": 69,
+     "max": 87,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 178,
-     "max": 209,
+     "pts": 197,
+     "max": 231,
      "of": 200,
      "missing": false
     },
@@ -3552,8 +3552,8 @@
      "missing": false
     }
    },
-   "score_rank": 47,
-   "why": "Score 651/1000. Strongest in customers and durability & moat; weakest in cash & balance sheet."
+   "score_rank": 20,
+   "why": "Score 724/1000. Strongest in durability & moat and customers; weakest in industry momentum."
   },
   {
    "ticker": "IBM",
@@ -3579,53 +3579,53 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 568,
+   "score": 554,
    "score_parts": {
     "growth": {
-     "pts": 16,
-     "max": 157,
+     "pts": 22,
+     "max": 199,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 76,
-     "max": 157,
+     "pts": 0,
+     "max": 0,
      "of": 150,
-     "missing": false
+     "missing": true
     },
     "cash": {
-     "pts": 94,
-     "max": 131,
+     "pts": 60,
+     "max": 99,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 34,
+     "max": 40,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 47,
-     "max": 105,
+     "pts": 60,
+     "max": 132,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 82,
-     "max": 131,
+     "pts": 94,
+     "max": 166,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 79,
-     "max": 79,
+     "pts": 99,
+     "max": 99,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 147,
-     "max": 209,
+     "pts": 185,
+     "max": 265,
      "of": 200,
      "missing": false
     },
@@ -3636,8 +3636,8 @@
      "missing": false
     }
    },
-   "score_rank": 77,
-   "why": "Score 568/1000. Strongest in cross-industry use and customers; weakest in growth."
+   "score_rank": 72,
+   "why": "Score 554/1000. Strongest in cross-industry use and customers; weakest in growth."
   },
   {
    "ticker": "ARM",
@@ -3663,11 +3663,11 @@
     "fcf": 0,
     "nrr": 0
    },
-   "why": "Score 667/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals. | Revenue rose +27% and data-center royalties doubled. Arm holds more than 50% of top-hyperscaler server CPUs ([Arm newsroom](https://newsroom.arm.com/news/arm-q2-fye27-results)). GAAP margin is ~14%, FCF was not disclosed, and its move into its own silicon risks conflict with licensees.",
-   "score": 667,
+   "why": "Score 696/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals. | Revenue rose +27% and data-center royalties doubled. Arm holds more than 50% of top-hyperscaler server CPUs ([Arm newsroom](https://newsroom.arm.com/news/arm-q2-fye27-results)). GAAP margin is ~14%, FCF was not disclosed, and its move into its own silicon risks conflict with licensees.",
+   "score": 696,
    "score_parts": {
     "growth": {
-     "pts": 61,
+     "pts": 67,
      "max": 127,
      "of": 150,
      "missing": false
@@ -3691,13 +3691,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 59,
+     "pts": 74,
      "max": 116,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 53,
+     "pts": 61,
      "max": 145,
      "of": 125,
      "missing": false
@@ -3721,7 +3721,7 @@
      "missing": false
     }
    },
-   "score_rank": 41
+   "score_rank": 28
   },
   {
    "ticker": "MRVL",
@@ -3747,16 +3747,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 644,
+   "score": 701,
    "score_parts": {
     "growth": {
-     "pts": 93,
+     "pts": 120,
      "max": 166,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 43,
+     "pts": 55,
      "max": 110,
      "of": 150,
      "missing": false
@@ -3774,13 +3774,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 56,
+     "pts": 71,
      "max": 110,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 72,
+     "pts": 81,
      "max": 138,
      "of": 125,
      "missing": false
@@ -3798,14 +3798,14 @@
      "missing": false
     },
     "boom": {
-     "pts": 0,
+     "pts": -4,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 51,
-   "why": "Score 644/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "score_rank": 27,
+   "why": "Score 701/1000. Strongest in cross-industry use and customers; weakest in profitability. Loses 4 points for AI boom risk."
   },
   {
    "ticker": "INTC",
@@ -3831,16 +3831,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 543,
+   "score": 616,
    "score_parts": {
     "growth": {
-     "pts": 65,
+     "pts": 107,
      "max": 166,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 30,
+     "pts": 52,
      "max": 110,
      "of": 150,
      "missing": false
@@ -3858,13 +3858,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 56,
+     "pts": 71,
      "max": 110,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 64,
+     "pts": 59,
      "max": 138,
      "of": 125,
      "missing": false
@@ -3888,8 +3888,8 @@
      "missing": false
     }
    },
-   "score_rank": 80,
-   "why": "Score 543/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "score_rank": 56,
+   "why": "Score 616/1000. Strongest in cross-industry use and customers; weakest in forward signals."
   },
   {
    "ticker": "ON",
@@ -3915,53 +3915,53 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 575,
+   "score": 596,
    "score_parts": {
     "growth": {
-     "pts": 19,
-     "max": 157,
+     "pts": 48,
+     "max": 175,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 90,
-     "max": 157,
+     "pts": 69,
+     "max": 117,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 123,
-     "max": 131,
+     "pts": 79,
+     "max": 88,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 30,
+     "max": 35,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 53,
-     "max": 105,
+     "pts": 75,
+     "max": 117,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 54,
-     "max": 131,
+     "pts": 62,
+     "max": 146,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 63,
-     "max": 79,
+     "pts": 70,
+     "max": 88,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 147,
-     "max": 209,
+     "pts": 164,
+     "max": 234,
      "of": 200,
      "missing": false
     },
@@ -3972,8 +3972,8 @@
      "missing": false
     }
    },
-   "score_rank": 73,
-   "why": "Score 575/1000. Strongest in cash & balance sheet and customers; weakest in growth."
+   "score_rank": 61,
+   "why": "Score 596/1000. Strongest in cash & balance sheet and customers; weakest in growth."
   },
   {
    "ticker": "QCOM",
@@ -4225,7 +4225,7 @@
      "missing": false
     }
    },
-   "score_rank": 39
+   "score_rank": 38
   },
   {
    "ticker": "SKHY",
@@ -4251,7 +4251,7 @@
     "fcf": 0,
     "nrr": 0
    },
-   "score": 667,
+   "score": 655,
    "score_parts": {
     "growth": {
      "pts": 85,
@@ -4260,7 +4260,7 @@
      "missing": false
     },
     "profit": {
-     "pts": 115,
+     "pts": 116,
      "max": 179,
      "of": 150,
      "missing": false
@@ -4284,7 +4284,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 69,
+     "pts": 56,
      "max": 149,
      "of": 125,
      "missing": false
@@ -4308,8 +4308,8 @@
      "missing": false
     }
    },
-   "score_rank": 42,
-   "why": "Score 667/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 80 points for AI boom risk."
+   "score_rank": 44,
+   "why": "Score 655/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 80 points for AI boom risk."
   },
   {
    "ticker": "SNDK",
@@ -4335,7 +4335,7 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 617,
+   "score": 585,
    "score_parts": {
     "growth": {
      "pts": 102,
@@ -4350,7 +4350,7 @@
      "missing": false
     },
     "cash": {
-     "pts": 131,
+     "pts": 99,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4392,8 +4392,8 @@
      "missing": false
     }
    },
-   "score_rank": 61,
-   "why": "Score 617/1000. Strongest in cash & balance sheet and customers; weakest in forward signals. Loses 80 points for AI boom risk."
+   "score_rank": 66,
+   "why": "Score 585/1000. Strongest in customers and industry momentum; weakest in forward signals. Loses 80 points for AI boom risk."
   },
   {
    "ticker": "P",
@@ -4419,22 +4419,22 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 683,
+   "score": 647,
    "score_parts": {
     "growth": {
-     "pts": 93,
+     "pts": 96,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 95,
+     "pts": 67,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 91,
+     "pts": 84,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4452,7 +4452,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 83,
+     "pts": 79,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4476,8 +4476,8 @@
      "missing": false
     }
    },
-   "score_rank": 30,
-   "why": "Score 683/1000. Strongest in customers and industry momentum; weakest in growth."
+   "score_rank": 48,
+   "why": "Score 647/1000. Strongest in customers and industry momentum; weakest in profitability."
   },
   {
    "ticker": "SNPS",
@@ -4503,16 +4503,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 663,
+   "score": 683,
    "score_parts": {
     "growth": {
-     "pts": 46,
+     "pts": 62,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 85,
+     "pts": 80,
      "max": 157,
      "of": 150,
      "missing": false
@@ -4530,7 +4530,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 62,
+     "pts": 71,
      "max": 105,
      "of": 100,
      "missing": false
@@ -4560,8 +4560,8 @@
      "missing": false
     }
    },
-   "score_rank": 44,
-   "why": "Score 663/1000. Strongest in cross-industry use and durability & moat; weakest in growth."
+   "score_rank": 31,
+   "why": "Score 683/1000. Strongest in cross-industry use and durability & moat; weakest in growth."
   },
   {
    "ticker": "ALAB",
@@ -4587,7 +4587,7 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 574,
+   "score": 642,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -4596,13 +4596,13 @@
      "missing": false
     },
     "profit": {
-     "pts": 47,
+     "pts": 116,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 116,
+     "pts": 99,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4614,13 +4614,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 75,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 54,
+     "pts": 55,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4644,8 +4644,8 @@
      "missing": false
     }
    },
-   "score_rank": 74,
-   "why": "Score 574/1000. Strongest in growth and cash & balance sheet; weakest in profitability. Loses 80 points for AI boom risk."
+   "score_rank": 51,
+   "why": "Score 642/1000. Strongest in growth and customers; weakest in cross-industry use. Loses 80 points for AI boom risk."
   },
   {
    "ticker": "CRDO",
@@ -4671,53 +4671,53 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 576,
+   "score": 602,
    "score_parts": {
     "growth": {
-     "pts": 151,
-     "max": 166,
+     "pts": 164,
+     "max": 181,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 58,
-     "max": 166,
+     "pts": 98,
+     "max": 181,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 79,
-     "max": 83,
+     "pts": 0,
+     "max": 0,
      "of": 125,
-     "missing": false
+     "missing": true
     },
     "customers": {
-     "pts": 28,
-     "max": 33,
+     "pts": 31,
+     "max": 36,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 80,
-     "max": 110,
+     "pts": 102,
+     "max": 120,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 57,
-     "max": 138,
+     "pts": 63,
+     "max": 151,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 50,
-     "max": 83,
+     "pts": 54,
+     "max": 90,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 155,
-     "max": 221,
+     "pts": 169,
+     "max": 241,
      "of": 200,
      "missing": false
     },
@@ -4728,8 +4728,8 @@
      "missing": false
     }
    },
-   "score_rank": 72,
-   "why": "Score 576/1000. Strongest in cash & balance sheet and growth; weakest in profitability. Loses 80 points for AI boom risk."
+   "score_rank": 58,
+   "why": "Score 602/1000. Strongest in growth and customers; weakest in forward signals. Loses 80 points for AI boom risk."
   },
   {
    "ticker": "COHR",
@@ -4755,22 +4755,22 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 619,
+   "score": 647,
    "score_parts": {
     "growth": {
-     "pts": 101,
+     "pts": 157,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 65,
+     "pts": 79,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 52,
+     "pts": 50,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4782,13 +4782,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 75,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 74,
+     "pts": 48,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4806,14 +4806,14 @@
      "missing": false
     },
     "boom": {
-     "pts": 0,
+     "pts": -27,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 60,
-   "why": "Score 619/1000. Strongest in cross-industry use and customers; weakest in cash & balance sheet."
+   "score_rank": 49,
+   "why": "Score 647/1000. Strongest in growth and cross-industry use; weakest in forward signals. Loses 27 points for AI boom risk."
   },
   {
    "ticker": "CBRS",
@@ -4839,7 +4839,7 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 456,
+   "score": 484,
    "score_parts": {
     "growth": {
      "pts": 115,
@@ -4854,7 +4854,7 @@
      "missing": false
     },
     "cash": {
-     "pts": 52,
+     "pts": 64,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4866,13 +4866,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 75,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 89,
+     "pts": 70,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4890,14 +4890,14 @@
      "missing": false
     },
     "boom": {
-     "pts": -80,
+     "pts": -59,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 94,
-   "why": "Score 456/1000. Strongest in customers and cross-industry use; weakest in profitability. Loses 80 points for AI boom risk."
+   "score_rank": 85,
+   "why": "Score 484/1000. Strongest in customers and industry momentum; weakest in profitability. Loses 59 points for AI boom risk."
   },
   {
    "ticker": "SMCI",
@@ -4923,7 +4923,7 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 521,
+   "score": 564,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -4932,13 +4932,13 @@
      "missing": false
     },
     "profit": {
-     "pts": 83,
+     "pts": 89,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 34,
+     "pts": 50,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4950,13 +4950,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 75,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 48,
+     "pts": 55,
      "max": 131,
      "of": 125,
      "missing": false
@@ -4980,8 +4980,8 @@
      "missing": false
     }
    },
-   "score_rank": 86,
-   "why": "Score 521/1000. Strongest in growth and customers; weakest in cash & balance sheet. Loses 80 points for AI boom risk."
+   "score_rank": 69,
+   "why": "Score 564/1000. Strongest in growth and customers; weakest in cash & balance sheet. Loses 80 points for AI boom risk."
   },
   {
    "ticker": "CLS",
@@ -5007,7 +5007,7 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 673,
+   "score": 655,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -5016,13 +5016,13 @@
      "missing": false
     },
     "profit": {
-     "pts": 51,
+     "pts": 53,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 84,
+     "pts": 99,
      "max": 131,
      "of": 125,
      "missing": false
@@ -5034,7 +5034,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 75,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
@@ -5058,14 +5058,14 @@
      "missing": false
     },
     "boom": {
-     "pts": -20,
+     "pts": -70,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 36,
-   "why": "Score 673/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 20 points for AI boom risk."
+   "score_rank": 45,
+   "why": "Score 655/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 70 points for AI boom risk."
   },
   {
    "ticker": "FN",
@@ -5259,54 +5259,54 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 650/1000. Strongest in cross-industry use and customers; weakest in growth. | Revenue rose +28% (+19% organic), segment margin hit a record 25.3% and FCF was $1.03B. The Boyd Thermal acquisition cut gross margin to 34.7% from 38.3% ([Eaton 8-K](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)).",
-   "score": 650,
+   "why": "Score 717/1000. Strongest in cross-industry use and customers; weakest in growth. | Revenue rose +28% (+19% organic), segment margin hit a record 25.3% and FCF was $1.03B. The Boyd Thermal acquisition cut gross margin to 34.7% from 38.3% ([Eaton 8-K](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)).",
+   "score": 717,
    "score_parts": {
     "growth": {
-     "pts": 55,
-     "max": 157,
+     "pts": 89,
+     "max": 186,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 72,
-     "max": 157,
+     "pts": 0,
+     "max": 0,
      "of": 150,
-     "missing": false
+     "missing": true
     },
     "cash": {
-     "pts": 83,
-     "max": 131,
+     "pts": 99,
+     "max": 155,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 32,
+     "max": 37,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 84,
-     "max": 105,
+     "pts": 107,
+     "max": 124,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 72,
-     "max": 131,
+     "pts": 85,
+     "max": 155,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 79,
-     "max": 79,
+     "pts": 93,
+     "max": 93,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 178,
-     "max": 209,
+     "pts": 211,
+     "max": 248,
      "of": 200,
      "missing": false
     },
@@ -5317,7 +5317,7 @@
      "missing": false
     }
    },
-   "score_rank": 48
+   "score_rank": 23
   },
   {
    "ticker": "BE",
@@ -5343,7 +5343,7 @@
     "fcf": 0,
     "nrr": 0
    },
-   "score": 674,
+   "score": 661,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -5352,13 +5352,13 @@
      "missing": false
     },
     "profit": {
-     "pts": 94,
+     "pts": 107,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 98,
+     "pts": 92,
      "max": 131,
      "of": 125,
      "missing": false
@@ -5370,7 +5370,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 84,
+     "pts": 91,
      "max": 105,
      "of": 100,
      "missing": false
@@ -5394,14 +5394,14 @@
      "missing": false
     },
     "boom": {
-     "pts": -54,
+     "pts": -80,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 32,
-   "why": "Score 674/1000. Strongest in growth and cross-industry use; weakest in durability & moat. Loses 54 points for AI boom risk."
+   "score_rank": 43,
+   "why": "Score 661/1000. Strongest in growth and cross-industry use; weakest in durability & moat. Loses 80 points for AI boom risk."
   },
   {
    "ticker": "CRWV",
@@ -5427,7 +5427,7 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 501,
+   "score": 473,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -5436,31 +5436,31 @@
      "missing": false
     },
     "profit": {
-     "pts": 60,
+     "pts": 26,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 3,
+     "pts": 22,
      "max": 131,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 16,
+     "pts": 11,
      "max": 31,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 86,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 81,
+     "pts": 70,
      "max": 131,
      "of": 125,
      "missing": false
@@ -5484,8 +5484,8 @@
      "missing": false
     }
    },
-   "score_rank": 90,
-   "why": "Score 501/1000. Strongest in growth and industry momentum; weakest in cash & balance sheet. Loses 80 points for AI boom risk."
+   "score_rank": 87,
+   "why": "Score 473/1000. Strongest in growth and industry momentum; weakest in profitability. Loses 80 points for AI boom risk."
   },
   {
    "ticker": "NBIS",
@@ -5511,53 +5511,53 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 448,
+   "score": 592,
    "score_parts": {
     "growth": {
-     "pts": 157,
-     "max": 157,
+     "pts": 181,
+     "max": 181,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 0,
-     "max": 157,
+     "pts": 66,
+     "max": 181,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 8,
-     "max": 131,
+     "pts": 0,
+     "max": 0,
      "of": 125,
-     "missing": false
+     "missing": true
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 31,
+     "max": 36,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 86,
-     "max": 105,
+     "pts": 102,
+     "max": 120,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 56,
-     "max": 131,
+     "pts": 70,
+     "max": 151,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 79,
-     "max": 79,
+     "pts": 90,
+     "max": 90,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 115,
-     "max": 209,
+     "pts": 133,
+     "max": 241,
      "of": 200,
      "missing": false
     },
@@ -5568,8 +5568,8 @@
      "missing": false
     }
    },
-   "score_rank": 95,
-   "why": "Score 448/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 80 points for AI boom risk."
+   "score_rank": 65,
+   "why": "Score 592/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 80 points for AI boom risk."
   },
   {
    "ticker": "IREN",
@@ -5595,65 +5595,65 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 420,
+   "score": 436,
    "score_parts": {
     "growth": {
-     "pts": 114,
-     "max": 120,
+     "pts": 0,
+     "max": 0,
      "of": 150,
-     "missing": false
+     "missing": true
     },
     "profit": {
      "pts": 0,
-     "max": 164,
+     "max": 132,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 8,
-     "max": 137,
+     "pts": 28,
+     "max": 166,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 28,
-     "max": 33,
+     "pts": 34,
+     "max": 40,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 90,
-     "max": 109,
+     "pts": 113,
+     "max": 132,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 59,
-     "max": 137,
+     "pts": 71,
+     "max": 166,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 66,
-     "max": 82,
+     "pts": 79,
+     "max": 99,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 92,
-     "max": 219,
+     "pts": 111,
+     "max": 265,
      "of": 200,
      "missing": false
     },
     "boom": {
-     "pts": -36,
+     "pts": 0,
      "max": 0,
      "of": 80,
      "missing": false
     }
    },
-   "score_rank": 99,
-   "why": "Score 420/1000. Strongest in growth and customers; weakest in profitability. Loses 36 points for AI boom risk."
+   "score_rank": 89,
+   "why": "Score 436/1000. Strongest in industry momentum and customers; weakest in profitability."
   },
   {
    "ticker": "EQIX",
@@ -5679,22 +5679,22 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 630,
+   "score": 631,
    "score_parts": {
     "growth": {
-     "pts": 35,
+     "pts": 36,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 91,
+     "pts": 98,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 60,
+     "pts": 50,
      "max": 131,
      "of": 125,
      "missing": false
@@ -5706,7 +5706,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 86,
+     "pts": 89,
      "max": 105,
      "of": 100,
      "missing": false
@@ -5736,8 +5736,8 @@
      "missing": false
     }
    },
-   "score_rank": 58,
-   "why": "Score 630/1000. Strongest in cross-industry use and customers; weakest in growth."
+   "score_rank": 53,
+   "why": "Score 631/1000. Strongest in cross-industry use and customers; weakest in growth."
   },
   {
    "ticker": "CORZ",
@@ -5847,54 +5847,54 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 604/1000. Strongest in cross-industry use and customers; weakest in profitability. | This is the quantum bet. Platform revenue rose +127%, RPO is $1.2B and pro forma cash is $3.7B (~7-year runway). But 48% of revenue is the acquired SkyWater foundry, and adj. EBITDA was \u2212$133.6M (IonQ release).",
-   "score": 604,
+   "why": "Score 642/1000. Strongest in cash & balance sheet and cross-industry use; weakest in profitability. | This is the quantum bet. Platform revenue rose +127%, RPO is $1.2B and pro forma cash is $3.7B (~7-year runway). But 48% of revenue is the acquired SkyWater foundry, and adj. EBITDA was \u2212$133.6M (IonQ release).",
+   "score": 642,
    "score_parts": {
     "growth": {
-     "pts": 96,
-     "max": 157,
+     "pts": 104,
+     "max": 170,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 52,
-     "max": 157,
+     "pts": 57,
+     "max": 170,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 64,
-     "max": 131,
+     "pts": 57,
+     "max": 57,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 29,
+     "max": 34,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 85,
-     "max": 105,
+     "pts": 92,
+     "max": 114,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 113,
-     "max": 131,
+     "pts": 123,
+     "max": 142,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 79,
-     "max": 79,
+     "pts": 85,
+     "max": 85,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 88,
-     "max": 209,
+     "pts": 95,
+     "max": 227,
      "of": 200,
      "missing": false
     },
@@ -5905,7 +5905,7 @@
      "missing": false
     }
    },
-   "score_rank": 66
+   "score_rank": 52
   },
   {
    "ticker": "RGTI",
@@ -5931,53 +5931,53 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 431,
+   "score": 542,
    "score_parts": {
     "growth": {
-     "pts": 42,
-     "max": 157,
+     "pts": 166,
+     "max": 166,
      "of": 150,
      "missing": false
     },
     "profit": {
      "pts": 0,
-     "max": 157,
+     "max": 110,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 64,
-     "max": 131,
+     "pts": 68,
+     "max": 138,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 28,
+     "max": 33,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 85,
-     "max": 105,
+     "pts": 90,
+     "max": 110,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 83,
-     "max": 131,
+     "pts": 54,
+     "max": 138,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 63,
-     "max": 79,
+     "pts": 66,
+     "max": 83,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 67,
-     "max": 209,
+     "pts": 71,
+     "max": 221,
      "of": 200,
      "missing": false
     },
@@ -5988,8 +5988,8 @@
      "missing": false
     }
    },
-   "score_rank": 97,
-   "why": "Score 431/1000. Strongest in customers and industry momentum; weakest in profitability."
+   "score_rank": 74,
+   "why": "Score 542/1000. Strongest in growth and customers; weakest in profitability."
   },
   {
    "ticker": "QBTS",
@@ -6015,53 +6015,53 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 457,
+   "score": 376,
    "score_parts": {
     "growth": {
-     "pts": 52,
-     "max": 157,
+     "pts": 0,
+     "max": 166,
      "of": 150,
      "missing": false
     },
     "profit": {
      "pts": 0,
-     "max": 157,
+     "max": 110,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 64,
-     "max": 131,
+     "pts": 68,
+     "max": 138,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 28,
+     "max": 33,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 85,
-     "max": 105,
+     "pts": 90,
+     "max": 110,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 99,
-     "max": 131,
+     "pts": 54,
+     "max": 138,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 63,
-     "max": 79,
+     "pts": 66,
+     "max": 83,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 67,
-     "max": 209,
+     "pts": 71,
+     "max": 221,
      "of": 200,
      "missing": false
     },
@@ -6072,8 +6072,8 @@
      "missing": false
     }
    },
-   "score_rank": 93,
-   "why": "Score 457/1000. Strongest in customers and industry momentum; weakest in profitability."
+   "score_rank": 92,
+   "why": "Score 376/1000. Strongest in customers and industry momentum; weakest in growth."
   },
   {
    "ticker": "QUBT",
@@ -6099,53 +6099,53 @@
     "fcf": 0,
     "nrr": 0
    },
-   "score": 402,
+   "score": 489,
    "score_parts": {
     "growth": {
-     "pts": 43,
-     "max": 170,
+     "pts": 0,
+     "max": 0,
      "of": 150,
-     "missing": false
+     "missing": true
     },
     "profit": {
      "pts": 0,
-     "max": 170,
+     "max": 0,
      "of": 150,
-     "missing": false
+     "missing": true
     },
     "cash": {
-     "pts": 57,
-     "max": 57,
+     "pts": 0,
+     "max": 0,
      "of": 125,
-     "missing": false
+     "missing": true
     },
     "customers": {
-     "pts": 29,
-     "max": 34,
+     "pts": 48,
+     "max": 57,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 92,
-     "max": 114,
+     "pts": 153,
+     "max": 189,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 63,
-     "max": 142,
+     "pts": 92,
+     "max": 236,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 68,
-     "max": 85,
+     "pts": 113,
+     "max": 142,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 50,
-     "max": 227,
+     "pts": 83,
+     "max": 377,
      "of": 200,
      "missing": false
     },
@@ -6156,8 +6156,8 @@
      "missing": false
     }
    },
-   "score_rank": 100,
-   "why": "Score 402/1000. Strongest in cash & balance sheet and customers; weakest in profitability."
+   "score_rank": 84,
+   "why": "Score 489/1000. Strongest in customers and industry momentum; weakest in durability & moat."
   },
   {
    "ticker": "NET",
@@ -6183,53 +6183,53 @@
     "fcf": 1,
     "nrr": 1
    },
-   "score": 638,
+   "score": 627,
    "score_parts": {
     "growth": {
-     "pts": 93,
-     "max": 150,
+     "pts": 104,
+     "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 31,
-     "max": 150,
+     "pts": 34,
+     "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 94,
-     "max": 125,
+     "pts": 99,
+     "max": 131,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 63,
-     "max": 75,
+     "pts": 27,
+     "max": 31,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 64,
-     "max": 100,
+     "pts": 62,
+     "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
      "pts": 77,
-     "max": 125,
+     "max": 131,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 75,
-     "max": 75,
+     "pts": 79,
+     "max": 79,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 140,
-     "max": 200,
+     "pts": 147,
+     "max": 209,
      "of": 200,
      "missing": false
     },
@@ -6241,7 +6241,7 @@
     }
    },
    "score_rank": 54,
-   "why": "Score 638/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "why": "Score 627/1000. Strongest in cross-industry use and customers; weakest in profitability."
   },
   {
    "ticker": "OKTA",
@@ -6267,16 +6267,16 @@
     "fcf": 1,
     "nrr": 1
    },
-   "score": 557,
+   "score": 567,
    "score_parts": {
     "growth": {
-     "pts": 29,
+     "pts": 23,
      "max": 115,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 69,
+     "pts": 91,
      "max": 156,
      "of": 150,
      "missing": false
@@ -6294,7 +6294,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 67,
+     "pts": 61,
      "max": 104,
      "of": 100,
      "missing": false
@@ -6324,8 +6324,8 @@
      "missing": false
     }
    },
-   "score_rank": 78,
-   "why": "Score 557/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth."
+   "score_rank": 68,
+   "why": "Score 567/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth."
   },
   {
    "ticker": "S",
@@ -6351,16 +6351,16 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 533,
+   "score": 522,
    "score_parts": {
     "growth": {
-     "pts": 58,
+     "pts": 47,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 27,
+     "pts": 33,
      "max": 157,
      "of": 150,
      "missing": false
@@ -6378,7 +6378,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 67,
+     "pts": 62,
      "max": 105,
      "of": 100,
      "missing": false
@@ -6408,8 +6408,8 @@
      "missing": false
     }
    },
-   "score_rank": 84,
-   "why": "Score 533/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "score_rank": 79,
+   "why": "Score 522/1000. Strongest in cross-industry use and customers; weakest in profitability."
   },
   {
    "ticker": "RBRK",
@@ -6435,10 +6435,10 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 668,
+   "score": 679,
    "score_parts": {
     "growth": {
-     "pts": 118,
+     "pts": 110,
      "max": 186,
      "of": 150,
      "missing": false
@@ -6462,13 +6462,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 80,
+     "pts": 73,
      "max": 124,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 91,
+     "pts": 116,
      "max": 155,
      "of": 125,
      "missing": false
@@ -6492,8 +6492,8 @@
      "missing": false
     }
    },
-   "score_rank": 40,
-   "why": "Score 668/1000. Strongest in cross-industry use and customers; weakest in durability & moat."
+   "score_rank": 32,
+   "why": "Score 679/1000. Strongest in cross-industry use and customers; weakest in durability & moat."
   },
   {
    "ticker": "NOW",
@@ -6519,16 +6519,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 647,
+   "score": 620,
    "score_parts": {
     "growth": {
-     "pts": 58,
+     "pts": 57,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 41,
+     "pts": 39,
      "max": 157,
      "of": 150,
      "missing": false
@@ -6546,13 +6546,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 74,
+     "pts": 66,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 66,
+     "pts": 51,
      "max": 131,
      "of": 125,
      "missing": false
@@ -6576,8 +6576,8 @@
      "missing": false
     }
    },
-   "score_rank": 50,
-   "why": "Score 647/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+   "score_rank": 55,
+   "why": "Score 620/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
   },
   {
    "ticker": "CRM",
@@ -6603,16 +6603,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 599,
+   "score": 596,
    "score_parts": {
     "growth": {
-     "pts": 28,
+     "pts": 30,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 76,
+     "pts": 77,
      "max": 157,
      "of": 150,
      "missing": false
@@ -6630,13 +6630,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 74,
+     "pts": 66,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 56,
+     "pts": 58,
      "max": 131,
      "of": 125,
      "missing": false
@@ -6660,8 +6660,8 @@
      "missing": false
     }
    },
-   "score_rank": 67,
-   "why": "Score 599/1000. Strongest in cross-industry use and customers; weakest in growth."
+   "score_rank": 62,
+   "why": "Score 596/1000. Strongest in cross-industry use and customers; weakest in growth."
   },
   {
    "ticker": "SNOW",
@@ -6687,16 +6687,16 @@
     "fcf": 1,
     "nrr": 1
    },
-   "score": 660,
+   "score": 671,
    "score_parts": {
     "growth": {
-     "pts": 88,
+     "pts": 91,
      "max": 150,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 46,
+     "pts": 62,
      "max": 150,
      "of": 150,
      "missing": false
@@ -6714,7 +6714,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 71,
+     "pts": 63,
      "max": 100,
      "of": 100,
      "missing": false
@@ -6744,8 +6744,8 @@
      "missing": false
     }
    },
-   "score_rank": 46,
-   "why": "Score 660/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "score_rank": 39,
+   "why": "Score 671/1000. Strongest in cross-industry use and customers; weakest in profitability."
   },
   {
    "ticker": "DDOG",
@@ -6771,17 +6771,17 @@
     "fcf": 1,
     "nrr": 1
    },
-   "why": "Score 673/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Revenue rose +35%, NRR is in the low-120s and rising, revenue per customer +29% and FCF margin 21%. The Q4 guide is flat because its largest customer cut usage (Datadog 8-K; sec-api).",
-   "score": 673,
+   "why": "Score 675/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals. | Revenue rose +35%, NRR is in the low-120s and rising, revenue per customer +29% and FCF margin 21%. The Q4 guide is flat because its largest customer cut usage (Datadog 8-K; sec-api).",
+   "score": 675,
    "score_parts": {
     "growth": {
-     "pts": 91,
+     "pts": 98,
      "max": 150,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 62,
+     "pts": 73,
      "max": 150,
      "of": 150,
      "missing": false
@@ -6799,13 +6799,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 71,
+     "pts": 63,
      "max": 100,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 59,
+     "pts": 50,
      "max": 125,
      "of": 125,
      "missing": false
@@ -6829,7 +6829,7 @@
      "missing": false
     }
    },
-   "score_rank": 37
+   "score_rank": 35
   },
   {
    "ticker": "MDB",
@@ -6855,16 +6855,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 674,
+   "score": 677,
    "score_parts": {
     "growth": {
-     "pts": 78,
+     "pts": 81,
      "max": 150,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 69,
+     "pts": 77,
      "max": 150,
      "of": 150,
      "missing": false
@@ -6882,13 +6882,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 71,
+     "pts": 63,
      "max": 100,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 72,
+     "pts": 74,
      "max": 125,
      "of": 125,
      "missing": false
@@ -6913,7 +6913,7 @@
     }
    },
    "score_rank": 33,
-   "why": "Score 674/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+   "why": "Score 677/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
   },
   {
    "ticker": "IOT",
@@ -6939,16 +6939,16 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 616,
+   "score": 593,
    "score_parts": {
     "growth": {
-     "pts": 89,
+     "pts": 83,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 48,
+     "pts": 70,
      "max": 157,
      "of": 150,
      "missing": false
@@ -6966,13 +6966,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 74,
+     "pts": 66,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 81,
+     "pts": 51,
      "max": 131,
      "of": 125,
      "missing": false
@@ -6996,8 +6996,8 @@
      "missing": false
     }
    },
-   "score_rank": 62,
-   "why": "Score 616/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "score_rank": 64,
+   "why": "Score 593/1000. Strongest in cross-industry use and customers; weakest in forward signals."
   },
   {
    "ticker": "FIG",
@@ -7023,16 +7023,16 @@
     "fcf": 1,
     "nrr": 1
    },
-   "score": 674,
+   "score": 670,
    "score_parts": {
     "growth": {
-     "pts": 123,
+     "pts": 121,
      "max": 150,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 50,
+     "pts": 55,
      "max": 150,
      "of": 150,
      "missing": false
@@ -7050,13 +7050,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 71,
+     "pts": 63,
      "max": 100,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 72,
+     "pts": 74,
      "max": 125,
      "of": 125,
      "missing": false
@@ -7080,8 +7080,8 @@
      "missing": false
     }
    },
-   "score_rank": 34,
-   "why": "Score 674/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "score_rank": 40,
+   "why": "Score 670/1000. Strongest in cross-industry use and customers; weakest in profitability."
   },
   {
    "ticker": "TEM",
@@ -7107,16 +7107,16 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 539,
+   "score": 536,
    "score_parts": {
     "growth": {
-     "pts": 100,
+     "pts": 74,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 7,
+     "pts": 54,
      "max": 157,
      "of": 150,
      "missing": false
@@ -7134,13 +7134,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 74,
+     "pts": 66,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 94,
+     "pts": 77,
      "max": 131,
      "of": 125,
      "missing": false
@@ -7164,8 +7164,8 @@
      "missing": false
     }
    },
-   "score_rank": 82,
-   "why": "Score 539/1000. Strongest in customers and cross-industry use; weakest in profitability."
+   "score_rank": 76,
+   "why": "Score 536/1000. Strongest in customers and cross-industry use; weakest in profitability."
   },
   {
    "ticker": "GTLB",
@@ -7191,10 +7191,10 @@
     "fcf": 1,
     "nrr": 1
    },
-   "score": 542,
+   "score": 511,
    "score_parts": {
     "growth": {
-     "pts": 59,
+     "pts": 50,
      "max": 150,
      "of": 150,
      "missing": false
@@ -7218,13 +7218,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 71,
+     "pts": 63,
      "max": 100,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 61,
+     "pts": 46,
      "max": 125,
      "of": 125,
      "missing": false
@@ -7249,7 +7249,7 @@
     }
    },
    "score_rank": 81,
-   "why": "Score 542/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+   "why": "Score 511/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
   },
   {
    "ticker": "VST",
@@ -7275,22 +7275,22 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 621,
+   "score": 667,
    "score_parts": {
     "growth": {
-     "pts": 79,
+     "pts": 109,
      "max": 166,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 112,
+     "pts": 130,
      "max": 166,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 51,
+     "pts": 50,
      "max": 83,
      "of": 125,
      "missing": false
@@ -7302,13 +7302,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 54,
+     "pts": 51,
      "max": 110,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 94,
+     "pts": 95,
      "max": 138,
      "of": 125,
      "missing": false
@@ -7332,8 +7332,8 @@
      "missing": false
     }
    },
-   "score_rank": 59,
-   "why": "Score 621/1000. Strongest in customers and durability & moat; weakest in growth."
+   "score_rank": 41,
+   "why": "Score 667/1000. Strongest in customers and profitability; weakest in industry momentum."
   },
   {
    "ticker": "BWXT",
@@ -7359,17 +7359,17 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 607/1000. Strongest in cross-industry use and customers; weakest in growth. | Revenue rose +10% and gross profit +20%. FCF rose +59% to $150.5M and backlog +16% to $8.56B (BWXT 8-K). It is the sole-source naval-reactor supplier and the cleanest profile in nuclear, though growth is slow.",
-   "score": 607,
+   "why": "Score 602/1000. Strongest in cross-industry use and customers; weakest in growth. | Revenue rose +10% and gross profit +20%. FCF rose +59% to $150.5M and backlog +16% to $8.56B (BWXT 8-K). It is the sole-source naval-reactor supplier and the cleanest profile in nuclear, though growth is slow.",
+   "score": 602,
    "score_parts": {
     "growth": {
-     "pts": 47,
+     "pts": 43,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 77,
+     "pts": 78,
      "max": 157,
      "of": 150,
      "missing": false
@@ -7387,7 +7387,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 51,
+     "pts": 48,
      "max": 105,
      "of": 100,
      "missing": false
@@ -7417,7 +7417,7 @@
      "missing": false
     }
    },
-   "score_rank": 64
+   "score_rank": 59
   },
   {
    "ticker": "CCJ",
@@ -7443,7 +7443,7 @@
     "fcf": 0,
     "nrr": 0
    },
-   "score": 505,
+   "score": 501,
    "score_parts": {
     "growth": {
      "pts": 2,
@@ -7458,7 +7458,7 @@
      "missing": true
     },
     "cash": {
-     "pts": 65,
+     "pts": 64,
      "max": 68,
      "of": 125,
      "missing": false
@@ -7470,13 +7470,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 67,
+     "pts": 63,
      "max": 137,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 21,
+     "pts": 23,
      "max": 171,
      "of": 125,
      "missing": false
@@ -7500,8 +7500,8 @@
      "missing": false
     }
    },
-   "score_rank": 89,
-   "why": "Score 505/1000. Strongest in cash & balance sheet and customers; weakest in growth."
+   "score_rank": 83,
+   "why": "Score 501/1000. Strongest in cash & balance sheet and customers; weakest in growth."
   },
   {
    "ticker": "STDN",
@@ -7527,53 +7527,53 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 426,
+   "score": 436,
    "score_parts": {
     "growth": {
-     "pts": 60,
-     "max": 120,
+     "pts": 135,
+     "max": 135,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 55,
-     "max": 164,
+     "pts": 0,
+     "max": 123,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 67,
-     "max": 137,
+     "pts": 14,
+     "max": 92,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 28,
-     "max": 33,
+     "pts": 31,
+     "max": 37,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 53,
-     "max": 109,
+     "pts": 56,
+     "max": 123,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 44,
-     "max": 137,
+     "pts": 66,
+     "max": 153,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 49,
-     "max": 82,
+     "pts": 55,
+     "max": 92,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 70,
-     "max": 219,
+     "pts": 79,
+     "max": 245,
      "of": 200,
      "missing": false
     },
@@ -7584,8 +7584,8 @@
      "missing": false
     }
    },
-   "score_rank": 98,
-   "why": "Score 426/1000. Strongest in customers and cross-industry use; weakest in durability & moat."
+   "score_rank": 90,
+   "why": "Score 436/1000. Strongest in growth and customers; weakest in profitability."
   },
   {
    "ticker": "TLN",
@@ -7695,53 +7695,53 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 433,
+   "score": 510,
    "score_parts": {
     "growth": {
-     "pts": 120,
-     "max": 120,
+     "pts": 127,
+     "max": 127,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 0,
-     "max": 164,
+     "pts": 58,
+     "max": 173,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 11,
-     "max": 137,
+     "pts": 13,
+     "max": 87,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 28,
-     "max": 33,
+     "pts": 29,
+     "max": 35,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 58,
-     "max": 109,
+     "pts": 50,
+     "max": 116,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 59,
-     "max": 137,
+     "pts": 66,
+     "max": 145,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 66,
-     "max": 82,
+     "pts": 69,
+     "max": 87,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 92,
-     "max": 219,
+     "pts": 97,
+     "max": 231,
      "of": 200,
      "missing": false
     },
@@ -7752,8 +7752,8 @@
      "missing": false
     }
    },
-   "score_rank": 96,
-   "why": "Score 433/1000. Strongest in growth and customers; weakest in profitability."
+   "score_rank": 82,
+   "why": "Score 510/1000. Strongest in growth and customers; weakest in cash & balance sheet."
   },
   {
    "ticker": "FSLR",
@@ -7779,53 +7779,53 @@
     "fcf": 0,
     "nrr": 0
    },
-   "score": 569,
+   "score": 562,
    "score_parts": {
     "growth": {
-     "pts": 32,
-     "max": 157,
+     "pts": 15,
+     "max": 170,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 145,
-     "max": 157,
+     "pts": 169,
+     "max": 170,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 86,
-     "max": 131,
+     "pts": 57,
+     "max": 57,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 29,
+     "max": 34,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 55,
-     "max": 105,
+     "pts": 49,
+     "max": 114,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 30,
-     "max": 131,
+     "pts": 33,
+     "max": 142,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 47,
-     "max": 79,
+     "pts": 51,
+     "max": 85,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 147,
-     "max": 209,
+     "pts": 159,
+     "max": 227,
      "of": 200,
      "missing": false
     },
@@ -7836,8 +7836,8 @@
      "missing": false
     }
    },
-   "score_rank": 76,
-   "why": "Score 569/1000. Strongest in profitability and customers; weakest in growth."
+   "score_rank": 71,
+   "why": "Score 562/1000. Strongest in cash & balance sheet and profitability; weakest in growth."
   },
   {
    "ticker": "ALB",
@@ -7863,22 +7863,22 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 649,
+   "score": 651,
    "score_parts": {
     "growth": {
-     "pts": 61,
+     "pts": 84,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 82,
+     "pts": 91,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 119,
+     "pts": 99,
      "max": 131,
      "of": 125,
      "missing": false
@@ -7890,7 +7890,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 55,
+     "pts": 45,
      "max": 105,
      "of": 100,
      "missing": false
@@ -7920,8 +7920,8 @@
      "missing": false
     }
    },
-   "score_rank": 49,
-   "why": "Score 649/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth."
+   "score_rank": 46,
+   "why": "Score 651/1000. Strongest in cross-industry use and customers; weakest in industry momentum."
   },
   {
    "ticker": "MP",
@@ -7947,22 +7947,22 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 590,
+   "score": 643,
    "score_parts": {
     "growth": {
-     "pts": 131,
+     "pts": 157,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 60,
+     "pts": 65,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 33,
+     "pts": 64,
      "max": 131,
      "of": 125,
      "missing": false
@@ -7974,7 +7974,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 55,
+     "pts": 45,
      "max": 105,
      "of": 100,
      "missing": false
@@ -8004,8 +8004,8 @@
      "missing": false
     }
    },
-   "score_rank": 69,
-   "why": "Score 590/1000. Strongest in cross-industry use and customers; weakest in cash & balance sheet."
+   "score_rank": 50,
+   "why": "Score 643/1000. Strongest in growth and cross-industry use; weakest in profitability."
   },
   {
    "ticker": "RKLB",
@@ -8031,23 +8031,23 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 639/1000. Strongest in cross-industry use and customers; weakest in profitability. | Revenue rose +62% and gross profit +82%, backlog reached $2.36B (+137%), adj. EBITDA was near break-even (\u22123.8%) and cash is ~$2.39B (Rocket Lab 8-K). It is a high-risk bet on Neutron.",
-   "score": 639,
+   "why": "Score 675/1000. Strongest in cross-industry use and growth; weakest in profitability. | Revenue rose +62% and gross profit +82%, backlog reached $2.36B (+137%), adj. EBITDA was near break-even (\u22123.8%) and cash is ~$2.39B (Rocket Lab 8-K). It is a high-risk bet on Neutron.",
+   "score": 675,
    "score_parts": {
     "growth": {
-     "pts": 131,
+     "pts": 141,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 22,
+     "pts": 49,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 59,
+     "pts": 64,
      "max": 131,
      "of": 125,
      "missing": false
@@ -8059,7 +8059,7 @@
      "missing": false
     },
     "momentum": {
-     "pts": 85,
+     "pts": 79,
      "max": 105,
      "of": 100,
      "missing": false
@@ -8089,7 +8089,7 @@
      "missing": false
     }
    },
-   "score_rank": 53
+   "score_rank": 36
   },
   {
    "ticker": "ASTS",
@@ -8115,53 +8115,53 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 549,
+   "score": 601,
    "score_parts": {
     "growth": {
-     "pts": 157,
-     "max": 157,
+     "pts": 139,
+     "max": 139,
      "of": 150,
      "missing": false
     },
     "profit": {
      "pts": 0,
-     "max": 157,
+     "max": 127,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 20,
-     "max": 131,
+     "pts": 55,
+     "max": 63,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 32,
+     "max": 38,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 85,
-     "max": 105,
+     "pts": 95,
+     "max": 127,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 82,
-     "max": 131,
+     "pts": 64,
+     "max": 158,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 63,
-     "max": 79,
+     "pts": 76,
+     "max": 95,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 115,
-     "max": 209,
+     "pts": 139,
+     "max": 253,
      "of": 200,
      "missing": false
     },
@@ -8172,8 +8172,8 @@
      "missing": false
     }
    },
-   "score_rank": 79,
-   "why": "Score 549/1000. Strongest in growth and customers; weakest in profitability."
+   "score_rank": 60,
+   "why": "Score 601/1000. Strongest in growth and cash & balance sheet; weakest in profitability."
   },
   {
    "ticker": "FLY",
@@ -8199,7 +8199,7 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 592,
+   "score": 606,
    "score_parts": {
     "growth": {
      "pts": 143,
@@ -8214,7 +8214,7 @@
      "missing": false
     },
     "cash": {
-     "pts": 20,
+     "pts": 64,
      "max": 131,
      "of": 125,
      "missing": false
@@ -8226,13 +8226,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 85,
+     "pts": 79,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 114,
+     "pts": 91,
      "max": 131,
      "of": 125,
      "missing": false
@@ -8256,8 +8256,8 @@
      "missing": false
     }
    },
-   "score_rank": 68,
-   "why": "Score 592/1000. Strongest in growth and customers; weakest in cash & balance sheet."
+   "score_rank": 57,
+   "why": "Score 606/1000. Strongest in growth and customers; weakest in profitability."
   },
   {
    "ticker": "PL",
@@ -8283,53 +8283,53 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 606,
+   "score": 715,
    "score_parts": {
     "growth": {
-     "pts": 103,
-     "max": 157,
+     "pts": 163,
+     "max": 170,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 28,
-     "max": 157,
+     "pts": 73,
+     "max": 170,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 90,
-     "max": 131,
+     "pts": 57,
+     "max": 57,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 29,
+     "max": 34,
      "of": 75,
      "missing": false
     },
     "momentum": {
      "pts": 85,
-     "max": 105,
+     "max": 114,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 79,
-     "max": 131,
+     "pts": 97,
+     "max": 142,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 79,
-     "max": 79,
+     "pts": 85,
+     "max": 85,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 115,
-     "max": 209,
+     "pts": 125,
+     "max": 227,
      "of": 200,
      "missing": false
     },
@@ -8340,8 +8340,8 @@
      "missing": false
     }
    },
-   "score_rank": 65,
-   "why": "Score 606/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "score_rank": 24,
+   "why": "Score 715/1000. Strongest in cash & balance sheet and cross-industry use; weakest in profitability."
   },
   {
    "ticker": "LUNR",
@@ -8367,53 +8367,53 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 588,
+   "score": 532,
    "score_parts": {
     "growth": {
-     "pts": 143,
-     "max": 157,
+     "pts": 109,
+     "max": 120,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 60,
-     "max": 157,
+     "pts": 64,
+     "max": 164,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 61,
-     "max": 131,
+     "pts": 33,
+     "max": 137,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 28,
+     "max": 33,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 85,
-     "max": 105,
+     "pts": 82,
+     "max": 109,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 61,
-     "max": 131,
+     "pts": 58,
+     "max": 137,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 63,
-     "max": 79,
+     "pts": 66,
+     "max": 82,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 88,
-     "max": 209,
+     "pts": 92,
+     "max": 219,
      "of": 200,
      "missing": false
     },
@@ -8424,8 +8424,8 @@
      "missing": false
     }
    },
-   "score_rank": 70,
-   "why": "Score 588/1000. Strongest in growth and customers; weakest in profitability."
+   "score_rank": 78,
+   "why": "Score 532/1000. Strongest in growth and customers; weakest in cash & balance sheet."
   },
   {
    "ticker": "RDW",
@@ -8451,16 +8451,16 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 573,
+   "score": 564,
    "score_parts": {
     "growth": {
-     "pts": 98,
+     "pts": 99,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 60,
+     "pts": 61,
      "max": 157,
      "of": 150,
      "missing": false
@@ -8478,13 +8478,13 @@
      "missing": false
     },
     "momentum": {
-     "pts": 85,
+     "pts": 79,
      "max": 105,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 100,
+     "pts": 96,
      "max": 131,
      "of": 125,
      "missing": false
@@ -8508,8 +8508,8 @@
      "missing": false
     }
    },
-   "score_rank": 75,
-   "why": "Score 573/1000. Strongest in customers and industry momentum; weakest in profitability."
+   "score_rank": 70,
+   "why": "Score 564/1000. Strongest in customers and cross-industry use; weakest in profitability."
   },
   {
    "ticker": "KRMN",
@@ -8619,16 +8619,16 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 585,
+   "score": 581,
    "score_parts": {
     "growth": {
-     "pts": 58,
+     "pts": 71,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 44,
+     "pts": 39,
      "max": 157,
      "of": 150,
      "missing": false
@@ -8652,7 +8652,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 102,
+     "pts": 90,
      "max": 131,
      "of": 125,
      "missing": false
@@ -8676,8 +8676,8 @@
      "missing": false
     }
    },
-   "score_rank": 71,
-   "why": "Score 585/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "score_rank": 67,
+   "why": "Score 581/1000. Strongest in cross-industry use and customers; weakest in profitability."
   },
   {
    "ticker": "AVAV",
@@ -8703,16 +8703,16 @@
     "fcf": -1,
     "nrr": 0
    },
-   "score": 635,
+   "score": 553,
    "score_parts": {
     "growth": {
-     "pts": 93,
+     "pts": 35,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 73,
+     "pts": 72,
      "max": 157,
      "of": 150,
      "missing": false
@@ -8736,7 +8736,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 85,
+     "pts": 62,
      "max": 131,
      "of": 125,
      "missing": false
@@ -8760,8 +8760,8 @@
      "missing": false
     }
    },
-   "score_rank": 55,
-   "why": "Score 635/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "score_rank": 73,
+   "why": "Score 553/1000. Strongest in cross-industry use and customers; weakest in growth."
   },
   {
    "ticker": "ISRG",
@@ -8787,54 +8787,54 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 673/1000. Strongest in cash & balance sheet and durability & moat; weakest in growth. | Revenue rose +22%, procedures +15% and the installed base +12%, with a 41.6% non-GAAP operating margin. Its razor/razorblade model makes it the best robotics compounder in the set. GAAP margin (19.4%) absorbed a $450M antitrust charge (Intuitive 8-K).",
-   "score": 673,
+   "why": "Score 665/1000. Strongest in cash & balance sheet and durability & moat; weakest in forward signals. | Revenue rose +22%, procedures +15% and the installed base +12%, with a 41.6% non-GAAP operating margin. Its razor/razorblade model makes it the best robotics compounder in the set. GAAP margin (19.4%) absorbed a $450M antitrust charge (Intuitive 8-K).",
+   "score": 665,
    "score_parts": {
     "growth": {
-     "pts": 63,
-     "max": 157,
+     "pts": 77,
+     "max": 181,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 72,
-     "max": 157,
+     "pts": 66,
+     "max": 120,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 131,
-     "max": 131,
+     "pts": 60,
+     "max": 60,
      "of": 125,
      "missing": false
     },
     "customers": {
-     "pts": 27,
-     "max": 31,
+     "pts": 31,
+     "max": 36,
      "of": 75,
      "missing": false
     },
     "momentum": {
-     "pts": 55,
-     "max": 105,
+     "pts": 63,
+     "max": 120,
      "of": 100,
      "missing": false
     },
     "forward": {
-     "pts": 53,
-     "max": 131,
+     "pts": 55,
+     "max": 151,
      "of": 125,
      "missing": false
     },
     "utility": {
-     "pts": 63,
-     "max": 79,
+     "pts": 72,
+     "max": 90,
      "of": 75,
      "missing": false
     },
     "durability": {
-     "pts": 209,
-     "max": 209,
+     "pts": 241,
+     "max": 241,
      "of": 200,
      "missing": false
     },
@@ -8845,7 +8845,7 @@
      "missing": false
     }
    },
-   "score_rank": 38
+   "score_rank": 42
   },
   {
    "ticker": "SYM",
@@ -8871,22 +8871,22 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 610,
+   "score": 536,
    "score_parts": {
     "growth": {
-     "pts": 73,
+     "pts": 72,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 71,
+     "pts": 82,
      "max": 157,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 116,
+     "pts": 64,
      "max": 131,
      "of": 125,
      "missing": false
@@ -8904,7 +8904,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 91,
+     "pts": 59,
      "max": 131,
      "of": 125,
      "missing": false
@@ -8928,8 +8928,8 @@
      "missing": false
     }
    },
-   "score_rank": 63,
-   "why": "Score 610/1000. Strongest in cash & balance sheet and customers; weakest in profitability."
+   "score_rank": 77,
+   "why": "Score 536/1000. Strongest in customers and cross-industry use; weakest in forward signals."
   },
   {
    "ticker": "TSLA",
@@ -8955,22 +8955,22 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 486,
+   "score": 480,
    "score_parts": {
     "growth": {
-     "pts": 29,
+     "pts": 11,
      "max": 166,
      "of": 150,
      "missing": false
     },
     "profit": {
-     "pts": 57,
+     "pts": 48,
      "max": 166,
      "of": 150,
      "missing": false
     },
     "cash": {
-     "pts": 33,
+     "pts": 50,
      "max": 83,
      "of": 125,
      "missing": false
@@ -8988,7 +8988,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 42,
+     "pts": 48,
      "max": 138,
      "of": 125,
      "missing": false
@@ -9012,8 +9012,8 @@
      "missing": false
     }
    },
-   "score_rank": 91,
-   "why": "Score 486/1000. Strongest in cross-industry use and customers; weakest in growth."
+   "score_rank": 86,
+   "why": "Score 480/1000. Strongest in cross-industry use and customers; weakest in growth."
   },
   {
    "ticker": "MBLY",
@@ -9039,10 +9039,10 @@
     "fcf": 1,
     "nrr": 0
    },
-   "score": 527,
+   "score": 516,
    "score_parts": {
     "growth": {
-     "pts": 17,
+     "pts": 5,
      "max": 157,
      "of": 150,
      "missing": false
@@ -9072,7 +9072,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 93,
+     "pts": 94,
      "max": 131,
      "of": 125,
      "missing": false
@@ -9096,8 +9096,8 @@
      "missing": false
     }
    },
-   "score_rank": 85,
-   "why": "Score 527/1000. Strongest in customers and cross-industry use; weakest in growth."
+   "score_rank": 80,
+   "why": "Score 516/1000. Strongest in customers and cross-industry use; weakest in growth."
   },
   {
    "ticker": "JOBY",
@@ -9156,7 +9156,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 103,
+     "pts": 104,
      "max": 131,
      "of": 125,
      "missing": false
@@ -9180,7 +9180,7 @@
      "missing": false
     }
    },
-   "score_rank": 83,
+   "score_rank": 75,
    "why": "Score 539/1000. Strongest in customers and forward signals; weakest in durability & moat."
   },
   {
