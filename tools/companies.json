@@ -81,7 +81,7 @@
     "missing": false
    }
   },
-  "score_rank": 12,
+  "score_rank": 11,
   "tier": 3,
   "rank": 13
  },
@@ -109,8 +109,8 @@
    "fcf": -1,
    "nrr": 0
   },
-  "why": "Score 741/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +25% with a 31.8% operating margin, and Cloud grew +103% at a 36% margin. AI capex pushed quarterly FCF to \u2212$9.1B (TTM still +$19.7B), the main watch item.",
-  "score": 741,
+  "why": "Score 738/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +25% with a 31.8% operating margin, and Cloud grew +103% at a 36% margin. AI capex pushed quarterly FCF to \u2212$9.1B (TTM still +$19.7B), the main watch item.",
+  "score": 738,
   "score_parts": {
    "growth": {
     "pts": 130,
@@ -143,7 +143,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 53,
+    "pts": 50,
     "max": 131,
     "of": 125,
     "missing": false
@@ -363,7 +363,7 @@
    "fcf": 0,
    "nrr": 0
   },
-  "score": 695,
+  "score": 699,
   "score_parts": {
    "growth": {
     "pts": 77,
@@ -396,7 +396,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 55,
+    "pts": 60,
     "max": 131,
     "of": 125,
     "missing": false
@@ -420,8 +420,8 @@
     "missing": false
    }
   },
-  "score_rank": 29,
-  "why": "Score 695/1000. Strongest in cross-industry use and cash & balance sheet; weakest in forward signals.",
+  "score_rank": 28,
+  "why": "Score 699/1000. Strongest in cross-industry use and cash & balance sheet; weakest in industry momentum.",
   "tier": 5,
   "rank": 29
  },
@@ -619,8 +619,8 @@
    "fcf": 1,
    "nrr": 0
   },
-  "why": "Score 877/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +106% and data center +117%, with a 66.2% operating margin and $21.3B of quarterly FCF. Its Q3 guide is $108B. No other company in the set combines growth, margin and cash at this scale.",
-  "score": 877,
+  "why": "Score 876/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +106% and data center +117%, with a 66.2% operating margin and $21.3B of quarterly FCF. Its Q3 guide is $108B. No other company in the set combines growth, margin and cash at this scale.",
+  "score": 876,
   "score_parts": {
    "growth": {
     "pts": 157,
@@ -653,7 +653,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 99,
+    "pts": 98,
     "max": 131,
     "of": 125,
     "missing": false
@@ -705,8 +705,8 @@
    "fcf": 0,
    "nrr": 0
   },
-  "why": "Score 869/1000. Strongest in growth and profitability; weakest in forward signals. Loses 4 points for AI boom risk. | Revenue rose +41% in USD, gross profit +69% and operating margin reached 58.7%. Q4 is guided at +58% YoY. It is the leading-edge foundry that every AI chip in this list depends on.",
-  "score": 869,
+  "why": "Score 863/1000. Strongest in growth and profitability; weakest in forward signals. Loses 4 points for AI boom risk. | Revenue rose +41% in USD, gross profit +69% and operating margin reached 58.7%. Q4 is guided at +58% YoY. It is the leading-edge foundry that every AI chip in this list depends on.",
+  "score": 863,
   "score_parts": {
    "growth": {
     "pts": 127,
@@ -739,7 +739,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 66,
+    "pts": 60,
     "max": 145,
     "of": 125,
     "missing": false
@@ -791,8 +791,8 @@
    "fcf": 1,
    "nrr": 0
   },
-  "why": "Score 839/1000. Strongest in growth and profitability; weakest in forward signals. Loses 37 points for AI boom risk. | Revenue rose +86% and AI semis +221%. FCF was $13.7B, 46% of revenue. VMware is already in the base, so the growth is effectively organic.",
-  "score": 839,
+  "why": "Score 833/1000. Strongest in growth and profitability; weakest in forward signals. Loses 37 points for AI boom risk. | Revenue rose +86% and AI semis +221%. FCF was $13.7B, 46% of revenue. VMware is already in the base, so the growth is effectively organic.",
+  "score": 833,
   "score_parts": {
    "growth": {
     "pts": 157,
@@ -825,7 +825,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 60,
+    "pts": 54,
     "max": 131,
     "of": 125,
     "missing": false
@@ -849,7 +849,7 @@
     "missing": false
    }
   },
-  "score_rank": 4,
+  "score_rank": 5,
   "tier": 1,
   "rank": 4
  },
@@ -1021,7 +1021,7 @@
     "missing": false
    }
   },
-  "score_rank": 28,
+  "score_rank": 29,
   "tier": 5,
   "rank": 28
  },
@@ -1783,7 +1783,7 @@
     "missing": false
    }
   },
-  "score_rank": 5,
+  "score_rank": 4,
   "tier": 1,
   "rank": 5
  },
@@ -2041,7 +2041,7 @@
     "missing": false
    }
   },
-  "score_rank": 13,
+  "score_rank": 12,
   "tier": 3,
   "rank": 14
  },
@@ -2749,7 +2749,7 @@
    "fcf": 1,
    "nrr": 0
   },
-  "score": 729,
+  "score": 730,
   "score_parts": {
    "growth": {
     "pts": 126,
@@ -2782,7 +2782,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 80,
+    "pts": 81,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2807,7 +2807,7 @@
    }
   },
   "score_rank": 18,
-  "why": "Score 729/1000. Strongest in cross-industry use and customers; weakest in forward signals. Loses 9 points for AI boom risk.",
+  "why": "Score 730/1000. Strongest in cross-industry use and customers; weakest in forward signals. Loses 9 points for AI boom risk.",
   "tier": 3,
   "rank": 18
  },
@@ -5847,7 +5847,7 @@
     "missing": false
    }
   },
-  "score_rank": 14,
+  "score_rank": 13,
   "tier": 2,
   "rank": 12
  },
@@ -7135,8 +7135,8 @@
    "fcf": -1,
    "nrr": 0
   },
-  "why": "Score 767/1000. Strongest in cross-industry use and growth; weakest in cash & balance sheet. | Revenue rose +161% (~+150% excluding the Cursor acquisition), Starlink reached 13.6M subscribers with ARPU of $69, and operating margin was ~19%. Q3 capex of $19.6B vs $8.8B adj. EBITDA means deep burn, funded by $89.9B of cash and securities ([TeslaNorth](https://teslanorth.com/2026/10/20/spacex-q3-2026-results/)). This is a long-dated space bet.",
-  "score": 767,
+  "why": "Score 759/1000. Strongest in cross-industry use and growth; weakest in cash & balance sheet. | Revenue rose +161% (~+150% excluding the Cursor acquisition), Starlink reached 13.6M subscribers with ARPU of $69, and operating margin was ~19%. Q3 capex of $19.6B vs $8.8B adj. EBITDA means deep burn, funded by $89.9B of cash and securities ([TeslaNorth](https://teslanorth.com/2026/10/20/spacex-q3-2026-results/)). This is a long-dated space bet.",
+  "score": 759,
   "score_parts": {
    "growth": {
     "pts": 129,
@@ -7169,7 +7169,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 102,
+    "pts": 93,
     "max": 153,
     "of": 125,
     "missing": false
@@ -7193,7 +7193,7 @@
     "missing": false
    }
   },
-  "score_rank": 11,
+  "score_rank": 14,
   "tier": 2,
   "rank": 11
  },
