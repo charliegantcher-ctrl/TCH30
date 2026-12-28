@@ -274,8 +274,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 852/1000. Strongest in growth and cross-industry use; weakest in industry momentum. Loses 21 points for AI boom risk. | Latest quarter, FQ4'26 (Oct): revenue +97%, operating margin 54.8%, free cash flow $13.3B.",
-   "score": 852,
+   "why": "Score 853/1000. Strongest in growth and cross-industry use; weakest in industry momentum. Loses 21 points for AI boom risk. | Latest quarter, FQ4'26 (Oct): revenue +97%, operating margin 54.8%, free cash flow $13.3B.",
+   "score": 853,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -308,7 +308,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 73,
+     "pts": 74,
      "max": 131,
      "of": 125,
      "missing": false
@@ -381,8 +381,8 @@
     "fcf": 0,
     "nrr": 0
    },
-   "why": "Score 844/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +41% in USD, gross profit +69% and operating margin reached 58.7%. Q4 is guided at +58% YoY. It is the leading-edge foundry that every AI chip in this list depends on.",
-   "score": 844,
+   "why": "Score 845/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +41% in USD, gross profit +69% and operating margin reached 58.7%. Q4 is guided at +58% YoY. It is the leading-edge foundry that every AI chip in this list depends on.",
+   "score": 845,
    "score_parts": {
     "growth": {
      "pts": 138,
@@ -415,7 +415,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 58,
+     "pts": 60,
      "max": 131,
      "of": 125,
      "missing": false
@@ -488,8 +488,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 836/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +103% to a $361.8B TTM run with a 66.9% GAAP operating margin and $148.7B of TTM FCF. Huang resigned Nov 12 and was reinstated Nov 23 while an independent investigation continues, and Nvidia stopped licensed Hopper shipments to China ($2.4B in Q3); the Q4 outlook excludes China.",
-   "score": 836,
+   "why": "Score 837/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +103% to a $361.8B TTM run with a 66.9% GAAP operating margin and $148.7B of TTM FCF. Huang resigned Nov 12 and was reinstated Nov 23 while an independent investigation continues, and Nvidia stopped licensed Hopper shipments to China ($2.4B in Q3); the Q4 outlook excludes China.",
+   "score": 837,
    "score_parts": {
     "growth": {
      "pts": 157,
@@ -522,7 +522,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 84,
+     "pts": 85,
      "max": 131,
      "of": 125,
      "missing": false
@@ -809,8 +809,8 @@
     "fcf": 0,
     "nrr": 0
    },
-   "why": "Score 795/1000. Strongest in durability & moat and profitability; weakest in industry momentum. | Revenue rose +55% and gross margin widened to 57.5% from 51.6%. Management says supply stays short of demand through 2028. Its EUV monopoly makes it the most durable 15-year asset in semis.",
-   "score": 795,
+   "why": "Score 787/1000. Strongest in durability & moat and profitability; weakest in industry momentum. | Revenue rose +55% and gross margin widened to 57.5% from 51.6%. Management says supply stays short of demand through 2028. Its EUV monopoly makes it the most durable 15-year asset in semis.",
+   "score": 787,
    "score_parts": {
     "growth": {
      "pts": 134,
@@ -843,7 +843,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 99,
+     "pts": 90,
      "max": 151,
      "of": 125,
      "missing": false
@@ -1722,7 +1722,7 @@
      "missing": false
     }
    },
-   "score_rank": 15,
+   "score_rank": 17,
    "why": "Score 713/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 56 points for AI boom risk. | FQ1 revenue rose +137% to $1.26B with GAAP gross margin of 51% vs 34%. Marvell agreed Nov 2 to buy Lumentum in an all-stock deal (~$115B EV, expected to close 1H 2028). TTM net income is \u2212$6.6B because of a one-off ~$7.7B charge.",
    "tier": 3,
    "rank": 15,
@@ -1829,7 +1829,7 @@
      "missing": false
     }
    },
-   "score_rank": 16,
+   "score_rank": 18,
    "why": "Score 711/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 19 points for AI boom risk. | Revenue rose +103% to $54.9B, AI server orders were $60.2B and AI backlog $132.3B, and the FY27 outlook was raised to $202B. Margins are thin (13.5% GAAP operating) and shareholders' equity is negative.",
    "tier": 3,
    "rank": 16,
@@ -1879,8 +1879,8 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 710/1000. Strongest in cross-industry use and durability & moat; weakest in forward signals. | Revenue rose +25% with a 31.8% operating margin, and Cloud grew +103% at a 36% margin. AI capex pushed quarterly FCF to \u2212$9.1B (TTM still +$19.7B), the main watch item.",
-   "score": 710,
+   "why": "Score 713/1000. Strongest in cross-industry use and durability & moat; weakest in industry momentum. | Revenue rose +25% with a 31.8% operating margin, and Cloud grew +103% at a 36% margin. AI capex pushed quarterly FCF to \u2212$9.1B (TTM still +$19.7B), the main watch item.",
+   "score": 713,
    "score_parts": {
     "growth": {
      "pts": 108,
@@ -1913,7 +1913,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 51,
+     "pts": 54,
      "max": 131,
      "of": 125,
      "missing": false
@@ -1937,7 +1937,7 @@
      "missing": false
     }
    },
-   "score_rank": 17,
+   "score_rank": 15,
    "tier": 3,
    "rank": 17,
    "w_mcap": 0.12603059993432167,
@@ -1986,8 +1986,8 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 708/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 80 points for AI boom risk. | Latest quarter, FQ1'27 (Nov): revenue +366%, operating margin 82.9%, free cash flow $36.5B adj.",
-   "score": 708,
+   "why": "Score 713/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 80 points for AI boom risk. | Latest quarter, FQ1'27 (Nov): revenue +366%, operating margin 82.9%, free cash flow $36.5B adj.",
+   "score": 713,
    "score_parts": {
     "growth": {
      "pts": 102,
@@ -2020,7 +2020,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 78,
+     "pts": 83,
      "max": 131,
      "of": 125,
      "missing": false
@@ -2044,7 +2044,7 @@
      "missing": false
     }
    },
-   "score_rank": 18,
+   "score_rank": 16,
    "tier": 3,
    "rank": 18,
    "w_mcap": 0.030091242447518613,
@@ -2093,8 +2093,8 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 707/1000. Strongest in cross-industry use and growth; weakest in customers. | Revenue rose +161% (~+150% excluding the Cursor acquisition), Starlink reached 13.6M subscribers with ARPU of $69, and operating margin was ~19%. Q3 capex of $19.6B vs $8.8B adj. EBITDA means deep burn, funded by $89.9B of cash and securities ([TeslaNorth](https://teslanorth.com/2026/10/20/spacex-q3-2026-results/)). This is a long-dated space bet.",
-   "score": 707,
+   "why": "Score 708/1000. Strongest in cross-industry use and growth; weakest in customers. | Revenue rose +161% (~+150% excluding the Cursor acquisition), Starlink reached 13.6M subscribers with ARPU of $69, and operating margin was ~19%. Q3 capex of $19.6B vs $8.8B adj. EBITDA means deep burn, funded by $89.9B of cash and securities ([TeslaNorth](https://teslanorth.com/2026/10/20/spacex-q3-2026-results/)). This is a long-dated space bet.",
+   "score": 708,
    "score_parts": {
     "growth": {
      "pts": 122,
@@ -2127,7 +2127,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 71,
+     "pts": 72,
      "max": 145,
      "of": 125,
      "missing": false
@@ -2628,7 +2628,7 @@
     "fcf": 0,
     "nrr": 0
    },
-   "score": 692,
+   "score": 688,
    "score_parts": {
     "growth": {
      "pts": 65,
@@ -2661,7 +2661,7 @@
      "missing": false
     },
     "forward": {
-     "pts": 68,
+     "pts": 64,
      "max": 131,
      "of": 125,
      "missing": false
@@ -2685,8 +2685,8 @@
      "missing": false
     }
    },
-   "score_rank": 24,
-   "why": "Score 692/1000. Strongest in cross-industry use and cash & balance sheet; weakest in industry momentum. | FQ4 revenue rose +12% to $114.5B (Mac +24%) with a 31.1% operating margin and $136B of FY26 FCF. John Ternus became CEO with Tim Cook as executive chairman.",
+   "score_rank": 29,
+   "why": "Score 688/1000. Strongest in cross-industry use and cash & balance sheet; weakest in industry momentum. | FQ4 revenue rose +12% to $114.5B (Mac +24%) with a 31.1% operating margin and $136B of FY26 FCF. John Ternus became CEO with Tim Cook as executive chairman.",
    "tier": 4,
    "rank": 24,
    "w_mcap": 0.17583899149472787,
@@ -2793,7 +2793,7 @@
      "missing": false
     }
    },
-   "score_rank": 26,
+   "score_rank": 25,
    "tier": 5,
    "rank": 25,
    "w_mcap": 0.003454763533549507,
@@ -2900,7 +2900,7 @@
      "missing": false
     }
    },
-   "score_rank": 27,
+   "score_rank": 26,
    "tier": 5,
    "rank": 26,
    "w_mcap": 0.008107211101176117,
@@ -3006,7 +3006,7 @@
      "missing": false
     }
    },
-   "score_rank": 25,
+   "score_rank": 24,
    "why": "Score 691/1000. Strongest in cross-industry use and forward signals; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +52%, operating margin 20.4% / 37.5%, free cash flow $0.59B.",
    "tier": 5,
    "rank": 27,
@@ -3114,7 +3114,7 @@
      "missing": false
     }
    },
-   "score_rank": 28,
+   "score_rank": 27,
    "tier": 5,
    "rank": 28,
    "w_mcap": 0.06597520048341483,
@@ -3220,7 +3220,7 @@
      "missing": false
     }
    },
-   "score_rank": 29,
+   "score_rank": 28,
    "why": "Score 689/1000. Strongest in cross-industry use and customers; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +43%, operating margin \u221212.9% / 16.6%, free cash flow $0.17B (10%).",
    "tier": 5,
    "rank": 29,

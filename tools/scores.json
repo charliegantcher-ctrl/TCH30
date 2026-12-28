@@ -59,7 +59,7 @@
   }
  },
  "GOOGL": {
-  "score": 710,
+  "score": 713,
   "parts": {
    "growth": {
     "pts": 108,
@@ -92,7 +92,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 51,
+    "pts": 54,
     "max": 131,
     "of": 125,
     "missing": false
@@ -236,7 +236,7 @@
   }
  },
  "AAPL": {
-  "score": 692,
+  "score": 688,
   "parts": {
    "growth": {
     "pts": 65,
@@ -269,7 +269,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 68,
+    "pts": 64,
     "max": 131,
     "of": 125,
     "missing": false
@@ -413,7 +413,7 @@
   }
  },
  "NVDA": {
-  "score": 836,
+  "score": 837,
   "parts": {
    "growth": {
     "pts": 157,
@@ -446,7 +446,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 84,
+    "pts": 85,
     "max": 131,
     "of": 125,
     "missing": false
@@ -472,7 +472,7 @@
   }
  },
  "TSM": {
-  "score": 844,
+  "score": 845,
   "parts": {
    "growth": {
     "pts": 138,
@@ -505,7 +505,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 58,
+    "pts": 60,
     "max": 131,
     "of": 125,
     "missing": false
@@ -531,7 +531,7 @@
   }
  },
  "AVGO": {
-  "score": 852,
+  "score": 853,
   "parts": {
    "growth": {
     "pts": 157,
@@ -564,7 +564,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 73,
+    "pts": 74,
     "max": 131,
     "of": 125,
     "missing": false
@@ -944,7 +944,7 @@
   }
  },
  "MU": {
-  "score": 708,
+  "score": 713,
   "parts": {
    "growth": {
     "pts": 102,
@@ -977,7 +977,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 78,
+    "pts": 83,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1180,7 +1180,7 @@
   }
  },
  "ASML": {
-  "score": 795,
+  "score": 787,
   "parts": {
    "growth": {
     "pts": 134,
@@ -1213,7 +1213,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 99,
+    "pts": 90,
     "max": 151,
     "of": 125,
     "missing": false
@@ -4484,7 +4484,7 @@
   }
  },
  "SPCX": {
-  "score": 707,
+  "score": 708,
   "parts": {
    "growth": {
     "pts": 122,
@@ -4517,7 +4517,7 @@
     "missing": false
    },
    "forward": {
-    "pts": 71,
+    "pts": 72,
     "max": 145,
     "of": 125,
     "missing": false
