@@ -7,6 +7,8 @@ Usage: python3 apply_scores.py companies.json scores.json
   scores at least BUFFER points higher than the weakest member (stops near-ties from flipping back
   and forth). Members dropped from the list are refilled with the best outsiders. Pass
   --no-buffer to pick the plain top 30 by score instead.
+- --hold-members (slow phase, see plan.py): no swaps at all; only seats emptied by companies that left
+  the list (acquired, delisted) are refilled. Ranks and tiers still follow the new scores.
 - members are ranked by score into 5 tiers of 6
 - "why" keeps the earlier written rationale when there is one and adds a score summary
 """
@@ -19,6 +21,7 @@ LABEL = {"growth": "growth", "profit": "profitability", "cash": "cash & balance 
 comp_path, score_path = sys.argv[1:3]
 keep = "--keep-members" in sys.argv     # weekly refresh: update scores but leave TCH30 membership and tiers alone
 BUFFER = 0 if "--no-buffer" in sys.argv else 15
+hold = "--hold-members" in sys.argv     # slow phase between June 1 / December 1
 companies = json.load(open(comp_path))
 scores = json.load(open(score_path))
 
@@ -42,7 +45,7 @@ outside = [c for c in ranked if c not in members]
 while len(members) < 30 and outside:          # refill seats left by removed companies (or first run)
     members.append(outside.pop(0))
 swaps = []
-while outside and members:
+while outside and members and not hold:
     weakest = min(members, key=sc)
     if sc(outside[0]) < sc(weakest) + BUFFER:
         break
@@ -72,9 +75,11 @@ if keep:
     print("membership unchanged (--keep-members)")
 else:
     print("TCH30:", " ".join(c["ticker"] for c in members))
+    if hold:
+        print("  members held (only seats of companies that left the list were refilled)")
     for a, sa, b, sb in swaps:
         print(f"  {a} ({sa}) replaces {b} ({sb})")
-    if BUFFER and outside:
+    if BUFFER and outside and not hold:
         weakest = min(members, key=sc)
         near = [c for c in outside if sc(c) > sc(weakest)]
         if near:

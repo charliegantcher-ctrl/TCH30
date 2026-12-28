@@ -16,9 +16,9 @@ export default function WatchlistView({ D }) {
 
   return (
     <>
-      <h1 className="page-h">The other 70</h1>
+      <h1 className="page-h">The other {D.others.length}</h1>
       <p className="prose mut">
-        The rest of the 100-stock watchlist. Each square is one of the eight fundamentals from the latest reported quarter: green is positive, red is negative,
+        The rest of the {D.top.length + D.others.length}-stock watchlist. Each square is one of the eight fundamentals from the latest reported quarter: green is positive, red is negative,
         grey is not disclosed or not applicable. Full figures open only for TCH30 members.
       </p>
       <div className="toolbar">

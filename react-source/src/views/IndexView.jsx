@@ -98,7 +98,7 @@ function Hero({ D, P }) {
               </div>
             )}
             <p className="idx-sub">
-              Since the {P.base_date} rebalance: <b className={tone(view.sinceBase)}>{pct(view.sinceBase)}</b>. Left of the dashed line is a
+              Since the {P.base_date} update: <b className={tone(view.sinceBase)}>{pct(view.sinceBase)}</b>. Left of the dashed line is a
               back-test with current weights.
             </p>
           </>

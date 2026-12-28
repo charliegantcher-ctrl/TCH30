@@ -18,14 +18,14 @@ export default function MethodView({ D }) {
       <h1 className="page-h">How TCH30 works</h1>
       <h2>Membership</h2>
       <p>
-        TCH30 holds the 30 highest-ranked companies from a 100-stock tech watchlist (semiconductors, AI infrastructure, power and nuclear, space, quantum,
+        TCH30 holds the 30 highest-ranked companies from a {D.top.length + D.others.length}-stock tech watchlist (semiconductors, AI infrastructure, power and nuclear, space, quantum,
         robotics, software). Rankings score each company on durability of its 10–15 year role (~30%), growth quality with organic preferred over acquired
         (~25%), margins and their trend (~20%), free cash flow and balance sheet (~15%), and customer concentration and execution risk (~10%). Share price and
         valuation play no part in the ranking.
       </p>
       <p>
-        The list is reviewed on the 1st of each month: 10 new companies are researched, the 10 weakest leave the watchlist, and the top 30 is re-ranked. A
-        company enters TCH30 when it ranks in the top 30 and leaves when it falls out.
+        The list is updated on the 1st of each month. It grows by 10 newly researched companies a month until it reaches 150. After that it stays at 150: each
+        month 10 new companies come in and the 10 weakest leave.
       </p>
       <h2>TCH score</h2>
       <p>Every stock gets a score out of 1,000. About 70% comes straight from the data and the rest from fixed rubrics. Membership is simply the 30 highest scores.</p>
@@ -62,6 +62,10 @@ export default function MethodView({ D }) {
         Every company is re-researched and re-scored each month. A stock outside the TCH30 only replaces the weakest member if it scores at least{" "}
         <b>15 points higher</b>. This buffer stops near-ties from swapping in and out every month. Companies removed from the watchlist are replaced by the
         best-scoring outsiders.
+      </p>
+      <p>
+        While the list is growing, members and weights are updated every month. Once it reaches 150 companies the index slows down: members change only on June 1
+        and December 1, and weights reset only on March 1, June 1, September 1 and December 1. Research and scores stay monthly.
       </p>
       <h2>Where the data comes from</h2>
       <ul>

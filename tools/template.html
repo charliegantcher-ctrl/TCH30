@@ -166,7 +166,7 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
     <a href="#tch30" data-v="tch30">TCH30 index</a>
     <a href="#sectors" data-v="sectors">Sectors</a>
     <a href="#news" data-v="news">News</a>
-    <a href="#watchlist" data-v="watchlist">The other 70</a>
+    <a href="#watchlist" data-v="watchlist">The other <span class="n-others">companies</span></a>
     <a href="#method" data-v="method">How it works</a>
   </nav>
   <div class="asof" id="asof"></div>
@@ -213,8 +213,8 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
   </section>
 
   <section class="view" id="v-watchlist">
-    <h1 style="font-size:28px">The other 70</h1>
-    <p class="prose" style="color:var(--muted)">The rest of the 100-stock watchlist. Each square is one of the eight fundamentals from the latest reported quarter: green is positive, red is negative, grey is not disclosed or not applicable. Full figures open only for TCH30 members.</p>
+    <h1 style="font-size:28px">The other <span class="n-others">companies</span></h1>
+    <p class="prose" style="color:var(--muted)">The rest of the <span class="n-all">full</span>-stock watchlist. Each square is one of the eight fundamentals from the latest reported quarter: green is positive, red is negative, grey is not disclosed or not applicable. Full figures open only for TCH30 members.</p>
     <div class="dotkey" id="dotkey2"></div>
     <div id="others"></div>
   </section>
@@ -222,8 +222,8 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
   <section class="view prose" id="v-method">
     <h1 style="font-size:28px">How TCH30 works</h1>
     <h2>Membership</h2>
-    <p>TCH30 holds the 30 highest-ranked companies from a 100-stock tech watchlist (semiconductors, AI infrastructure, power and nuclear, space, quantum, robotics, software). Rankings score each company on durability of its 10–15 year role (~30%), growth quality with organic preferred over acquired (~25%), margins and their trend (~20%), free cash flow and balance sheet (~15%), and customer concentration and execution risk (~10%). Share price and valuation play no part in the ranking.</p>
-    <p>The list is reviewed on the 1st of each month: 10 new companies are researched, the 10 weakest leave the watchlist, and the top 30 is re-ranked. A company enters TCH30 when it ranks in the top 30 and leaves when it falls out.</p>
+    <p>TCH30 holds the 30 highest-ranked companies from a <span class="n-all">full</span>-stock tech watchlist (semiconductors, AI infrastructure, power and nuclear, space, quantum, robotics, software). Rankings score each company on durability of its 10–15 year role (~30%), growth quality with organic preferred over acquired (~25%), margins and their trend (~20%), free cash flow and balance sheet (~15%), and customer concentration and execution risk (~10%). Share price and valuation play no part in the ranking.</p>
+    <p>The list is reviewed on the 1st of each month: 10 newly researched companies join each month until the list reaches 150. After that it stays at 150: each month 10 new companies come in and the 10 weakest leave.</p>
     <h2>TCH score</h2>
     <p>Every stock gets a score out of 1,000. About 70% comes straight from the data and the rest from fixed rubrics. Membership is simply the 30 highest scores.</p>
     <table><tr><th>Part</th><th>Points</th><th>What it measures</th></tr>
@@ -243,6 +243,7 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
     <p>The index started at 1,000.00 on <span id="m-asof"></span>. The prior-month figure shown on the index page is hypothetical: today's weights applied to each member's price change over the month before launch.</p>
     <h2>When members change</h2>
     <p>Every company is re-researched and re-scored each month. A stock outside the TCH30 only replaces the weakest member if it scores at least <b>15 points higher</b>. This buffer stops near-ties from swapping in and out every month. Companies removed from the watchlist are replaced by the best-scoring outsiders.</p>
+    <p>While the list is growing, members and weights are updated every month. Once it reaches 150 companies the index slows down: members change only on June 1 and December 1, and weights reset only on March 1, June 1, September 1 and December 1. Research and scores stay monthly.</p>
     <h2>Where the data comes from</h2>
     <ul>
       <li><b>Business figures</b> (revenue growth, margins, free cash flow, customers, retention, backlog): each company's own quarterly earnings release and SEC filings (8-K, 10-Q), or the investor-relations page for foreign companies such as TSMC, ASML and SK Hynix.</li>
@@ -330,6 +331,8 @@ const dotKey = () => METRICS.map(([k,l],i) => `<span><b>${i+1}</b> ${esc(l)}</sp
 function renderIndex(){
   $("#asof").textContent = "Prices: " + D.asof;
   $("#m-asof").textContent = D.asof;
+  document.querySelectorAll(".n-others").forEach(e => e.textContent = D.others.length);
+  document.querySelectorAll(".n-all").forEach(e => e.textContent = D.top.length + D.others.length);
   $("#idxval").textContent = D.index_value.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
   if (D.period_ret_pct != null) {
     $("#idxchg").innerHTML = `<span class="pill ${tone(D.period_ret_pct)}">${pct(D.period_ret_pct)}</span> <span style="color:var(--muted);font-size:13px">since ${esc(D.since)}</span>`;

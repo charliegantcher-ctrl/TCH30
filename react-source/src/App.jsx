@@ -12,7 +12,7 @@ const VIEWS = [
   ["tch30", "TCH30 index"],
   ["sectors", "Sectors"],
   ["news", "News"],
-  ["watchlist", "The other 70"],
+  ["watchlist", "Watchlist"],
   ["method", "How it works"],
 ];
 
@@ -105,7 +105,7 @@ export default function App() {
           <nav>
             {VIEWS.map(([k, l]) => (
               <a key={k} href={"#" + k} aria-current={view === k ? "page" : undefined}>
-                {l}
+                {k === "watchlist" && D ? `The other ${D.others.length}` : l}
               </a>
             ))}
           </nav>

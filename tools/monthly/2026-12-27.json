@@ -1,0 +1,1025 @@
+{
+ "date": "2026-12-27",
+ "month": "2026-12",
+ "asof": "Dec 24, 2026 close",
+ "base_date": "2026-12-24",
+ "index_value": 1038.62,
+ "index_chg_pct": 4.9,
+ "qqq_chg_pct": 3.63,
+ "prev_base_date": "2026-11-30",
+ "added": [],
+ "removed": [],
+ "highlights": [
+  "All 100 companies were researched again, because some December 1 files had gone into the wrong folder and the scoring tools never saw them. The list of companies did not change.",
+  "Biggest rises since Dec 1: Standard Nuclear +115 (its fuel ran a reactor for the first time), Nebius +83 (first operating profit), AeroVironment +48 (backlog up 80%), Marvell +47.",
+  "Biggest falls since Dec 1: Planet Labs −103 (guidance cut), Rubrik −83, Zscaler −81, Palo Alto Networks −71, Joby −67."
+ ],
+ "held_back": "Bloom Energy (684), SK Hynix (683) and AeroVironment (683) did not beat the weakest member, Teradyne (688).",
+ "news": [
+  "SpaceX: Anthropic made up 34.5% of third-quarter revenue, and merger talks with Tesla ended.",
+  "Palo Alto Networks' GAAP operating margin fell to 2.8% after the CyberArk deal."
+ ],
+ "caveat": "Score changes since November partly reflect a method change: from December 1, scores also blend in three earlier years of growth and margins.",
+ "stocks": [
+  {
+   "ticker": "PLTR",
+   "name": "Palantir",
+   "section": "Data, AI and application software",
+   "category": "AI platform",
+   "score": 864,
+   "rank": 1,
+   "member_rank": 1,
+   "weight": 0.025446
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "Custom AI/networking",
+   "score": 852,
+   "rank": 2,
+   "member_rank": 2,
+   "weight": 0.049934
+  },
+  {
+   "ticker": "TSM",
+   "name": "TSMC",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "Foundry",
+   "score": 844,
+   "rank": 3,
+   "member_rank": 3,
+   "weight": 0.046157
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "GPU/AI compute",
+   "score": 836,
+   "rank": 4,
+   "member_rank": 4,
+   "weight": 0.076553
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "section": "Data, AI and application software",
+   "category": "AI ad-tech",
+   "score": 827,
+   "rank": 5,
+   "member_rank": 5,
+   "weight": 0.019599
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "section": "AI networking, optics and servers",
+   "category": "DC Ethernet",
+   "score": 810,
+   "rank": 6,
+   "member_rank": 6,
+   "weight": 0.021854
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML",
+   "section": "Semiconductor equipment and EDA",
+   "category": "Lithography",
+   "score": 795,
+   "rank": 7,
+   "member_rank": 7,
+   "weight": 0.025561
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova",
+   "section": "Data-center power, cooling and grid equipment",
+   "category": "Turbines/grid",
+   "score": 774,
+   "rank": 8,
+   "member_rank": 8,
+   "weight": 0.020417
+  },
+  {
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "section": "Semiconductor equipment and EDA",
+   "category": "Dep/etch",
+   "score": 773,
+   "rank": 9,
+   "member_rank": 9,
+   "weight": 0.0208
+  },
+  {
+   "ticker": "VRT",
+   "name": "Vertiv",
+   "section": "Data-center power, cooling and grid equipment",
+   "category": "Power/thermal",
+   "score": 768,
+   "rank": 10,
+   "member_rank": 10,
+   "weight": 0.017918
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "section": "Megacap platforms and enterprise cloud",
+   "category": "Cloud/AI platform",
+   "score": 746,
+   "rank": 11,
+   "member_rank": 11,
+   "weight": 0.077359
+  },
+  {
+   "ticker": "LRCX",
+   "name": "Lam Research",
+   "section": "Semiconductor equipment and EDA",
+   "category": "Etch/dep",
+   "score": 738,
+   "rank": 12,
+   "member_rank": 12,
+   "weight": 0.020582
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA",
+   "section": "Semiconductor equipment and EDA",
+   "category": "Process control",
+   "score": 733,
+   "rank": 13,
+   "member_rank": 13,
+   "weight": 0.019828
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "section": "Security software",
+   "category": "Endpoint/XDR",
+   "score": 716,
+   "rank": 14,
+   "member_rank": 14,
+   "weight": 0.021351
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum",
+   "section": "AI networking, optics and servers",
+   "category": "Lasers/optics",
+   "score": 713,
+   "rank": 15,
+   "member_rank": 15,
+   "weight": 0.01767
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell",
+   "section": "AI networking, optics and servers",
+   "category": "AI servers/PCs",
+   "score": 711,
+   "rank": 16,
+   "member_rank": 16,
+   "weight": 0.020782
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "section": "Megacap platforms and enterprise cloud",
+   "category": "Cloud/AI/ads",
+   "score": 710,
+   "rank": 17,
+   "member_rank": 17,
+   "weight": 0.079682
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron",
+   "section": "Memory and storage",
+   "category": "DRAM/HBM",
+   "score": 708,
+   "rank": 18,
+   "member_rank": 18,
+   "weight": 0.031712
+  },
+  {
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "section": "Space",
+   "category": "Launch/Starlink/AI",
+   "score": 707,
+   "rank": 19,
+   "member_rank": 19,
+   "weight": 0.053549
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "section": "Defense tech, robotics and future mobility",
+   "category": "Surgical robotics",
+   "score": 701,
+   "rank": 20,
+   "member_rank": 20,
+   "weight": 0.019326
+  },
+  {
+   "ticker": "NVT",
+   "name": "nVent Electric",
+   "section": "Data-center power, cooling and grid equipment",
+   "category": "Liquid cooling / electrical",
+   "score": 696,
+   "rank": 21,
+   "member_rank": 21,
+   "weight": 0.01701
+  },
+  {
+   "ticker": "CDNS",
+   "name": "Cadence",
+   "section": "Semiconductor equipment and EDA",
+   "category": "EDA/IP",
+   "score": 694,
+   "rank": 22,
+   "member_rank": 22,
+   "weight": 0.01801
+  },
+  {
+   "ticker": "AMD",
+   "name": "AMD",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "CPU/GPU",
+   "score": 693,
+   "rank": 23,
+   "member_rank": 23,
+   "weight": 0.030615
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "section": "Megacap platforms and enterprise cloud",
+   "category": "Devices/services",
+   "score": 692,
+   "rank": 24,
+   "member_rank": 24,
+   "weight": 0.104586
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "Custom ASIC/optics",
+   "score": 691,
+   "rank": 25,
+   "member_rank": 27,
+   "weight": 0.019136
+  },
+  {
+   "ticker": "CEG",
+   "name": "Constellation",
+   "section": "Power generation and nuclear",
+   "category": "Nuclear/gas IPP",
+   "score": 691,
+   "rank": 26,
+   "member_rank": 25,
+   "weight": 0.018394
+  },
+  {
+   "ticker": "SHOP",
+   "name": "Shopify",
+   "section": "Data, AI and application software",
+   "category": "Commerce platform",
+   "score": 691,
+   "rank": 27,
+   "member_rank": 26,
+   "weight": 0.02072
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "section": "Megacap platforms and enterprise cloud",
+   "category": "AI/ads",
+   "score": 690,
+   "rank": 28,
+   "member_rank": 28,
+   "weight": 0.049654
+  },
+  {
+   "ticker": "SNOW",
+   "name": "Snowflake",
+   "section": "Data, AI and application software",
+   "category": "Data cloud",
+   "score": 689,
+   "rank": 29,
+   "member_rank": 29,
+   "weight": 0.018526
+  },
+  {
+   "ticker": "TER",
+   "name": "Teradyne",
+   "section": "Semiconductor equipment and EDA",
+   "category": "Test + robotics",
+   "score": 688,
+   "rank": 30,
+   "member_rank": 30,
+   "weight": 0.017269
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "section": "Data-center power, cooling and grid equipment",
+   "category": "Fuel cells",
+   "score": 684,
+   "rank": 31,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "SKHY",
+   "name": "SK Hynix",
+   "section": "Memory and storage",
+   "category": "DRAM/HBM",
+   "score": 683,
+   "rank": 32,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "AVAV",
+   "name": "AeroVironment",
+   "section": "Defense tech, robotics and future mobility",
+   "category": "Drones/loitering munitions",
+   "score": 683,
+   "rank": 33,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "section": "Semiconductor equipment and EDA",
+   "category": "EDA/IP/simulation",
+   "score": 679,
+   "rank": 34,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "ARM",
+   "name": "Arm Holdings",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "CPU IP",
+   "score": 674,
+   "rank": 35,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "NET",
+   "name": "Cloudflare",
+   "section": "Security software",
+   "category": "Edge/SASE",
+   "score": 672,
+   "rank": 36,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "section": "Security software",
+   "category": "Platform security",
+   "score": 672,
+   "rank": 37,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "MPWR",
+   "name": "Monolithic Power",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "Power ICs",
+   "score": 670,
+   "rank": 38,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "KRMN",
+   "name": "Karman Space & Defense",
+   "section": "Space",
+   "category": "Missile/space subsystems",
+   "score": 666,
+   "rank": 39,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "section": "AI networking, optics and servers",
+   "category": "Optical networking",
+   "score": 664,
+   "rank": 40,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "section": "Data, AI and application software",
+   "category": "Observability",
+   "score": 660,
+   "rank": 41,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "section": "Megacap platforms and enterprise cloud",
+   "category": "Cloud/e-com",
+   "score": 655,
+   "rank": 42,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "FIG",
+   "name": "Figma",
+   "section": "Data, AI and application software",
+   "category": "Design software",
+   "score": 653,
+   "rank": 43,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "CLS",
+   "name": "Celestica",
+   "section": "AI networking, optics and servers",
+   "category": "EMS/ODM",
+   "score": 649,
+   "rank": 44,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure (ex-Pure Storage)",
+   "section": "Memory and storage",
+   "category": "Flash storage",
+   "score": 647,
+   "rank": 45,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "ALB",
+   "name": "Albemarle",
+   "section": "Batteries, solar and critical materials",
+   "category": "Lithium",
+   "score": 647,
+   "rank": 46,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "MDB",
+   "name": "MongoDB",
+   "section": "Data, AI and application software",
+   "category": "Database",
+   "score": 646,
+   "rank": 47,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra",
+   "section": "Power generation and nuclear",
+   "category": "Nuclear/gas IPP",
+   "score": 646,
+   "rank": 48,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "section": "Megacap platforms and enterprise cloud",
+   "category": "Cloud/AI infra",
+   "score": 644,
+   "rank": 49,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "ETN",
+   "name": "Eaton",
+   "section": "Data-center power, cooling and grid equipment",
+   "category": "Electrical/power",
+   "score": 638,
+   "rank": 50,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "RKLB",
+   "name": "Rocket Lab",
+   "section": "Space",
+   "category": "Launch/space systems",
+   "score": 638,
+   "rank": 51,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "RMBS",
+   "name": "Rambus",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "Memory interface chips",
+   "score": 622,
+   "rank": 52,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "NOW",
+   "name": "ServiceNow",
+   "section": "Data, AI and application software",
+   "category": "Workflow/agents",
+   "score": 620,
+   "rank": 53,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials",
+   "section": "Batteries, solar and critical materials",
+   "category": "Rare earths/magnets",
+   "score": 620,
+   "rank": 54,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "EQIX",
+   "name": "Equinix",
+   "section": "Neoclouds and data centers",
+   "category": "DC REIT",
+   "score": 619,
+   "rank": 55,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "BWXT",
+   "name": "BWX Technologies",
+   "section": "Power generation and nuclear",
+   "category": "Naval/commercial nuclear",
+   "score": 617,
+   "rank": 56,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "SNDK",
+   "name": "SanDisk",
+   "section": "Memory and storage",
+   "category": "NAND/SSD",
+   "score": 616,
+   "rank": 57,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "ZS",
+   "name": "Zscaler",
+   "section": "Security software",
+   "category": "Zero Trust",
+   "score": 615,
+   "rank": 58,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "section": "Defense tech, robotics and future mobility",
+   "category": "Public-safety tech",
+   "score": 615,
+   "rank": 59,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "IOT",
+   "name": "Samsara",
+   "section": "Data, AI and application software",
+   "category": "IoT/physical ops",
+   "score": 614,
+   "rank": 60,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "section": "Data, AI and application software",
+   "category": "CRM/agents",
+   "score": 610,
+   "rank": 61,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "KTOS",
+   "name": "Kratos",
+   "section": "Defense tech, robotics and future mobility",
+   "category": "Drones/hypersonics",
+   "score": 607,
+   "rank": 62,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "GLW",
+   "name": "Corning",
+   "section": "AI networking, optics and servers",
+   "category": "Optical fiber / specialty glass",
+   "score": 603,
+   "rank": 63,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "FN",
+   "name": "Fabrinet",
+   "section": "AI networking, optics and servers",
+   "category": "Optical contract manufacturing",
+   "score": 603,
+   "rank": 64,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "ON",
+   "name": "onsemi",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "Power/SiC",
+   "score": 595,
+   "rank": 65,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent",
+   "section": "AI networking, optics and servers",
+   "category": "Optical transceivers",
+   "score": 595,
+   "rank": 66,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta",
+   "section": "Security software",
+   "category": "Identity",
+   "score": 593,
+   "rank": 67,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik",
+   "section": "Security software",
+   "category": "Data security",
+   "score": 585,
+   "rank": 68,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "LUNR",
+   "name": "Intuitive Machines",
+   "section": "Space",
+   "category": "Lunar/space infra",
+   "score": 585,
+   "rank": 69,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "RDW",
+   "name": "Redwire",
+   "section": "Space",
+   "category": "Space infra/drones",
+   "score": 584,
+   "rank": 70,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "CRDO",
+   "name": "Credo",
+   "section": "AI networking, optics and servers",
+   "category": "AECs/SerDes",
+   "score": 581,
+   "rank": 71,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "IBM",
+   "name": "IBM",
+   "section": "Megacap platforms and enterprise cloud",
+   "category": "Hybrid cloud/software",
+   "score": 580,
+   "rank": 72,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "IONQ",
+   "name": "IonQ",
+   "section": "Quantum computing",
+   "category": "Trapped ion + foundry",
+   "score": 579,
+   "rank": 73,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "FSLR",
+   "name": "First Solar",
+   "section": "Batteries, solar and critical materials",
+   "category": "Solar modules",
+   "score": 574,
+   "rank": 74,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "S",
+   "name": "SentinelOne",
+   "section": "Security software",
+   "category": "Endpoint/SIEM",
+   "score": 572,
+   "rank": 75,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "ALAB",
+   "name": "Astera Labs",
+   "section": "AI networking, optics and servers",
+   "category": "AI connectivity silicon",
+   "score": 571,
+   "rank": 76,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "SYM",
+   "name": "Symbotic",
+   "section": "Defense tech, robotics and future mobility",
+   "category": "Warehouse robotics",
+   "score": 568,
+   "rank": 77,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "GTLB",
+   "name": "GitLab",
+   "section": "Data, AI and application software",
+   "category": "DevSecOps",
+   "score": 560,
+   "rank": 78,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "ASTS",
+   "name": "AST SpaceMobile",
+   "section": "Space",
+   "category": "Direct-to-cell",
+   "score": 550,
+   "rank": 79,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "STDN",
+   "name": "Standard Nuclear",
+   "section": "Power generation and nuclear",
+   "category": "TRISO fuel",
+   "score": 541,
+   "rank": 80,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "IDM/foundry",
+   "score": 540,
+   "rank": 81,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "MBLY",
+   "name": "Mobileye",
+   "section": "Defense tech, robotics and future mobility",
+   "category": "ADAS chips",
+   "score": 534,
+   "rank": 82,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "NBIS",
+   "name": "Nebius",
+   "section": "Neoclouds and data centers",
+   "category": "Neocloud",
+   "score": 531,
+   "rank": 83,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "TEM",
+   "name": "Tempus AI",
+   "section": "Data, AI and application software",
+   "category": "AI diagnostics/data",
+   "score": 531,
+   "rank": 84,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "section": "Semiconductors: compute, IP and power chips",
+   "category": "Edge AI / modems",
+   "score": 531,
+   "rank": 85,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "FLY",
+   "name": "Firefly Aerospace",
+   "section": "Space",
+   "category": "Launch/lunar",
+   "score": 527,
+   "rank": 86,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "TLN",
+   "name": "Talen Energy",
+   "section": "Power generation and nuclear",
+   "category": "Nuclear/gas IPP",
+   "score": 523,
+   "rank": 87,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "CORZ",
+   "name": "Core Scientific",
+   "section": "Neoclouds and data centers",
+   "category": "AI colocation",
+   "score": 516,
+   "rank": 88,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Super Micro",
+   "section": "AI networking, optics and servers",
+   "category": "AI servers",
+   "score": 512,
+   "rank": 89,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "CRWV",
+   "name": "CoreWeave",
+   "section": "Neoclouds and data centers",
+   "category": "Neocloud",
+   "score": 509,
+   "rank": 90,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "section": "Defense tech, robotics and future mobility",
+   "category": "EV/storage/autonomy",
+   "score": 505,
+   "rank": 91,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "CCJ",
+   "name": "Cameco",
+   "section": "Power generation and nuclear",
+   "category": "Uranium + Westinghouse",
+   "score": 504,
+   "rank": 92,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "PL",
+   "name": "Planet Labs",
+   "section": "Space",
+   "category": "Earth observation",
+   "score": 503,
+   "rank": 93,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "JOBY",
+   "name": "Joby Aviation",
+   "section": "Defense tech, robotics and future mobility",
+   "category": "eVTOL",
+   "score": 472,
+   "rank": 94,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "IREN",
+   "name": "IREN",
+   "section": "Neoclouds and data centers",
+   "category": "Neocloud",
+   "score": 452,
+   "rank": 95,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "CBRS",
+   "name": "Cerebras",
+   "section": "AI networking, optics and servers",
+   "category": "Wafer-scale AI compute",
+   "score": 451,
+   "rank": 96,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "RGTI",
+   "name": "Rigetti",
+   "section": "Quantum computing",
+   "category": "Superconducting",
+   "score": 431,
+   "rank": 97,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "EOSE",
+   "name": "Eos Energy",
+   "section": "Batteries, solar and critical materials",
+   "category": "Zinc LDES",
+   "score": 425,
+   "rank": 98,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "QBTS",
+   "name": "D-Wave",
+   "section": "Quantum computing",
+   "category": "Annealing/gate",
+   "score": 410,
+   "rank": 99,
+   "member_rank": null,
+   "weight": null
+  },
+  {
+   "ticker": "QUBT",
+   "name": "Quantum Computing Inc",
+   "section": "Quantum computing",
+   "category": "Photonics/foundry",
+   "score": 404,
+   "rank": 100,
+   "member_rank": null,
+   "weight": null
+  }
+ ]
+}

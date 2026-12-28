@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
 """Build the TCH30 site (index.html) from companies.json + market_batch*.json.
 
-Usage: python3 build.py [asof_label]
+Usage: python3 build.py [asof_label] [--hold-weights]
 - companies.json : all 100 companies with the 8 metrics + signs (+1 green, -1 red, 0 gray), tier/rank/why for the top 30
 - market_batch*.json : market cap, price, 1m/1y change, TTM revenue, net income, book value, dividends for the top 30
 Weights: half market-cap share, half equal weight (1/30). The fundamental share
 (equal blend of sales, earnings>=0, book value, dividends) is still computed and shown for reference.
+--hold-weights (slow phase, see plan.py): weights are not reset. Each member keeps its old weight, moved only by its own
+price since the last update, which gives exactly the same index as leaving it alone. If a member left the list, the
+company that took its seat gets its weight.
 """
 import json, glob, sys, html, datetime
 
-ASOF = sys.argv[1] if len(sys.argv) > 1 else "Nov 6, 2026 close"
+HOLD = "--hold-weights" in sys.argv
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+ASOF = args[0] if args else "Nov 6, 2026 close"
 companies = json.load(open("companies.json"))
 market = []
 for f in sorted(glob.glob("market_batch*.json")):
@@ -37,6 +42,26 @@ for c in top:
     c["mkt"] = {k: m.get(k) for k in ("price", "mcap_b", "chg_1m_pct", "chg_1y_pct", "chg_since_ipo_pct",
                                       "rev_ttm_b", "ni_ttm_b", "book_b", "div_ttm_b", "price_date")}
     c["w_parts"] = {"sales": sa[t], "earnings": ea[t], "book": bk[t], "dividends": dv[t]}
+
+if HOLD:
+    import os
+    st = json.load(open("index_state.json"))
+    px = {t: mk[t]["price"] for t in mk}
+    if os.path.exists("prices_extra.json"):
+        px.update(json.load(open("prices_extra.json")))
+    lost = [t for t in st["weights"] if t not in px]
+    if lost:
+        sys.exit(f"need current price for former member(s) {lost} in prices_extra.json")
+    drift = {t: w * px[t] / st["prices"][t] for t, w in st["weights"].items()}
+    now = {c["ticker"] for c in top}
+    leavers, joiners = [t for t in drift if t not in now], [t for t in now if t not in drift]
+    if len(leavers) != len(joiners):
+        sys.exit(f"held weights need one joiner per leaver: out {leavers}, in {joiners}")
+    freed = sum(drift.pop(t) for t in leavers)
+    drift.update({t: freed / len(joiners) for t in joiners})
+    total = sum(drift.values())
+    for c in top:
+        c["weight"] = drift[c["ticker"]] / total
 
 idx_1m = sum(c["weight"] * (c["mkt"]["chg_1m_pct"] or 0) for c in top)
 
