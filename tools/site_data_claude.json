@@ -488,7 +488,7 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 836/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Latest quarter, FQ3'27 (Oct): revenue +103%, operating margin 66.9%, free cash flow $43.8B.",
+   "why": "Score 836/1000. Strongest in growth and cash & balance sheet; weakest in industry momentum. Loses 40 points for AI boom risk. | Revenue rose +103% to a $361.8B TTM run with a 66.9% GAAP operating margin and $148.7B of TTM FCF. Huang resigned Nov 12 and was reinstated Nov 23 while an independent investigation continues, and Nvidia stopped licensed Hopper shipments to China ($2.4B in Q3); the Q4 outlook excludes China.",
    "score": 836,
    "score_parts": {
     "growth": {
@@ -1023,7 +1023,7 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 773/1000. Strongest in cross-industry use and customers; weakest in industry momentum. | Latest quarter, FQ4'26 (Oct): revenue +53%, operating margin 35.1%, free cash flow $2.62B.",
+   "why": "Score 773/1000. Strongest in cross-industry use and customers; weakest in industry momentum. | FQ4 revenue rose +53% to $10.41B with a 35.1% GAAP operating margin and $6.2B of FY26 FCF; FQ1 is guided to $11.1B. China fell to 25% of revenue. The proposed US MATCH Act on tool exports is a policy risk (the Dutch government rejected it Nov 18).",
    "score": 773,
    "score_parts": {
     "growth": {
@@ -1558,7 +1558,7 @@
     "fcf": 1,
     "nrr": 0
    },
-   "why": "Score 716/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +28%, operating margin ~0% / 26%, free cash flow $0.47B (30%).",
+   "why": "Score 716/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Revenue rose +28% to $1.58B with record net new ARR of $419M, and FY27 net new ARR guidance was raised. GAAP operating margin is still about breakeven. It agreed on Nov 23 to buy Zscaler for ~$43.9B in stock, which brings dilution and integration risk.",
    "score": 716,
    "score_parts": {
     "growth": {
@@ -1723,7 +1723,7 @@
     }
    },
    "score_rank": 15,
-   "why": "Score 713/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 56 points for AI boom risk.",
+   "why": "Score 713/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 56 points for AI boom risk. | FQ1 revenue rose +137% to $1.26B with GAAP gross margin of 51% vs 34%. Marvell agreed Nov 2 to buy Lumentum in an all-stock deal (~$115B EV, expected to close 1H 2028). TTM net income is \u2212$6.6B because of a one-off ~$7.7B charge.",
    "tier": 3,
    "rank": 15,
    "w_mcap": 0.0020074598805606887,
@@ -1830,7 +1830,7 @@
     }
    },
    "score_rank": 16,
-   "why": "Score 711/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 19 points for AI boom risk.",
+   "why": "Score 711/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 19 points for AI boom risk. | Revenue rose +103% to $54.9B, AI server orders were $60.2B and AI backlog $132.3B, and the FY27 outlook was raised to $202B. Margins are thin (13.5% GAAP operating) and shareholders' equity is negative.",
    "tier": 3,
    "rank": 16,
    "w_mcap": 0.008229745275957465,
@@ -2288,7 +2288,7 @@
    "name": "nVent Electric",
    "category": "Liquid cooling / electrical",
    "section": "Data-center power, cooling and grid equipment",
-   "why": "Score 696/1000. Strongest in cross-industry use and customers; weakest in profitability. Loses 5 points for AI boom risk.",
+   "why": "Score 696/1000. Strongest in cross-industry use and customers; weakest in profitability. Loses 5 points for AI boom risk. | Sales rose +44% organically to $1.51B on data-center liquid cooling and power, with an 18.6% GAAP operating margin, and FY26 guidance was raised. Orders growth slowed to low double digits, and the $1.75B Maverick deal (closed Oct 1) adds acquired growth from Q4.",
    "signs": {
     "rev": 1,
     "organic": 1,
@@ -2686,7 +2686,7 @@
     }
    },
    "score_rank": 24,
-   "why": "Score 692/1000. Strongest in cross-industry use and cash & balance sheet; weakest in industry momentum.",
+   "why": "Score 692/1000. Strongest in cross-industry use and cash & balance sheet; weakest in industry momentum. | FQ4 revenue rose +12% to $114.5B (Mac +24%) with a 31.1% operating margin and $136B of FY26 FCF. John Ternus became CEO with Tim Cook as executive chairman. It is the weakest member, one point below Everpure.",
    "tier": 4,
    "rank": 24,
    "w_mcap": 0.17583899149472787,
@@ -2823,7 +2823,7 @@
    "name": "Shopify",
    "category": "Commerce platform",
    "section": "Data, AI and application software",
-   "why": "Score 691/1000. Strongest in cross-industry use and durability & moat; weakest in profitability.",
+   "why": "Score 691/1000. Strongest in cross-industry use and durability & moat; weakest in profitability. | Revenue rose +32% and GMV +29%, with a 15.2% GAAP operating margin and a ~19% TTM FCF margin. Q4 is guided to low-30s% growth. It opened checkout to AI shopping agents, a bet on agentic commerce.",
    "signs": {
     "rev": 1,
     "organic": 1,
@@ -3007,7 +3007,7 @@
     }
    },
    "score_rank": 25,
-   "why": "Score 691/1000. Strongest in cross-industry use and forward signals; weakest in profitability.",
+   "why": "Score 691/1000. Strongest in cross-industry use and forward signals; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +52%, operating margin 20.4% / 37.5%, free cash flow $0.59B.",
    "tier": 5,
    "rank": 27,
    "w_mcap": 0.004938127243688265,
@@ -3221,7 +3221,7 @@
     }
    },
    "score_rank": 29,
-   "why": "Score 689/1000. Strongest in cross-industry use and customers; weakest in profitability.",
+   "why": "Score 689/1000. Strongest in cross-industry use and customers; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +43%, operating margin \u221212.9% / 16.6%, free cash flow $0.17B (10%).",
    "tier": 5,
    "rank": 29,
    "w_mcap": 0.003718387058150518,
@@ -3328,7 +3328,7 @@
     }
    },
    "score_rank": 30,
-   "why": "Score 688/1000. Strongest in customers and cash & balance sheet; weakest in forward signals. Loses 5 points for AI boom risk.",
+   "why": "Score 688/1000. Strongest in customers and cash & balance sheet; weakest in forward signals. Loses 5 points for AI boom risk. | Revenue rose +70% to $1.31B on memory and AI test demand, with a 30.8% GAAP operating margin, and robotics turned profitable. Q4 is guided roughly flat sequentially.",
    "tier": 5,
    "rank": 30,
    "w_mcap": 0.00120433588927952,
@@ -3521,7 +3521,7 @@
     }
    },
    "score_rank": 49,
-   "why": "Score 644/1000. Strongest in durability & moat and customers; weakest in cash & balance sheet."
+   "why": "Score 644/1000. Strongest in durability & moat and customers; weakest in cash & balance sheet. | Latest quarter, FQ2'27 (Nov): revenue +38%, operating margin 33.6% / 42%, free cash flow \u2212$24.4B (TTM \u2212$43.2B)."
   },
   {
    "ticker": "IBM",
@@ -3605,7 +3605,7 @@
     }
    },
    "score_rank": 72,
-   "why": "Score 580/1000. Strongest in cross-industry use and customers; weakest in growth."
+   "why": "Score 580/1000. Strongest in cross-industry use and customers; weakest in growth. | Latest quarter, Q3'26: revenue +5% (+6% cc), operating margin 16.8% / 19.3%, free cash flow $3.0B."
   },
   {
    "ticker": "ARM",
@@ -3773,7 +3773,7 @@
     }
    },
    "score_rank": 81,
-   "why": "Score 540/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "why": "Score 540/1000. Strongest in cross-industry use and customers; weakest in profitability. | Latest quarter, Q3'26: revenue +21%, operating margin 15.3% / 19.6%, free cash flow $1.64B adj."
   },
   {
    "ticker": "MPWR",
@@ -3941,7 +3941,7 @@
     }
    },
    "score_rank": 65,
-   "why": "Score 595/1000. Strongest in cash & balance sheet and customers; weakest in growth."
+   "why": "Score 595/1000. Strongest in cash & balance sheet and customers; weakest in growth. | Latest quarter, Q3'26: revenue +11%, operating margin 22.0% / 23.2%, free cash flow $0.49B."
   },
   {
    "ticker": "SKHY",
@@ -4025,7 +4025,7 @@
     }
    },
    "score_rank": 32,
-   "why": "Score 683/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 80 points for AI boom risk."
+   "why": "Score 683/1000. Strongest in cash & balance sheet and cross-industry use; weakest in forward signals. Loses 80 points for AI boom risk. | Latest quarter, Q3'26: revenue +328% (KRW), operating margin ~80%, free cash flow n/d (cash +\u20a926.5T QoQ)."
   },
   {
    "ticker": "SNDK",
@@ -4109,7 +4109,7 @@
     }
    },
    "score_rank": 57,
-   "why": "Score 616/1000. Strongest in cash & balance sheet and industry momentum; weakest in forward signals. Loses 80 points for AI boom risk."
+   "why": "Score 616/1000. Strongest in cash & balance sheet and industry momentum; weakest in forward signals. Loses 80 points for AI boom risk. | Latest quarter, FQ1'27 (Oct): revenue +378%, operating margin 79.6%, free cash flow $6.3B."
   },
   {
    "ticker": "P",
@@ -4193,7 +4193,7 @@
     }
    },
    "score_rank": 45,
-   "why": "Score 647/1000. Strongest in industry momentum and customers; weakest in profitability."
+   "why": "Score 647/1000. Strongest in industry momentum and customers; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +51%, operating margin 10.3% / 23.6%, free cash flow $0.26B."
   },
   {
    "ticker": "SNPS",
@@ -4277,7 +4277,7 @@
     }
    },
    "score_rank": 34,
-   "why": "Score 679/1000. Strongest in cross-industry use and durability & moat; weakest in growth."
+   "why": "Score 679/1000. Strongest in cross-industry use and durability & moat; weakest in growth. | Latest quarter, FQ4'26 (Oct): revenue +16%, operating margin 13.3% / 43.6%, free cash flow n/d (FY $3.04B)."
   },
   {
    "ticker": "ALAB",
@@ -4361,7 +4361,7 @@
     }
    },
    "score_rank": 76,
-   "why": "Score 571/1000. Strongest in growth and customers; weakest in profitability. Loses 80 points for AI boom risk."
+   "why": "Score 571/1000. Strongest in growth and customers; weakest in profitability. Loses 80 points for AI boom risk. | Latest quarter, Q3'26: revenue +154%, operating margin 30.6% / 44.7%, free cash flow n/d (9M $0.27B)."
   },
   {
    "ticker": "CRDO",
@@ -4445,7 +4445,7 @@
     }
    },
    "score_rank": 71,
-   "why": "Score 581/1000. Strongest in cash & balance sheet and growth; weakest in profitability. Loses 80 points for AI boom risk."
+   "why": "Score 581/1000. Strongest in cash & balance sheet and growth; weakest in profitability. Loses 80 points for AI boom risk. | Latest quarter, FQ2'27 (Oct): revenue +102%, operating margin 26.7% / 48.6%, free cash flow n/d."
   },
   {
    "ticker": "COHR",
@@ -4529,7 +4529,7 @@
     }
    },
    "score_rank": 66,
-   "why": "Score 595/1000. Strongest in cross-industry use and customers; weakest in cash & balance sheet."
+   "why": "Score 595/1000. Strongest in cross-industry use and customers; weakest in cash & balance sheet. | Latest quarter, FQ1'27 (Sep): revenue +50%, operating margin 15.9% / 23.2%, free cash flow \u2212$0.87B."
   },
   {
    "ticker": "CIEN",
@@ -4613,7 +4613,7 @@
     }
    },
    "score_rank": 40,
-   "why": "Score 664/1000. Strongest in cross-industry use and customers; weakest in growth."
+   "why": "Score 664/1000. Strongest in cross-industry use and customers; weakest in growth. | Latest quarter, FQ4'26 (Oct): revenue +33%, operating margin 13.2% / 18.3%, free cash flow n/d (FY $0.68B)."
   },
   {
    "ticker": "CBRS",
@@ -4697,7 +4697,7 @@
     }
    },
    "score_rank": 96,
-   "why": "Score 451/1000. Strongest in customers and cross-industry use; weakest in profitability. Loses 80 points for AI boom risk."
+   "why": "Score 451/1000. Strongest in customers and cross-industry use; weakest in profitability. Loses 80 points for AI boom risk. | Latest quarter, Q3'26 (Sep): revenue +55% (core +70%), operating margin \u2212106%, free cash flow n/d (9M \u2212$1.44B)."
   },
   {
    "ticker": "SMCI",
@@ -4781,7 +4781,7 @@
     }
    },
    "score_rank": 89,
-   "why": "Score 512/1000. Strongest in growth and customers; weakest in cash & balance sheet. Loses 80 points for AI boom risk."
+   "why": "Score 512/1000. Strongest in growth and customers; weakest in cash & balance sheet. Loses 80 points for AI boom risk. | Latest quarter, FQ1'27 (Sep): revenue +298%, operating margin 10.4%, free cash flow \u2212$0.48B."
   },
   {
    "ticker": "CLS",
@@ -4865,7 +4865,7 @@
     }
    },
    "score_rank": 44,
-   "why": "Score 649/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 20 points for AI boom risk."
+   "why": "Score 649/1000. Strongest in growth and cross-industry use; weakest in profitability. Loses 20 points for AI boom risk. | Latest quarter, Q3'26: revenue +83%, operating margin 7.9% / 8.5%, free cash flow $0.13B (non\u2212GAAP)."
   },
   {
    "ticker": "ETN",
@@ -5033,7 +5033,7 @@
     }
    },
    "score_rank": 31,
-   "why": "Score 684/1000. Strongest in growth and cross-industry use; weakest in durability & moat. Loses 54 points for AI boom risk."
+   "why": "Score 684/1000. Strongest in growth and cross-industry use; weakest in durability & moat. Loses 54 points for AI boom risk. | Latest quarter, Q3'26: revenue +138%, operating margin 18.2% / 23.1%, free cash flow \u2212$0.18B."
   },
   {
    "ticker": "CRWV",
@@ -5117,7 +5117,7 @@
     }
    },
    "score_rank": 90,
-   "why": "Score 509/1000. Strongest in growth and cross-industry use; weakest in cash & balance sheet. Loses 80 points for AI boom risk."
+   "why": "Score 509/1000. Strongest in growth and cross-industry use; weakest in cash & balance sheet. Loses 80 points for AI boom risk. | Latest quarter, Q3'26: revenue +168%, operating margin 5.7%, free cash flow \u2212$7.47B."
   },
   {
    "ticker": "NBIS",
@@ -5201,7 +5201,7 @@
     }
    },
    "score_rank": 83,
-   "why": "Score 531/1000. Strongest in growth and cross-industry use; weakest in cash & balance sheet. Loses 80 points for AI boom risk."
+   "why": "Score 531/1000. Strongest in growth and cross-industry use; weakest in cash & balance sheet. Loses 80 points for AI boom risk. | Latest quarter, Q3'26: revenue +571%, operating margin 5.1%, free cash flow \u2212$7.57B."
   },
   {
    "ticker": "IREN",
@@ -5285,7 +5285,7 @@
     }
    },
    "score_rank": 95,
-   "why": "Score 452/1000. Strongest in customers and growth; weakest in profitability. Loses 26 points for AI boom risk."
+   "why": "Score 452/1000. Strongest in customers and growth; weakest in profitability. Loses 26 points for AI boom risk. | Latest quarter, FQ1'27 (Sep): revenue \u22125% (AI cloud +182% QoQ), operating margin \u221281.6%, free cash flow \u2212$4.36B."
   },
   {
    "ticker": "EQIX",
@@ -5369,7 +5369,7 @@
     }
    },
    "score_rank": 55,
-   "why": "Score 619/1000. Strongest in cross-industry use and customers; weakest in growth."
+   "why": "Score 619/1000. Strongest in cross-industry use and customers; weakest in growth. | Latest quarter, Q3'26: revenue +11%, operating margin ~23.3%, free cash flow n/d (9M \u2212$1.37B)."
   },
   {
    "ticker": "IONQ",
@@ -5537,7 +5537,7 @@
     }
    },
    "score_rank": 97,
-   "why": "Score 431/1000. Strongest in customers and industry momentum; weakest in profitability."
+   "why": "Score 431/1000. Strongest in customers and industry momentum; weakest in profitability. | Latest quarter, Q3'26: revenue \u221228%, operating margin \u22122,352%, free cash flow n/d (9M \u2212$92M)."
   },
   {
    "ticker": "QBTS",
@@ -5621,7 +5621,7 @@
     }
    },
    "score_rank": 99,
-   "why": "Score 410/1000. Strongest in customers and industry momentum; weakest in profitability."
+   "why": "Score 410/1000. Strongest in customers and industry momentum; weakest in profitability. | Latest quarter, Q3'26: revenue +21%, operating margin \u22121,185%, free cash flow n/d (9M \u2212$123M)."
   },
   {
    "ticker": "QUBT",
@@ -5705,7 +5705,7 @@
     }
    },
    "score_rank": 100,
-   "why": "Score 404/1000. Strongest in customers and industry momentum; weakest in profitability."
+   "why": "Score 404/1000. Strongest in customers and industry momentum; weakest in profitability. | Latest quarter, Q3'26: revenue ~+2,370%, operating margin \u2212301%, free cash flow n/d."
   },
   {
    "ticker": "NET",
@@ -5789,7 +5789,7 @@
     }
    },
    "score_rank": 36,
-   "why": "Score 672/1000. Strongest in cross-industry use and forward signals; weakest in profitability."
+   "why": "Score 672/1000. Strongest in cross-industry use and forward signals; weakest in profitability. | Latest quarter, Q3'26: revenue +39%, operating margin \u22128.7% / 17.5%, free cash flow $0.08B (10%)."
   },
   {
    "ticker": "ZS",
@@ -5873,7 +5873,7 @@
     }
    },
    "score_rank": 58,
-   "why": "Score 615/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+   "why": "Score 615/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Revenue rose +20%, ARR +21% to $3.88B and RPO +23%. It agreed Nov 23 to be acquired by CrowdStrike for ~$43.9B in stock and withdrew guidance; once the deal closes ZS will leave the list and the index."
   },
   {
    "ticker": "PANW",
@@ -5957,7 +5957,7 @@
     }
    },
    "score_rank": 37,
-   "why": "Score 672/1000. Strongest in cash & balance sheet and cross-industry use; weakest in profitability."
+   "why": "Score 672/1000. Strongest in cash & balance sheet and cross-industry use; weakest in profitability. | FQ1 revenue rose +39% to $3.45B (CyberArk included, so not all organic) and next-gen security ARR +66%, and FY27 guidance was raised. GAAP operating margin fell to 2.8% from 12.5% on deal amortization; FCF stays strong (~$4.3B TTM)."
   },
   {
    "ticker": "OKTA",
@@ -6041,7 +6041,7 @@
     }
    },
    "score_rank": 67,
-   "why": "Score 593/1000. Strongest in cash & balance sheet and cross-industry use; weakest in growth."
+   "why": "Score 593/1000. Strongest in cash & balance sheet and cross-industry use; weakest in growth. | Latest quarter, FQ3'27 (Oct): revenue +12%, operating margin 12% / 27%, free cash flow $0.23B (27%)."
   },
   {
    "ticker": "S",
@@ -6125,7 +6125,7 @@
     }
    },
    "score_rank": 75,
-   "why": "Score 572/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "why": "Score 572/1000. Strongest in cross-industry use and customers; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +22%, operating margin \u221213% / 14%, free cash flow $0.03B (9%)."
   },
   {
    "ticker": "RBRK",
@@ -6209,7 +6209,7 @@
     }
    },
    "score_rank": 68,
-   "why": "Score 585/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "why": "Score 585/1000. Strongest in cross-industry use and customers; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +32%, operating margin \u221212.7%, free cash flow $0.10B (21%)."
   },
   {
    "ticker": "NOW",
@@ -6293,7 +6293,7 @@
     }
    },
    "score_rank": 53,
-   "why": "Score 620/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+   "why": "Score 620/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Latest quarter, Q3'26: revenue +20.5%, operating margin 9.5% / 32.5%, free cash flow $0.82B (20%)."
   },
   {
    "ticker": "CRM",
@@ -6377,7 +6377,7 @@
     }
    },
    "score_rank": 61,
-   "why": "Score 610/1000. Strongest in cross-industry use and customers; weakest in growth."
+   "why": "Score 610/1000. Strongest in cross-industry use and customers; weakest in growth. | Latest quarter, FQ3'27 (Oct): revenue +13%, operating margin 22.8% / 36.4%, free cash flow $1.5B (13%)."
   },
   {
    "ticker": "DDOG",
@@ -6545,7 +6545,7 @@
     }
    },
    "score_rank": 47,
-   "why": "Score 646/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+   "why": "Score 646/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +24%, operating margin 4.4% / 20.6%, free cash flow $0.17B (22%)."
   },
   {
    "ticker": "IOT",
@@ -6629,7 +6629,7 @@
     }
    },
    "score_rank": 60,
-   "why": "Score 614/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+   "why": "Score 614/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +30%, operating margin 8.4% / 25%, free cash flow $0.06B (11%)."
   },
   {
    "ticker": "FIG",
@@ -6713,7 +6713,7 @@
     }
    },
    "score_rank": 43,
-   "why": "Score 653/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "why": "Score 653/1000. Strongest in cross-industry use and customers; weakest in profitability. | Latest quarter, Q3'26: revenue +43%, operating margin \u221230% / 12%, free cash flow $0.04B (11%)."
   },
   {
    "ticker": "TEM",
@@ -6797,7 +6797,7 @@
     }
    },
    "score_rank": 84,
-   "why": "Score 531/1000. Strongest in customers and cross-industry use; weakest in profitability."
+   "why": "Score 531/1000. Strongest in customers and cross-industry use; weakest in profitability. | Latest quarter, Q3'26: revenue +23%, operating margin ~\u221214%, free cash flow n/d (9M OCF \u2212$72M)."
   },
   {
    "ticker": "GTLB",
@@ -6881,7 +6881,7 @@
     }
    },
    "score_rank": 78,
-   "why": "Score 560/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability."
+   "why": "Score 560/1000. Strongest in cross-industry use and cash & balance sheet; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +20%, operating margin \u221214.0% / 14.8%, free cash flow $0.05B adj. (17%)."
   },
   {
    "ticker": "VST",
@@ -6965,7 +6965,7 @@
     }
    },
    "score_rank": 48,
-   "why": "Score 646/1000. Strongest in customers and forward signals; weakest in industry momentum."
+   "why": "Score 646/1000. Strongest in customers and forward signals; weakest in industry momentum. | Latest quarter, Q3'26: revenue +28%, operating margin 26.9%, free cash flow n/d (9M $2.01B)."
   },
   {
    "ticker": "BWXT",
@@ -7133,7 +7133,7 @@
     }
    },
    "score_rank": 92,
-   "why": "Score 504/1000. Strongest in customers and durability & moat; weakest in forward signals."
+   "why": "Score 504/1000. Strongest in customers and durability & moat; weakest in forward signals. | Latest quarter, Q3'26: revenue +0.7% (C$), operating margin n/d, free cash flow n/d (Q3 OCF C$3M)."
   },
   {
    "ticker": "STDN",
@@ -7217,7 +7217,7 @@
     }
    },
    "score_rank": 80,
-   "why": "Score 541/1000. Strongest in growth and customers; weakest in durability & moat."
+   "why": "Score 541/1000. Strongest in growth and customers; weakest in durability & moat. | Latest quarter, Q3'26: revenue +567%, operating margin \u2212251.7%, free cash flow n/d (burning cash)."
   },
   {
    "ticker": "EOSE",
@@ -7301,7 +7301,7 @@
     }
    },
    "score_rank": 98,
-   "why": "Score 425/1000. Strongest in growth and cross-industry use; weakest in profitability."
+   "why": "Score 425/1000. Strongest in growth and cross-industry use; weakest in profitability. | Latest quarter, Q3'26: revenue +171%, operating margin \u221295.9%, free cash flow \u2212$0.44B."
   },
   {
    "ticker": "FSLR",
@@ -7385,7 +7385,7 @@
     }
    },
    "score_rank": 74,
-   "why": "Score 574/1000. Strongest in profitability and customers; weakest in growth."
+   "why": "Score 574/1000. Strongest in profitability and customers; weakest in growth. | Latest quarter, Q3'26: revenue \u221223%, operating margin 44.4%, free cash flow $0.23B."
   },
   {
    "ticker": "ALB",
@@ -7469,7 +7469,7 @@
     }
    },
    "score_rank": 46,
-   "why": "Score 647/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth."
+   "why": "Score 647/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth. | Latest quarter, Q3'26: revenue +19%, operating margin 9.5%, free cash flow $1.44B."
   },
   {
    "ticker": "MP",
@@ -7553,7 +7553,7 @@
     }
    },
    "score_rank": 54,
-   "why": "Score 620/1000. Strongest in cross-industry use and growth; weakest in cash & balance sheet."
+   "why": "Score 620/1000. Strongest in cross-industry use and growth; weakest in cash & balance sheet. | Latest quarter, Q3'26: revenue +176%, operating margin \u221215.0%, free cash flow \u2212$0.54B."
   },
   {
    "ticker": "RKLB",
@@ -7579,7 +7579,7 @@
     "fcf": -1,
     "nrr": 0
    },
-   "why": "Score 638/1000. Strongest in cross-industry use and customers; weakest in profitability. | Latest quarter, Q3'26: revenue +73%, operating margin \u221229.6%, free cash flow \u2212$0.33B.",
+   "why": "Score 638/1000. Strongest in cross-industry use and customers; weakest in profitability. | Revenue rose +62% and gross profit +82%, backlog reached $2.36B (+137%), adj. EBITDA was near break-even (\u22123.8%) and cash is ~$2.39B (Rocket Lab 8-K). It is a high-risk bet on Neutron.",
    "score": 638,
    "score_parts": {
     "growth": {
@@ -7721,7 +7721,7 @@
     }
    },
    "score_rank": 79,
-   "why": "Score 550/1000. Strongest in growth and customers; weakest in profitability."
+   "why": "Score 550/1000. Strongest in growth and customers; weakest in profitability. | Latest quarter, Q3'26: revenue +187%, operating margin \u2212399%, free cash flow \u2212$1.80B."
   },
   {
    "ticker": "FLY",
@@ -7805,7 +7805,7 @@
     }
    },
    "score_rank": 86,
-   "why": "Score 527/1000. Strongest in forward signals and industry momentum; weakest in cash & balance sheet."
+   "why": "Score 527/1000. Strongest in forward signals and industry momentum; weakest in cash & balance sheet. | Latest quarter, Q3'26: revenue +260%, operating margin \u221291.8%, free cash flow \u2212$0.35B."
   },
   {
    "ticker": "PL",
@@ -7889,7 +7889,7 @@
     }
    },
    "score_rank": 93,
-   "why": "Score 503/1000. Strongest in cross-industry use and customers; weakest in profitability."
+   "why": "Score 503/1000. Strongest in cross-industry use and customers; weakest in profitability. | Latest quarter, FQ3'27 (Oct): revenue +32%, operating margin \u221220.6%, free cash flow n/d (Q3 \u2212$69M)."
   },
   {
    "ticker": "LUNR",
@@ -7973,7 +7973,7 @@
     }
    },
    "score_rank": 69,
-   "why": "Score 585/1000. Strongest in growth and customers; weakest in profitability."
+   "why": "Score 585/1000. Strongest in growth and customers; weakest in profitability. | Latest quarter, Q3'26: revenue +414%, operating margin \u221212.7%, free cash flow \u2212$0.14B."
   },
   {
    "ticker": "RDW",
@@ -8057,7 +8057,7 @@
     }
    },
    "score_rank": 70,
-   "why": "Score 584/1000. Strongest in customers and forward signals; weakest in profitability."
+   "why": "Score 584/1000. Strongest in customers and forward signals; weakest in profitability. | Latest quarter, Q3'26: revenue +5%, operating margin \u221224.1%, free cash flow \u2212$0.07B."
   },
   {
    "ticker": "KTOS",
@@ -8141,7 +8141,7 @@
     }
    },
    "score_rank": 62,
-   "why": "Score 607/1000. Strongest in cross-industry use and forward signals; weakest in profitability."
+   "why": "Score 607/1000. Strongest in cross-industry use and forward signals; weakest in profitability. | Latest quarter, Q3'26: revenue +36%, operating margin \u22121.0%, free cash flow \u2212$0.03B."
   },
   {
    "ticker": "AVAV",
@@ -8225,7 +8225,7 @@
     }
    },
    "score_rank": 33,
-   "why": "Score 683/1000. Strongest in cross-industry use and forward signals; weakest in cash & balance sheet."
+   "why": "Score 683/1000. Strongest in cross-industry use and forward signals; weakest in cash & balance sheet. | Latest quarter, FQ2'27 (Oct): revenue +16%, operating margin 1.3%, free cash flow n/d (6M \u2212$0.12B)."
   },
   {
    "ticker": "SYM",
@@ -8309,7 +8309,7 @@
     }
    },
    "score_rank": 77,
-   "why": "Score 568/1000. Strongest in cash & balance sheet and cross-industry use; weakest in customers."
+   "why": "Score 568/1000. Strongest in cash & balance sheet and cross-industry use; weakest in customers. | Latest quarter, FQ4'26 (Sep): revenue +26%, operating margin 7.0%, free cash flow $0.60B."
   },
   {
    "ticker": "TSLA",
@@ -8393,7 +8393,7 @@
     }
    },
    "score_rank": 91,
-   "why": "Score 505/1000. Strongest in cross-industry use and customers; weakest in growth."
+   "why": "Score 505/1000. Strongest in cross-industry use and customers; weakest in growth. | Latest quarter, Q3'26: revenue ~0%, operating margin 2.6%, free cash flow $1.53B (TTM ~$3.3B)."
   },
   {
    "ticker": "MBLY",
@@ -8477,7 +8477,7 @@
     }
    },
    "score_rank": 82,
-   "why": "Score 534/1000. Strongest in customers and cash & balance sheet; weakest in growth."
+   "why": "Score 534/1000. Strongest in customers and cash & balance sheet; weakest in growth. | Latest quarter, Q3'26: revenue \u22122%, operating margin \u221217% / 18%, free cash flow n/d (9M ~$0.23B)."
   },
   {
    "ticker": "JOBY",
@@ -8561,14 +8561,14 @@
     }
    },
    "score_rank": 94,
-   "why": "Score 472/1000. Strongest in customers and forward signals; weakest in profitability."
+   "why": "Score 472/1000. Strongest in customers and forward signals; weakest in profitability. | Latest quarter, Q3'26: revenue +144%, operating margin \u2212505%, free cash flow n/d (9M \u2212$0.62B)."
   },
   {
    "ticker": "QCOM",
    "name": "Qualcomm",
    "category": "Edge AI / modems",
    "section": "Semiconductors: compute, IP and power chips",
-   "why": "Score 531/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth.",
+   "why": "Score 531/1000. Strongest in cross-industry use and cash & balance sheet; weakest in growth. | Latest quarter, FQ4'26 (Sep): revenue \u22128%, operating margin 13.1%, free cash flow n/d (FY $8.65B).",
    "signs": {
     "rev": -1,
     "organic": 0,
@@ -8652,7 +8652,7 @@
    "name": "Rambus",
    "category": "Memory interface chips",
    "section": "Semiconductors: compute, IP and power chips",
-   "why": "Score 622/1000. Strongest in cross-industry use and customers; weakest in growth.",
+   "why": "Score 622/1000. Strongest in cross-industry use and customers; weakest in growth. | Latest quarter, Q3'26: revenue +22%, operating margin 38.3%, free cash flow $0.09B.",
    "signs": {
     "rev": 1,
     "organic": 1,
@@ -8736,7 +8736,7 @@
    "name": "Corning",
    "category": "Optical fiber / specialty glass",
    "section": "AI networking, optics and servers",
-   "why": "Score 603/1000. Strongest in cross-industry use and customers; weakest in growth.",
+   "why": "Score 603/1000. Strongest in cross-industry use and customers; weakest in growth. | Latest quarter, Q3'26: revenue +18%, operating margin 18.8% / 22.7%, free cash flow $0.66B adj.",
    "signs": {
     "rev": 1,
     "organic": 1,
@@ -8820,7 +8820,7 @@
    "name": "Fabrinet",
    "category": "Optical contract manufacturing",
    "section": "AI networking, optics and servers",
-   "why": "Score 603/1000. Strongest in cross-industry use and customers; weakest in forward signals. Loses 5 points for AI boom risk.",
+   "why": "Score 603/1000. Strongest in cross-industry use and customers; weakest in forward signals. Loses 5 points for AI boom risk. | Latest quarter, FQ1'27 (Sep): revenue +51%, operating margin 9.9%, free cash flow \u2212$0.14B.",
    "signs": {
     "rev": 1,
     "organic": 1,
@@ -8904,7 +8904,7 @@
    "name": "Core Scientific",
    "category": "AI colocation",
    "section": "Neoclouds and data centers",
-   "why": "Score 516/1000. Strongest in growth and customers; weakest in cash & balance sheet. Loses 29 points for AI boom risk.",
+   "why": "Score 516/1000. Strongest in growth and customers; weakest in cash & balance sheet. Loses 29 points for AI boom risk. | Latest quarter, Q3'26: revenue +187%, operating margin 31.1%, free cash flow n/d (TTM \u2212$1.32B).",
    "signs": {
     "rev": 1,
     "organic": 1,
@@ -8988,7 +8988,7 @@
    "name": "Talen Energy",
    "category": "Nuclear/gas IPP",
    "section": "Power generation and nuclear",
-   "why": "Score 523/1000. Strongest in customers and forward signals; weakest in profitability. Loses 1 points for AI boom risk.",
+   "why": "Score 523/1000. Strongest in customers and forward signals; weakest in profitability. Loses 1 points for AI boom risk. | Latest quarter, Q3'26: revenue +63%, operating margin 19.2%, free cash flow n/d (9M $0.04B).",
    "signs": {
     "rev": 1,
     "organic": 0,
@@ -9072,7 +9072,7 @@
    "name": "Karman Space & Defense",
    "category": "Missile/space subsystems",
    "section": "Space",
-   "why": "Score 666/1000. Strongest in cross-industry use and customers; weakest in profitability.",
+   "why": "Score 666/1000. Strongest in cross-industry use and customers; weakest in profitability. | Latest quarter, Q3'26: revenue +66%, operating margin 15.8%, free cash flow \u2212$0.01B.",
    "signs": {
     "rev": 1,
     "organic": 1,
@@ -9156,7 +9156,7 @@
    "name": "Axon Enterprise",
    "category": "Public-safety tech",
    "section": "Defense tech, robotics and future mobility",
-   "why": "Score 615/1000. Strongest in cross-industry use and customers; weakest in forward signals.",
+   "why": "Score 615/1000. Strongest in cross-industry use and customers; weakest in forward signals. | Latest quarter, Q3'26: revenue +28%, operating margin 4.6%, free cash flow $0.08B.",
    "signs": {
     "rev": 1,
     "organic": 0,
