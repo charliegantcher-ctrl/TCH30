@@ -25,3 +25,9 @@ The live site reads `../site_data.json`, `../prices.json` (daily, from GitHub Ac
 - For now membership can change every month. Planned later, once the dataset is larger (Charlie will
   say when): membership changes only on June 1 and December 1, and weights reset every 3 months
   (Mar 1, Jun 1, Sep 1, Dec 1).
+
+## Where files live (Dec 27, 2026)
+All scoring and rebalance data lives in `tools/` (companies.json, score_data/, scores.json, index_state.json,
+market_batch*.json, changelog.md). The repo root holds only what the live site reads (index.html, site_data.json,
+prices.json, news.json), fetch_prices.py and react-source/. If a scheduled run can't push and sends files to
+upload instead, they belong in `tools/` (or `tools/score_data/` for g*.json), except site_data.json, which goes in the root.

@@ -1,18 +1,28 @@
 [
  {
   "ticker": "MU",
-  "period": "FQ4 FY26 (qtr ended Sep 3, 2026); TTM = FY26",
-  "rev_ttm_b": 133.19,
-  "rev_growth_ttm_pct": 256.3,
-  "rev_growth_q_pct": 379.3,
+  "period": "FQ1 FY27 (qtr ended Dec 3, 2026); TTM to Dec-26",
+  "rev_ttm_b": 183.16,
+  "rev_growth_ttm_pct": 332.9,
+  "rev_growth_q_pct": 366.3,
   "organic_share": 1.0,
-  "gross_margin_pct": 86.8,
-  "gross_margin_prior_pct": 44.7,
-  "op_margin_pct": 80.7,
-  "op_margin_prior_pct": 32.3,
-  "fcf_ttm_b": 62.31,
-  "cash_b": 73.45,
-  "debt_b": 5.18,
+  "gross_margin_pct": 86.7,
+  "gross_margin_prior_pct": 56.0,
+  "op_margin_pct": 82.9,
+  "op_margin_prior_pct": 45.0,
+  "rev_growth_hist_pct": [
+   256.3,
+   48.9,
+   61.6
+  ],
+  "op_margin_hist_pct": [
+   74.6,
+   26.1,
+   5.2
+  ],
+  "fcf_ttm_b": 94.92,
+  "cash_b": 71.4,
+  "debt_b": 4.74,
   "pre_revenue": false,
   "peak_cycle": true,
   "customer_growth_pct": null,
@@ -22,37 +32,37 @@
   "top3_customers_pct": null,
   "backlog_b": 150.0,
   "backlog_growth_pct": null,
-  "guidance": "none",
+  "guidance": "raised",
   "contracts_90d": [
    {
-    "what": "26 strategic customer agreements signed, expected to cover >35% of revenue through 2030; ~$12.7B of customer deposits received in FY26",
-    "value_b": null,
-    "date": "2026-09-30",
-    "source": "Micron earnings call via Mitrade / SEC 8-K",
-    "url": "https://www.mitrade.com/insights/news/live-news/article-0-2129335-20261001"
+    "what": "$13.7B of customer contract deposits received in the quarter (long-term supply agreements); noncurrent customer liabilities rose to $26.6B; 2027 HBM fully sold with price and volume set",
+    "value_b": 13.66,
+    "date": "2026-12-17",
+    "source": "SEC 8-K / StockAnalysis",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
    }
   ],
-  "investments": "FY26 net capex $27.4B and rising; FQ4 R&D $1.9B (~3.5% of revenue). A $4.5B Taiwan fab was reportedly paused (Bloomberg, unverified).",
+  "investments": "FQ1 net capex $11.7B (gross $13.2B); R&D $1.86B (~3% of revenue). Board added $36B to buyback (~$52B remaining). Reported pause of a $4.5B Taiwan fab (Bloomberg, Nov) not confirmed.",
   "news_90d": [
    {
-    "what": "Record FQ4: revenue $54.2B, GAAP GM 86.8%; FQ1 FY27 guide $61.5B +/- $1.5B",
+    "what": "Record FQ1: revenue $63.6B (+366%), GAAP op margin 82.9%; FQ2 guide $68B +/- $1.5B; buyback authorization raised by $36B",
     "tone": "good",
-    "date": "2026-09-30",
+    "date": "2026-12-17",
     "source": "SEC 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+   },
+   {
+    "what": "CEO said export controls and weak consumer demand will hit near-term NAND demand harder; NAND wafer spot prices down ~half since October; shares fell after hours",
+    "tone": "bad",
+    "date": "2026-12-18",
+    "source": "Motley Fool",
+    "url": "https://fool.com/investing/2026/12/18/why-sandisk-keeps-falling"
    },
    {
     "what": "Stock fell ~17.5% in one day amid AI-infrastructure and semis selloff (SOX ~-12%)",
     "tone": "bad",
     "date": "2026-11-05",
     "source": "INDmoney",
-    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
-   },
-   {
-    "what": "Bloomberg reported Micron suspended work on a $4.5B Taiwan memory plant amid a labor dispute (not confirmed by Reuters)",
-    "tone": "bad",
-    "date": "2026-11-05",
-    "source": "Bloomberg via INDmoney",
     "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
    }
   ],
@@ -66,9 +76,10 @@
   ],
   "bottleneck_note": "One of three scaled DRAM/HBM makers (oligopoly with SK Hynix and Samsung) and the only US-based one; CXMT is an emerging China rival.",
   "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
    "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm",
-   "https://www.mitrade.com/insights/news/live-news/article-0-2129335-20261001",
-   "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   "https://fool.com/investing/2026/12/18/why-sandisk-keeps-falling"
   ]
  },
  {
@@ -82,6 +93,16 @@
   "gross_margin_prior_pct": null,
   "op_margin_pct": 79.7,
   "op_margin_prior_pct": 46.6,
+  "rev_growth_hist_pct": [
+   46.8,
+   102.0,
+   -26.6
+  ],
+  "op_margin_hist_pct": [
+   48.6,
+   35.5,
+   -23.6
+  ],
   "fcf_ttm_b": null,
   "cash_b": 86.0,
   "debt_b": 11.9,
@@ -104,7 +125,7 @@
     "url": "https://www.webull.com/news/15822865136734208"
    }
   ],
-  "investments": "Yongin Phase 1 enters full operation in 2027; M15X ramping to max capacity by end-2026 for HBM4; infrastructure capex to rise significantly in 2027. ~KRW100T 2026 shareholder return (>=30T dividends, >=60T buybacks).",
+  "investments": "Yongin Phase 1 enters full operation in 2027; M15X ramping to max capacity by end-2026 for HBM4; infrastructure capex to rise significantly in 2027. ~KRW100T 2026 shareholder return (>=30T dividends, >=60T buybacks). Plans KRW13.4T (~$10B) commitment to an external AI/semiconductor fund in 2027 (filed Dec 24).",
   "news_90d": [
    {
     "what": "Record Q3: revenue KRW104.6T (+328%), op profit KRW83.3T; memory supply seen short of demand through 2030",
@@ -114,18 +135,18 @@
     "url": "https://www.koreatimes.co.kr/business/companies/20261028/sk-hynix-logs-record-q3-operating-profit-of-628-bil"
    },
    {
-    "what": "Shares fell ~4% as Seoul selloff revived AI-spending fears",
-    "tone": "bad",
-    "date": "2026-10-20",
-    "source": "24/7 Wall St",
-    "url": "https://247wallst.com/investing/2026/10/20/sk-hynix-sinks-4-as-seoul-selloff-revives-ai-spending-fears-sandisk-drops-3-micron-eases/"
+    "what": "DRAM and HBM supply reported booked through 2029; Korean chip exports more than tripled in early December",
+    "tone": "good",
+    "date": "2026-12-22",
+    "source": "JournalArta",
+    "url": "https://journalarta.com/en/2026/12/22/sk-hynix-rises-1-8-as-chip-exports-triple-and-memory-bookings-extend-to-2029/"
    },
    {
-    "what": "Memory stocks routed in broad AI/semis selloff after South Korean market rout",
-    "tone": "bad",
-    "date": "2026-11-05",
-    "source": "INDmoney",
-    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+    "what": "Plans KRW13.4T (~$10B) commitment to an AI/semiconductor fund in 2027; Seoul shares ~60% below 52-week high, ADRs -24% since July Nasdaq listing",
+    "tone": "neutral",
+    "date": "2026-12-24",
+    "source": "JournalArta",
+    "url": "https://journalarta.com/en/2026/12/24/sk-hynix-commit-10-billion-ai-fund-2027/"
    }
   ],
   "industries_served": [
@@ -139,8 +160,9 @@
   "sources": [
    "https://www.webull.com/news/15822865136734208",
    "https://www.koreatimes.co.kr/business/companies/20261028/sk-hynix-logs-record-q3-operating-profit-of-628-bil",
-   "https://www.storagenewsletter.com/2026/02/10/sk-hynix-fiscal-4q25-and-fy25-financial-results/",
-   "https://index.vn/en/news/sk-hynix-reports-first-quarter-2026-revenue-of-525763-trillion-won-operating-profit-of-376103-trillion-won-and-net-profit-of-403459-trillion-won"
+   "https://technode.global/prnasia/sk-hynix-announces-fy25-financial-results-posts-record-high-results-and-delivers-highest-shareholder-returns/",
+   "https://journalarta.com/en/2026/12/22/sk-hynix-rises-1-8-as-chip-exports-triple-and-memory-bookings-extend-to-2029/",
+   "https://journalarta.com/en/2026/12/24/sk-hynix-commit-10-billion-ai-fund-2027/"
   ]
  },
  {
@@ -154,7 +176,17 @@
   "gross_margin_prior_pct": 29.8,
   "op_margin_pct": 79.6,
   "op_margin_prior_pct": 7.6,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   175.3,
+   10.4,
+   null
+  ],
+  "op_margin_hist_pct": [
+   61.2,
+   -18.7,
+   -7.0
+  ],
+  "fcf_ttm_b": 17.37,
   "cash_b": 5.14,
   "debt_b": 0.0,
   "pre_revenue": false,
@@ -186,6 +218,13 @@
     "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results"
    },
    {
+    "what": "Fell ~7.6% after Micron warned of weaker near-term NAND demand; NAND wafer spot prices down ~half since October; shares ~70% below peak",
+    "tone": "bad",
+    "date": "2026-12-18",
+    "source": "Motley Fool",
+    "url": "https://fool.com/investing/2026/12/18/why-sandisk-keeps-falling"
+   },
+   {
     "what": "Stock fell ~22% in one day in AI/semis selloff; already ~56% below its high",
     "tone": "bad",
     "date": "2026-11-05",
@@ -201,23 +240,35 @@
   "bottleneck_note": "One of a handful of scaled NAND makers (vs Samsung, SK Hynix/Solidigm, Kioxia partner, Micron, YMTC); commodity product with low switching costs.",
   "sources": [
    "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
-   "https://www.sec.gov/Archives/edgar/data/0002023554/000162828026028879/sndkq3-26ex991xpressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/0002023554/000162828026053346/sndkq4-26ex991xpressrelease.htm",
+   "https://www.businesswire.com/news/home/20250814229961/en/Sandisk-Reports-Fiscal-Fourth-Quarter-2025-Financial-Results",
+   "https://fool.com/investing/2026/12/18/why-sandisk-keeps-falling",
    "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
   ]
  },
  {
   "ticker": "P",
-  "period": "Q2 FY27 (qtr ended Aug 2, 2026); TTM to Aug-26",
-  "rev_ttm_b": 4.26,
-  "rev_growth_ttm_pct": 27.2,
-  "rev_growth_q_pct": 37.7,
+  "period": "Q3 FY27 (qtr ended Nov 1, 2026); TTM to Oct-26",
+  "rev_ttm_b": 4.76,
+  "rev_growth_ttm_pct": 36.6,
+  "rev_growth_q_pct": 51.4,
   "organic_share": 1.0,
-  "gross_margin_pct": 68.4,
-  "gross_margin_prior_pct": 70.2,
-  "op_margin_pct": 5.3,
-  "op_margin_prior_pct": 0.6,
-  "fcf_ttm_b": 0.13,
-  "cash_b": 1.01,
+  "gross_margin_pct": 68.0,
+  "gross_margin_prior_pct": 72.3,
+  "op_margin_pct": 10.3,
+  "op_margin_prior_pct": 5.6,
+  "rev_growth_hist_pct": [
+   16.0,
+   11.9,
+   2.8
+  ],
+  "op_margin_hist_pct": [
+   null,
+   3.2,
+   3.1
+  ],
+  "fcf_ttm_b": 0.34,
+  "cash_b": 1.14,
   "debt_b": 0.0,
   "pre_revenue": false,
   "peak_cycle": false,
@@ -226,33 +277,32 @@
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 4.1,
+  "backlog_b": 4.2,
   "backlog_growth_pct": 44.0,
   "guidance": "raised",
-  "contracts_90d": [
-   {
-    "what": "Second top-five hyperscaler design win (DirectFlash)",
-    "value_b": null,
-    "date": "2026-08-10",
-    "source": "Everpure release",
-    "url": "https://www.placera.se/pressmeddelanden/everpure-everpure-announces-second-quarter-fiscal-2027-financial-results-20260826"
-   }
-  ],
-  "investments": "Capex rising ($101M in Q2); acquired 1touch ($125M cash). Subscription ARR $2.1B (+20%).",
+  "contracts_90d": [],
+  "investments": "Capex jumped to $178M in Q3 (vs $63M a year ago); acquired 1touch (~$125M); ~$67M buybacks in Q3. Subscription ARR $2.2B (+20%).",
   "news_90d": [
    {
-    "what": "Raised FY27 revenue guide to $5.03-5.07B from $4.41-4.51B, citing historic industry price increases",
+    "what": "Q3 revenue $1.46B (+51%, product +77%); raised FY27 revenue guide to $5.20-5.21B from $5.03-5.07B and non-GAAP op income to $1.08-1.09B",
     "tone": "good",
-    "date": "2026-08-26",
+    "date": "2026-11-18",
     "source": "Everpure release",
-    "url": "https://www.placera.se/pressmeddelanden/everpure-everpure-announces-second-quarter-fiscal-2027-financial-results-20260826"
+    "url": "https://www.morningstar.com/news/pr-newswire/20261118sf00932/everpure-announces-third-quarter-fiscal-2027-financial-results"
    },
    {
-    "what": "Free cash flow turned negative in Q2 (-$238M) on working capital/NAND costs",
+    "what": "GAAP gross margin fell to 68.0% from 72.3% as product mix and NAND costs weigh",
     "tone": "bad",
-    "date": "2026-08-26",
+    "date": "2026-11-18",
     "source": "Everpure release",
-    "url": "https://www.placera.se/pressmeddelanden/everpure-everpure-announces-second-quarter-fiscal-2027-financial-results-20260826"
+    "url": "https://www.morningstar.com/news/pr-newswire/20261118sf00932/everpure-announces-third-quarter-fiscal-2027-financial-results"
+   },
+   {
+    "what": "FCF recovered to $265M in Q3 (from -$238M in Q2)",
+    "tone": "good",
+    "date": "2026-11-18",
+    "source": "Everpure release",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261118sf00932/everpure-announces-third-quarter-fiscal-2027-financial-results"
    }
   ],
   "industries_served": [
@@ -263,8 +313,9 @@
   ],
   "bottleneck_note": "Leading all-flash array vendor with Evergreen subscription lock-in; competes with Dell, NetApp, HPE and hyperscaler in-house storage.",
   "sources": [
-   "https://www.placera.se/pressmeddelanden/everpure-everpure-announces-second-quarter-fiscal-2027-financial-results-20260826",
-   "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000015/pstg-ex991q4fy2026.htm"
+   "https://www.morningstar.com/news/pr-newswire/20261118sf00932/everpure-announces-third-quarter-fiscal-2027-financial-results",
+   "https://www.metatrader.com/tr/news/1251770-pstg-beats-on-q4-earnings--sales-enters-fy27-with-hyperscale",
+   "https://stockanalysis.com/quote/fra/6PU/financials"
   ]
  },
  {
@@ -278,6 +329,16 @@
   "gross_margin_prior_pct": 51.6,
   "op_margin_pct": 44.4,
   "op_margin_prior_pct": 32.8,
+  "rev_growth_hist_pct": [
+   15.6,
+   2.6,
+   30.2
+  ],
+  "op_margin_hist_pct": [
+   34.6,
+   31.9,
+   32.8
+  ],
   "fcf_ttm_b": null,
   "cash_b": 14.8,
   "debt_b": null,
@@ -302,11 +363,18 @@
     "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm"
    },
    {
-    "what": "Shares fell ~3% on narrow revenue miss vs consensus",
-    "tone": "bad",
-    "date": "2026-10-15",
-    "source": "Beancount analysis",
-    "url": "https://beancount.io/blog/2026/10/20/asml-fy2026-q3-earnings-analysis"
+    "what": "Goldman Sachs forecast ~40% WFE spending growth in 2026 and 2027; Lam +6%, KLA +5%, AMAT +5%, ASML +4% that day",
+    "tone": "good",
+    "date": "2026-12-03",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment"
+   },
+   {
+    "what": "Completed share buyback program announced Jan 2026 (last trades Dec 14-18, ~EUR457M that week)",
+    "tone": "neutral",
+    "date": "2026-12-18",
+    "source": "GlobeNewswire via Morningstar",
+    "url": "https://www.morningstar.com/news/globe-newswire/1001329267/asml-reports-transactions-and-completion-of-its-current-share-buyback-program"
    }
   ],
   "industries_served": [
@@ -318,23 +386,34 @@
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm",
    "https://beancount.io/blog/2026/10/20/asml-fy2026-q3-earnings-analysis",
-   "https://www.asml.com/en/news/press-releases/2026/q1-2026-financial-results"
+   "https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf",
+   "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment"
   ]
  },
  {
   "ticker": "AMAT",
-  "period": "FQ3 FY26 (qtr ended Jul 26, 2026); TTM to Jul-26 (FQ4 FY26 due mid-Nov)",
-  "rev_ttm_b": 30.84,
-  "rev_growth_ttm_pct": 7.8,
-  "rev_growth_q_pct": 24.8,
+  "period": "FQ4 FY26 (qtr ended Oct 25, 2026); TTM = FY26",
+  "rev_ttm_b": 34.45,
+  "rev_growth_ttm_pct": 21.4,
+  "rev_growth_q_pct": 53.1,
   "organic_share": 1.0,
-  "gross_margin_pct": 50.3,
-  "gross_margin_prior_pct": 48.8,
-  "op_margin_pct": 33.7,
-  "op_margin_prior_pct": 30.6,
-  "fcf_ttm_b": null,
-  "cash_b": 9.23,
-  "debt_b": 6.54,
+  "gross_margin_pct": 50.4,
+  "gross_margin_prior_pct": 48.0,
+  "op_margin_pct": 35.1,
+  "op_margin_prior_pct": 25.2,
+  "rev_growth_hist_pct": [
+   21.4,
+   4.4,
+   2.5
+  ],
+  "op_margin_hist_pct": [
+   32.2,
+   29.2,
+   28.9
+  ],
+  "fcf_ttm_b": 6.2,
+  "cash_b": 9.34,
+  "debt_b": 6.53,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -347,28 +426,35 @@
   "guidance": "raised",
   "contracts_90d": [
    {
-    "what": "Three new EPIC Center R&D partnerships (Broadcom, UC Berkeley, SCREEN SPE)",
+    "what": "Four new EPIC Center partners incl. Intel (founding) and KIOXIA; accelerated purchase to lift Besi stake to ~20%",
     "value_b": null,
-    "date": "2026-08-13",
+    "date": "2026-11-12",
     "source": "Applied Materials release",
-    "url": "https://www.appliedmaterials.com/us/en/newsroom/press-releases/081326-applied-materials-announces-third-quarter-2026-results.html"
+    "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
    }
   ],
-  "investments": "Adding manufacturing capacity for demand through decade end, incl. $500M Singapore Tampines campus; R&D $1.1B/qtr (~12% of revenue).",
+  "investments": "FY26 R&D $4.18B (~12% of revenue); FQ4 capex $684M; plans to double systems output from Q4-26 levels by 2028; raising Besi stake to ~20%.",
   "news_90d": [
    {
-    "what": "FQ4 guide $10.25B (+/-0.5B); raised CY26 Semiconductor Systems outlook; China share fell to 28% from 35%",
+    "what": "Record FQ4 revenue $10.4B (+53%), GAAP op margin 35.1%; FQ1 guide $11.1B +/- $0.5B; China share down to 25%",
     "tone": "good",
-    "date": "2026-08-13",
+    "date": "2026-11-12",
     "source": "Applied Materials release",
-    "url": "https://www.appliedmaterials.com/us/en/newsroom/press-releases/081326-applied-materials-announces-third-quarter-2026-results.html"
+    "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
    },
    {
-    "what": "Semis selloff: Philadelphia Semiconductor Index fell ~12% in a day",
+    "what": "CEO reiterated WFE spending to rise >30% in 2027 at UBS conference",
+    "tone": "good",
+    "date": "2026-12-02",
+    "source": "24/7 Wall St",
+    "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/"
+   },
+   {
+    "what": "Recorded $253M settlement with Commerce Dept (BIS) over export-control compliance",
     "tone": "bad",
-    "date": "2026-11-05",
-    "source": "INDmoney",
-    "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+    "date": "2026-11-12",
+    "source": "Applied Materials release",
+    "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
    }
   ],
   "industries_served": [
@@ -380,7 +466,8 @@
   ],
   "bottleneck_note": "Largest WFE supplier with broadest deposition/materials-engineering portfolio; competes with Lam, Tokyo Electron, KLA.",
   "sources": [
-   "https://www.appliedmaterials.com/us/en/newsroom/press-releases/081326-applied-materials-announces-third-quarter-2026-results.html"
+   "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
+   "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/"
   ]
  },
  {
@@ -394,7 +481,17 @@
   "gross_margin_prior_pct": 50.4,
   "op_margin_pct": 40.0,
   "op_margin_prior_pct": 34.4,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   26.0,
+   23.7,
+   -14.5
+  ],
+  "op_margin_hist_pct": [
+   35.3,
+   32.0,
+   28.6
+  ],
+  "fcf_ttm_b": 6.54,
   "cash_b": 7.44,
   "debt_b": 3.73,
   "pre_revenue": false,
@@ -408,14 +505,21 @@
   "backlog_growth_pct": null,
   "guidance": "none",
   "contracts_90d": [],
-  "investments": "R&D $666M/qtr (~8% of revenue); capex $258M in quarter.",
+  "investments": "R&D $666M/qtr (~8% of revenue); capex $258M in quarter. Preliminary view: 2027 WFE >$200B.",
   "news_90d": [
    {
     "what": "Sep-qtr revenue $8.22B (+54%); Dec-qtr guide $8.60B; China 35% of revenue",
     "tone": "good",
-    "date": null,
+    "date": "2026-10-21",
     "source": "SEC 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm"
+   },
+   {
+    "what": "Goldman Sachs forecast ~40% WFE spending growth in 2026 and 2027; Lam +6%, KLA +5%, AMAT +5%, ASML +4% that day",
+    "tone": "good",
+    "date": "2026-12-03",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment"
    },
    {
     "what": "Semis selloff: Philadelphia Semiconductor Index fell ~12% in a day",
@@ -434,7 +538,9 @@
   "bottleneck_note": "Etch/deposition leader, dominant in high-aspect-ratio NAND etch; competes with Applied Materials and Tokyo Electron.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm",
-   "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000033/lrcx_exhibitx991xq4x2026.htm"
+   "https://www.sec.gov/Archives/edgar/data/0000707549/000070754926000033/lrcx_exhibitx991xq4x2026.htm",
+   "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment",
+   "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/"
   ]
  },
  {
@@ -448,6 +554,16 @@
   "gross_margin_prior_pct": 61.3,
   "op_margin_pct": 45.0,
   "op_margin_prior_pct": 41.7,
+  "rev_growth_hist_pct": [
+   11.7,
+   23.9,
+   -6.5
+  ],
+  "op_margin_hist_pct": [
+   41.7,
+   39.3,
+   null
+  ],
   "fcf_ttm_b": 4.04,
   "cash_b": 4.74,
   "debt_b": 5.72,
@@ -462,7 +578,7 @@
   "backlog_growth_pct": null,
   "guidance": "none",
   "contracts_90d": [],
-  "investments": "R&D $395M/qtr (~10% of revenue); 10-for-1 stock split effective Jun 2026.",
+  "investments": "R&D $395M/qtr (~10% of revenue); 10-for-1 stock split effective Jun 2026. Expects 2027 WFE >$200B.",
   "news_90d": [
    {
     "what": "FQ1 revenue $4.14B (+29%); Dec-qtr guide $4.7B (+/-0.2B)",
@@ -470,6 +586,13 @@
     "date": null,
     "source": "SEC 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0000319201/000031920126000032/exhibit991earningsrelease0.htm"
+   },
+   {
+    "what": "Goldman Sachs forecast ~40% WFE spending growth in 2026 and 2027; Lam +6%, KLA +5%, AMAT +5%, ASML +4% that day",
+    "tone": "good",
+    "date": "2026-12-03",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment"
    },
    {
     "what": "Semis selloff: Philadelphia Semiconductor Index fell ~12% in a day",
@@ -488,7 +611,8 @@
   "bottleneck_note": "Dominant process-control/inspection supplier (majority share), highest margins in WFE; competitors Applied Materials, Onto, Hitachi High-Tech.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0000319201/000031920126000032/exhibit991earningsrelease0.htm",
-   "https://www.placera.se/pressmeddelanden/kla-corporation-reports-fiscal-2026-fourth-quarter-and-full-year-results-20260728"
+   "https://www.sec.gov/Archives/edgar/data/0000319201/000031920126000024/exhibit991earningsrelease7.htm",
+   "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment"
   ]
  },
  {
@@ -502,6 +626,16 @@
   "gross_margin_prior_pct": 58.4,
   "op_margin_pct": 30.8,
   "op_margin_prior_pct": 18.9,
+  "rev_growth_hist_pct": [
+   13.1,
+   5.4,
+   -15.2
+  ],
+  "op_margin_hist_pct": [
+   20.4,
+   21.1,
+   null
+  ],
   "fcf_ttm_b": 1.02,
   "cash_b": 0.62,
   "debt_b": 0.0,
@@ -521,16 +655,23 @@
    {
     "what": "Q3 revenue $1.31B (+70%) beat high end of guidance; memory test records; robotics turned profitable",
     "tone": "good",
-    "date": null,
+    "date": "2026-10-27",
     "source": "SEC 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0000097210/000119312526434981/ter-ex99_1.htm"
    },
    {
-    "what": "Q4 guide $1.25-1.35B, roughly flat sequentially",
-    "tone": "neutral",
-    "date": null,
-    "source": "SEC 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000097210/000119312526434981/ter-ex99_1.htm"
+    "what": "Shares fell ~6.6% after Q3 despite beat; Q4 guide ~$1.3B midpoint (~+20% YoY)",
+    "tone": "bad",
+    "date": "2026-10-27",
+    "source": "StockStory",
+    "url": "https://stockstory.org/us/stocks/nasdaq/ter/news/earnings/teradyne-nasdaqter-exceeds-q3-expectations-but-stock-drops"
+   },
+   {
+    "what": "Launched Magnum E2 memory tester for next-gen DRAM/NAND in AI/HPC",
+    "tone": "good",
+    "date": "2026-09-29",
+    "source": "Teradyne release via Finviz",
+    "url": "https://finviz.com/news/396542/teradyne-announces-magnum-e2-to-address-next-generation-memory-test-demands-driven-by-ai-and-high-performance-computing"
    }
   ],
   "industries_served": [
@@ -542,23 +683,34 @@
   "bottleneck_note": "ATE duopoly with Advantest (Advantest stronger in GPU/HBM test); robotics faces many competitors.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0000097210/000119312526434981/ter-ex99_1.htm",
-   "https://www.sec.gov/Archives/edgar/data/97210/000119312526034348/ter-ex99_1.htm"
+   "https://www.sec.gov/Archives/edgar/data/97210/000119312526034348/ter-ex99_1.htm",
+   "https://stockstory.org/us/stocks/nasdaq/ter/news/earnings/teradyne-nasdaqter-exceeds-q3-expectations-but-stock-drops"
   ]
  },
  {
   "ticker": "SNPS",
-  "period": "FQ3 FY26 (qtr ended Jul 31, 2026); TTM to Jul-26 (FQ4 due early Dec)",
-  "rev_ttm_b": 9.42,
-  "rev_growth_ttm_pct": 46.3,
-  "rev_growth_q_pct": 42.4,
-  "organic_share": 0.1,
-  "gross_margin_pct": 72.6,
-  "gross_margin_prior_pct": 78.1,
-  "op_margin_pct": 14.4,
-  "op_margin_prior_pct": 9.5,
-  "fcf_ttm_b": null,
-  "cash_b": 3.61,
-  "debt_b": 10.04,
+  "period": "FQ4 FY26 (qtr ended Oct 31, 2026); TTM = FY26",
+  "rev_ttm_b": 9.77,
+  "rev_growth_ttm_pct": 38.6,
+  "rev_growth_q_pct": 15.9,
+  "organic_share": 0.2,
+  "gross_margin_pct": 74.4,
+  "gross_margin_prior_pct": 71.0,
+  "op_margin_pct": 13.3,
+  "op_margin_prior_pct": 5.4,
+  "rev_growth_hist_pct": [
+   38.6,
+   15.1,
+   null
+  ],
+  "op_margin_hist_pct": [
+   10.5,
+   13.0,
+   null
+  ],
+  "fcf_ttm_b": 3.04,
+  "cash_b": 3.6,
+  "debt_b": 10.03,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -566,25 +718,32 @@
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": null,
+  "backlog_b": 14.0,
   "backlog_growth_pct": null,
-  "guidance": "raised",
+  "guidance": "maintained",
   "contracts_90d": [],
-  "investments": "R&D $720M/qtr (~29% of revenue); $2.0B private-placement equity raised in FY26; repaid $3.5B debt; divested Optical Solutions and Processor IP.",
+  "investments": "FY27 capex plan ~$500M (FY26 $258M); FY27 FCF target ~$3.1B; $2.0B private-placement equity raised in FY26; repaid ~$3.5B debt; divested Optical Solutions and Processor IP.",
   "news_90d": [
    {
-    "what": "Raised FY26 revenue guide to $9.69-9.74B and FCF to ~$2.6B; Q3 beat high end of guidance",
+    "what": "FQ4 revenue $2.61B (+16%) beat; record ~$14B backlog (+$3B QoQ); FY27 guide $11.1-11.2B (~+14%), Q1 guide above consensus; shares +7% after hours",
     "tone": "good",
-    "date": "2026-08-26",
+    "date": "2026-12-08",
     "source": "SEC 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526368620/d157153dex991.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm"
    },
    {
-    "what": "FY26 restructuring charges guided to $380-410M",
+    "what": "Q4 GAAP net income fell to $162M from $449M a year earlier (Ansys amortization, restructuring)",
     "tone": "bad",
-    "date": "2026-08-26",
-    "source": "SEC 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526368620/d157153dex991.htm"
+    "date": "2026-12-08",
+    "source": "CoinCentral",
+    "url": "https://coincentral.com/synopsys-snps-stock-rises-7-as-first-quarter-outlook-tops-estimates/"
+   },
+   {
+    "what": "Guidance assumes no new export-control or Entity List changes; stock still ~11% down in 2026",
+    "tone": "neutral",
+    "date": "2026-12-09",
+    "source": "CoinCentral",
+    "url": "https://coincentral.com/synopsys-snps-stock-rises-7-as-first-quarter-outlook-tops-estimates/"
    }
   ],
   "industries_served": [
@@ -596,7 +755,8 @@
   ],
   "bottleneck_note": "EDA duopoly with Cadence (Siemens EDA distant third) plus Ansys simulation; very high switching costs.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526368620/d157153dex991.htm"
+   "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm",
+   "https://coincentral.com/synopsys-snps-stock-rises-7-as-first-quarter-outlook-tops-estimates/"
   ]
  },
  {
@@ -610,6 +770,16 @@
   "gross_margin_prior_pct": 86.4,
   "op_margin_pct": 26.2,
   "op_margin_prior_pct": 31.8,
+  "rev_growth_hist_pct": [
+   14.1,
+   13.5,
+   14.8
+  ],
+  "op_margin_hist_pct": [
+   28.2,
+   29.1,
+   30.6
+  ],
   "fcf_ttm_b": null,
   "cash_b": 1.45,
   "debt_b": 2.63,
@@ -639,6 +809,13 @@
     "date": "2026-10-26",
     "source": "SEC 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm"
+   },
+   {
+    "what": "Renesas reported major engineering productivity gains using Cadence agentic AI on automotive designs",
+    "tone": "good",
+    "date": "2026-12-16",
+    "source": "Business Wire via Morningstar",
+    "url": "https://www.morningstar.com/news/business-wire/20261216560266/cadence-agentic-ai-delivers-major-engineering-productivity-gains-for-renesas-automotive-designs"
    }
   ],
   "industries_served": [
@@ -650,7 +827,9 @@
   ],
   "bottleneck_note": "EDA duopoly with Synopsys (Siemens EDA third); deep workflow lock-in and subscription model.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm"
+   "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm",
+   "https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Financial-Results/default.aspx",
+   "https://www.morningstar.com/news/business-wire/20261216560266/cadence-agentic-ai-delivers-major-engineering-productivity-gains-for-renesas-automotive-designs"
   ]
  }
 ]

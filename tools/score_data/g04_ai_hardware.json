@@ -3,14 +3,24 @@
   "ticker": "ANET",
   "period": "Q3 FY26 (Sep-26)",
   "rev_ttm_b": 11.89,
-  "rev_growth_ttm_pct": null,
+  "rev_growth_ttm_pct": 40.7,
   "rev_growth_q_pct": 58.5,
   "organic_share": 1.0,
   "gross_margin_pct": 63.6,
   "gross_margin_prior_pct": 64.6,
   "op_margin_pct": 44.9,
   "op_margin_prior_pct": 42.4,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   28.6,
+   19.5,
+   33.8
+  ],
+  "op_margin_hist_pct": [
+   42.8,
+   42.1,
+   38.5
+  ],
+  "fcf_ttm_b": 5.02,
   "cash_b": 14.36,
   "debt_b": 0.0,
   "pre_revenue": false,
@@ -22,7 +32,7 @@
   "top3_customers_pct": null,
   "backlog_b": 6.84,
   "backlog_growth_pct": null,
-  "guidance": null,
+  "guidance": "maintained",
   "contracts_90d": [],
   "investments": "R&D about 13% of revenue ($487M in Q3); light capex ($185M over 9M); 9M FCF about $3.8B.",
   "news_90d": [
@@ -32,6 +42,20 @@
     "date": "2026-11-03",
     "source": "Arista 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm"
+   },
+   {
+    "what": "Set 2027 outlook of 38-40% revenue growth (about $18.5B), with AI networking revenue seen doubling to about $7B; reaffirmed at UBS conference Dec 1",
+    "tone": "good",
+    "date": "2026-11-03",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/arista-networks-just-guided-to-18-5-billion-in-2027-sales-can-its-margins-keep-up"
+   },
+   {
+    "what": "2027 gross margin guided to 62-64%, lower end tied to more sales to the largest cloud buyers; inventory up to $3.2B",
+    "tone": "neutral",
+    "date": "2026-12-01",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/arista-networks-just-guided-to-18-5-billion-in-2027-sales-can-its-margins-keep-up"
    }
   ],
   "industries_served": [
@@ -44,21 +68,33 @@
   "bottleneck_note": "Leading merchant data-center Ethernet switch vendor with EOS software lock-in; competes with Nvidia Spectrum-X, Cisco, Juniper/HPE and white-box ODMs; hyperscaler concentration.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm",
-   "https://247wallst.com/cards/arista-networks-q3-2026-earnings-anet-01m6hm6v5atgmt0qczy1xw4ymp"
+   "https://247wallst.com/cards/arista-networks-q3-2026-earnings-anet-01m6hm6v5atgmt0qczy1xw4ymp",
+   "https://stockanalysis.com/stocks/anet/financials/",
+   "https://www.tikr.com/blog/arista-networks-just-guided-to-18-5-billion-in-2027-sales-can-its-margins-keep-up"
   ]
  },
  {
   "ticker": "ALAB",
   "period": "Q3 FY26 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
+  "rev_ttm_b": 1.56,
+  "rev_growth_ttm_pct": 115.0,
   "rev_growth_q_pct": 153.7,
   "organic_share": 1.0,
   "gross_margin_pct": 72.3,
   "gross_margin_prior_pct": 76.2,
   "op_margin_pct": 30.6,
   "op_margin_prior_pct": 24.0,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   115.1,
+   242.2,
+   45.0
+  ],
+  "op_margin_hist_pct": [
+   20.3,
+   -29.3,
+   -25.5
+  ],
+  "fcf_ttm_b": 0.28,
   "cash_b": 1.38,
   "debt_b": 0.0,
   "pre_revenue": false,
@@ -80,6 +116,13 @@
     "date": null,
     "source": "Astera 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm"
+   },
+   {
+    "what": "CFO said at Barclays conference that customer demand is unchanged; Scorpio switch line at about $1B run rate, backlog gives visibility into 2027",
+    "tone": "good",
+    "date": "2026-12-14",
+    "source": "Journal Arta",
+    "url": "https://journalarta.com/en/2026/12/14/astera-labs-says-customer-demand-shows-no-meaningful/"
    }
   ],
   "industries_served": [
@@ -88,24 +131,36 @@
   ],
   "bottleneck_note": "Key supplier of PCIe/CXL retimers and AI scale-up fabric switches; competes with Broadcom, Marvell, Nvidia NVLink and in-house hyperscaler silicon; high customer concentration.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm"
+   "https://www.sec.gov/Archives/edgar/data/0001736297/000173629726000044/q326exhibit991.htm",
+   "https://stockanalysis.com/stocks/alab/financials/",
+   "https://journalarta.com/en/2026/12/14/astera-labs-says-customer-demand-shows-no-meaningful/"
   ],
   "rev_size_est_b": 2.2
  },
  {
   "ticker": "CRDO",
-  "period": "Q1 FY27 (Aug-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 114.7,
+  "period": "Q2 FY27 (Oct-26)",
+  "rev_ttm_b": 1.86,
+  "rev_growth_ttm_pct": 134.0,
+  "rev_growth_q_pct": 101.6,
   "organic_share": null,
-  "gross_margin_pct": 64.5,
-  "gross_margin_prior_pct": 67.4,
-  "op_margin_pct": 25.2,
-  "op_margin_prior_pct": 27.2,
-  "fcf_ttm_b": null,
-  "cash_b": 0.76,
-  "debt_b": null,
+  "gross_margin_pct": 63.9,
+  "gross_margin_prior_pct": 67.5,
+  "op_margin_pct": 26.7,
+  "op_margin_prior_pct": 29.4,
+  "rev_growth_hist_pct": [
+   205.7,
+   126.3,
+   4.8
+  ],
+  "op_margin_hist_pct": [
+   33.3,
+   8.5,
+   -19.2
+  ],
+  "fcf_ttm_b": 0.44,
+  "cash_b": 0.87,
+  "debt_b": 0.0,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -117,14 +172,21 @@
   "backlog_growth_pct": null,
   "guidance": null,
   "contracts_90d": [],
-  "investments": "R&D about 24% of revenue ($115M in FQ1); acquired DustPhotonics (silicon photonics) for about $750M, closed in FQ1 (goodwill up about $894M).",
+  "investments": "R&D about 24% of revenue ($128M in FQ2); DustPhotonics (silicon photonics, about $750M) closed in FQ1, goodwill now about $987M; targets ZeroFlap optics as a second $1B business.",
   "news_90d": [
    {
-    "what": "FQ1 revenue up about 115% to $479M; FQ2 guide $525-535M",
+    "what": "FQ2 revenue up about 102% to $540M (GAAP op margin 26.7%); FQ3 guide $645-655M; FY27 growth seen above 85%",
     "tone": "good",
-    "date": null,
+    "date": "2026-12-01",
     "source": "Credo 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026059795/credoq12027ex-991.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026076473/credoq22027ex-991.htm"
+   },
+   {
+    "what": "Shares fell more than 11% premarket after results despite the beat; management flagged lower initial margins on new optics and heavy reliance on xAI for AEC demand",
+    "tone": "bad",
+    "date": "2026-12-02",
+    "source": "Benzinga via Webull",
+    "url": "https://www.webull.com/news/16023814204449792"
    },
    {
     "what": "Completed DustPhotonics acquisition, adding silicon photonics PICs",
@@ -139,25 +201,36 @@
    "cloud/hyperscale",
    "networking equipment"
   ],
-  "bottleneck_note": "Dominant active electrical cable (AEC) supplier plus SerDes/optical DSPs; competes with Marvell, Broadcom and optics substitution; few hyperscaler customers.",
+  "bottleneck_note": "Dominant active electrical cable (AEC) supplier plus SerDes/optical DSPs and new silicon-photonics optics; competes with Marvell, Broadcom and optics substitution; heavy concentration (xAI cited as main AEC demand driver).",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026059795/credoq12027ex-991.htm",
-   "https://rallies.ai/news/credo-to-acquire-dustphotonics-for-750m-targets-500m-optical-revenue-in-fy2027"
+   "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026076473/credoq22027ex-991.htm",
+   "https://www.webull.com/news/16023814204449792",
+   "https://stockanalysis.com/stocks/crdo/financials/"
   ],
   "rev_size_est_b": 1.8
  },
  {
   "ticker": "COHR",
   "period": "Q1 FY27 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
+  "rev_ttm_b": 7.91,
+  "rev_growth_ttm_pct": 30.8,
   "rev_growth_q_pct": 49.9,
   "organic_share": 1.0,
   "gross_margin_pct": 39.1,
   "gross_margin_prior_pct": 36.6,
   "op_margin_pct": 15.9,
   "op_margin_prior_pct": 16.4,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   22.5,
+   23.4,
+   -8.8
+  ],
+  "op_margin_hist_pct": [
+   12.7,
+   9.5,
+   2.6
+  ],
+  "fcf_ttm_b": -1.83,
   "cash_b": 1.75,
   "debt_b": 4.0,
   "pre_revenue": false,
@@ -186,6 +259,13 @@
     "date": null,
     "source": "Coherent release via Finviz",
     "url": "https://finviz.com/news/415844/coherent-corp-reports-first-quarter-fiscal-2027-results"
+   },
+   {
+    "what": "BofA upgraded to Buy after management raised its 2028 gross margin target to above 45% and said hyperscaler bookings reach into 2028; $2B buyback in place",
+    "tone": "good",
+    "date": "2026-12-14",
+    "source": "Finviz",
+    "url": "https://finviz.com/news/433244/why-is-coherent-stock-climbing-today"
    }
   ],
   "industries_served": [
@@ -197,22 +277,34 @@
   ],
   "bottleneck_note": "Top-tier vertically integrated optical transceiver and indium-phosphide laser maker; competes with Lumentum, InnoLight, Eoptolink and Broadcom.",
   "sources": [
-   "https://finviz.com/news/415844/coherent-corp-reports-first-quarter-fiscal-2027-results"
+   "https://finviz.com/news/415844/coherent-corp-reports-first-quarter-fiscal-2027-results",
+   "https://stockanalysis.com/stocks/cohr/financials/",
+   "https://finviz.com/news/433244/why-is-coherent-stock-climbing-today"
   ],
   "rev_size_est_b": 7
  },
  {
   "ticker": "LITE",
   "period": "Q1 FY27 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
+  "rev_ttm_b": 3.74,
+  "rev_growth_ttm_pct": 103.0,
   "rev_growth_q_pct": 136.5,
   "organic_share": 1.0,
   "gross_margin_pct": 51.0,
   "gross_margin_prior_pct": 34.0,
   "op_margin_pct": 28.5,
   "op_margin_prior_pct": 1.3,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   83.2,
+   21.0,
+   -23.1
+  ],
+  "op_margin_hist_pct": [
+   17.4,
+   -10.9,
+   -31.9
+  ],
+  "fcf_ttm_b": 0.3,
   "cash_b": 1.98,
   "debt_b": 1.4,
   "pre_revenue": false,
@@ -234,8 +326,15 @@
     "url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx"
    }
   ],
-  "investments": "R&D about 15% of revenue ($192M in FQ1); expanding EML/laser capacity.",
+  "investments": "R&D about 15% of revenue ($192M in FQ1); expanding EML/laser capacity; FY26 capex $451M. FY26 GAAP net loss $6.94B from a one-off non-cash $7.76B loss on settling convertible notes in stock (non-operating; operating income $525M).",
   "news_90d": [
+   {
+    "what": "Marvell agreed to buy Lumentum in an all-stock deal (4.5 Marvell shares per share, about $115B enterprise value, ~24% premium); Lumentum holders to own about 33%; close expected 1H 2028",
+    "tone": "good",
+    "date": "2026-11-02",
+    "source": "Light Reading",
+    "url": "https://lightreading.com/ai-machine-learning/marvell-strikes-115b-deal-for-lumentum"
+   },
    {
     "what": "FQ1 revenue up 137% to $1.26B; GAAP gross margin 51% vs 34%; FQ2 guide $1.575-1.625B",
     "tone": "good",
@@ -253,23 +352,36 @@
   ],
   "bottleneck_note": "Supply-constrained leader in EML lasers and a key co-packaged optics supplier; competes with Coherent, Broadcom and Asian laser makers; few large customers.",
   "sources": [
-   "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx"
+   "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+   "https://lightreading.com/ai-machine-learning/marvell-strikes-115b-deal-for-lumentum",
+   "https://sec-api.io/insights/financial-analysis-of-lumentum-fiscal-2026",
+   "https://www.storagenewsletter.com/2026/12/02/lumentum-fiscal-1q27-financial-results/"
   ],
   "rev_size_est_b": 4.5
  },
  {
   "ticker": "CIEN",
-  "period": "Q3 FY26 (Aug-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 37.0,
+  "period": "Q4 FY26 (Oct-26)",
+  "rev_ttm_b": 6.47,
+  "rev_growth_ttm_pct": 35.6,
+  "rev_growth_q_pct": 33.0,
   "organic_share": 1.0,
-  "gross_margin_pct": 45.4,
-  "gross_margin_prior_pct": 41.3,
-  "op_margin_pct": 18.0,
-  "op_margin_prior_pct": 6.0,
-  "fcf_ttm_b": null,
-  "cash_b": 2.63,
+  "gross_margin_pct": 40.5,
+  "gross_margin_prior_pct": 42.7,
+  "op_margin_pct": 13.2,
+  "op_margin_prior_pct": 0.8,
+  "rev_growth_hist_pct": [
+   35.6,
+   18.8,
+   -8.5
+  ],
+  "op_margin_hist_pct": [
+   14.9,
+   6.5,
+   4.8
+  ],
+  "fcf_ttm_b": 0.68,
+  "cash_b": 2.35,
   "debt_b": 3.23,
   "pre_revenue": false,
   "peak_cycle": false,
@@ -282,14 +394,21 @@
   "backlog_growth_pct": null,
   "guidance": "raised",
   "contracts_90d": [],
-  "investments": "R&D about 14% of revenue ($237M); 9M capex $195M; total debt roughly doubled to $3.2B since Nov-25.",
+  "investments": "R&D about 15% of revenue ($944M in FY26); FY26 capex $260M; new $5B buyback authorization; long-term debt $3.2B.",
   "news_90d": [
    {
-    "what": "FQ3 revenue up 37% to $1.67B; FY26 revenue outlook raised to $6.42B",
+    "what": "FQ4 revenue up 33% to $1.80B; FY26 revenue up 36% to $6.47B; FY27 outlook $8.6B (about +33%); new $5B buyback",
     "tone": "good",
-    "date": null,
-    "source": "Ciena 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026060245/ex9912026q3earningspressre.htm"
+    "date": "2026-12-10",
+    "source": "Ciena release via Finviz",
+    "url": "https://finviz.com/news/432166/ciena-reports-fiscal-fourth-quarter-2026-and-year-end-financial-results"
+   },
+   {
+    "what": "Shares fell about 6% premarket as adjusted EPS missed and an inventory charge cut GAAP gross margin to 40.5%",
+    "tone": "bad",
+    "date": "2026-12-10",
+    "source": "InsiderFinance",
+    "url": "https://www.insiderfinance.io/news/ciena-q4-revenue-rises-33-shares-fall-premarket"
    }
   ],
   "industries_served": [
@@ -299,27 +418,38 @@
    "submarine networks",
    "government"
   ],
-  "bottleneck_note": "Leading coherent optical (WaveLogic) and DCI vendor; competes with Nokia/Infinera, Cisco/Acacia, Huawei; two customers are 41.7% of revenue.",
+  "bottleneck_note": "Leading coherent optical (WaveLogic) and DCI vendor; competes with Nokia/Infinera, Cisco/Acacia, Huawei; two customers are about 42% of FQ4 revenue.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026060245/ex9912026q3earningspressre.htm",
-   "https://goldesel.de/aktien/news/ciena-ubertrifft-q3-erwartungen-und-hebt-fy26-umsatzprognose-auf-642-mrd-dollar"
+   "https://finviz.com/news/432166/ciena-reports-fiscal-fourth-quarter-2026-and-year-end-financial-results",
+   "https://www.insiderfinance.io/news/ciena-q4-revenue-rises-33-shares-fall-premarket",
+   "https://stockanalysis.com/stocks/cien/financials/"
   ],
   "rev_size_est_b": 6
  },
  {
   "ticker": "CBRS",
-  "period": "Q2 FY26 (Jun-26); Q3 due 2026-11-12",
-  "rev_ttm_b": null,
+  "period": "Q3 FY26 (Sep-26)",
+  "rev_ttm_b": 0.76,
   "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 74.4,
+  "rev_growth_q_pct": 55.3,
   "organic_share": 1.0,
-  "gross_margin_pct": 14.2,
-  "gross_margin_prior_pct": 31.1,
-  "op_margin_pct": -265.0,
-  "op_margin_prior_pct": -55.4,
+  "gross_margin_pct": 20.0,
+  "gross_margin_prior_pct": 40.6,
+  "op_margin_pct": -106.3,
+  "op_margin_prior_pct": -19.5,
+  "rev_growth_hist_pct": [
+   75.7,
+   268.6,
+   219.9
+  ],
+  "op_margin_hist_pct": [
+   -28.6,
+   -35.0,
+   -170.1
+  ],
   "fcf_ttm_b": null,
-  "cash_b": 7.92,
-  "debt_b": 0.92,
+  "cash_b": 7.36,
+  "debt_b": 0.83,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -327,25 +457,25 @@
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 25.4,
+  "backlog_b": 26.1,
   "backlog_growth_pct": null,
   "guidance": "raised",
   "contracts_90d": [],
-  "investments": "R&D larger than revenue ($320M in Q2); 6M capex $549M for inference cloud build; IPO proceeds give about $8.6B of liquidity.",
+  "investments": "R&D about 84% of revenue ($178M in Q3); 9M capex $1.05B and 9M operating cash flow -$389M for inference cloud build; about 700 MW of data center capacity under contract; IPO in May 2026 raised about $6.4B.",
   "news_90d": [
    {
-    "what": "Shares fell more than 10% after Q2 results on soft Q3 guidance despite FY core revenue raise",
+    "what": "Q3 GAAP revenue up 55% to $211M (core +70% to $231M) but below estimates; GAAP gross margin fell to 20%",
     "tone": "bad",
-    "date": null,
-    "source": "Chartmill",
-    "url": "https://www.chartmill.com/news/CBRS/Chartmill-50195-Cerebras-Systems-NASDAQCBRS-Earnings-Beat-Overshadowed-by-Soft-Guidance-Shares-Fall-Over-10"
+    "date": "2026-11-12",
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/cerebras-q3-2026-earnings-revenue-miss/"
    },
    {
-    "what": "Q3 FY26 results scheduled for Nov 12, 2026",
-    "tone": "neutral",
-    "date": null,
-    "source": "Cerebras",
-    "url": "https://www.cerebras.ai/press-release/cerebras-systems-announces-date-of-third-quarter-2026-financial-results-3384934"
+    "what": "Raised FY26 core revenue outlook to $940-960M; Q4 core revenue guide $310-330M; backlog $26.1B",
+    "tone": "good",
+    "date": "2026-11-12",
+    "source": "Cerebras 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm"
    }
   ],
   "industries_served": [
@@ -356,22 +486,34 @@
   ],
   "bottleneck_note": "Only wafer-scale AI processor vendor, differentiated on inference speed; competes with Nvidia, AMD, Groq and custom ASICs; extreme concentration (G42/MBZUAI, OpenAI, AWS).",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0002021728/000162828026056186/cbrsannouncesfinancialresu.htm"
+   "https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm",
+   "https://cryptobriefing.com/cerebras-q3-2026-earnings-revenue-miss/",
+   "https://stockanalysis.com/stocks/cbrs/financials/"
   ],
   "rev_size_est_b": 0.8
  },
  {
   "ticker": "SMCI",
   "period": "Q1 FY27 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
+  "rev_ttm_b": 53.99,
+  "rev_growth_ttm_pct": 156.5,
   "rev_growth_q_pct": 297.5,
   "organic_share": 1.0,
   "gross_margin_pct": 12.7,
   "gross_margin_prior_pct": 9.3,
   "op_margin_pct": 10.4,
   "op_margin_prior_pct": 3.6,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   77.8,
+   46.6,
+   110.4
+  ],
+  "op_margin_hist_pct": [
+   7.1,
+   5.7,
+   8.1
+  ],
+  "fcf_ttm_b": -6.5,
   "cash_b": 6.9,
   "debt_b": 8.65,
   "pre_revenue": false,
@@ -393,6 +535,20 @@
     "date": null,
     "source": "Supermicro 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001375365/000137536526000026/exhibit991_20260930.htm"
+   },
+   {
+    "what": "Superseding DOJ indictment widened case on diverting Nvidia servers to China by former Supermicro associates; company says it is not charged or a target",
+    "tone": "bad",
+    "date": "2026-12-09",
+    "source": "StockStory",
+    "url": "https://stockstory.org/us/stocks/nasdaq/smci/news/why-up-down/why-is-super-micro-stock-soaring-today"
+   },
+   {
+    "what": "Stock about 51% below its June 2026 high amid AI hardware sell-off",
+    "tone": "bad",
+    "date": "2026-12-17",
+    "source": "StockStory",
+    "url": "https://stockstory.org/us/stocks/nasdaq/smci/news/why-up-down/why-is-super-micro-stock-soaring-today"
    }
   ],
   "industries_served": [
@@ -403,24 +559,36 @@
   ],
   "bottleneck_note": "Fast rack-scale integrator for Nvidia/AMD systems with liquid cooling; low switching costs vs Dell, HPE and Taiwanese ODMs; governance history.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001375365/000137536526000026/exhibit991_20260930.htm"
+   "https://www.sec.gov/Archives/edgar/data/0001375365/000137536526000026/exhibit991_20260930.htm",
+   "https://stockanalysis.com/stocks/smci/financials/",
+   "https://stockstory.org/us/stocks/nasdaq/smci/news/why-up-down/why-is-super-micro-stock-soaring-today"
   ],
   "rev_size_est_b": 60
  },
  {
   "ticker": "DELL",
-  "period": "Q2 FY27 (Jul-26); Q3 reports late Nov",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 57.7,
+  "period": "Q3 FY27 (Oct-26)",
+  "rev_ttm_b": 179.13,
+  "rev_growth_ttm_pct": 72.1,
+  "rev_growth_q_pct": 103.4,
   "organic_share": 1.0,
-  "gross_margin_pct": 20.9,
-  "gross_margin_prior_pct": 18.3,
-  "op_margin_pct": 11.5,
-  "op_margin_prior_pct": 6.0,
-  "fcf_ttm_b": null,
-  "cash_b": 11.57,
-  "debt_b": 34.47,
+  "gross_margin_pct": 21.0,
+  "gross_margin_prior_pct": 20.7,
+  "op_margin_pct": 13.5,
+  "op_margin_prior_pct": 7.8,
+  "rev_growth_hist_pct": [
+   18.8,
+   8.1,
+   -13.6
+  ],
+  "op_margin_hist_pct": [
+   7.7,
+   7.3,
+   6.9
+  ],
+  "fcf_ttm_b": 11.53,
+  "cash_b": 13.55,
+  "debt_b": 37.7,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -428,25 +596,25 @@
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 95.0,
-  "backlog_growth_pct": null,
+  "backlog_b": 132.3,
+  "backlog_growth_pct": 619.0,
   "guidance": "raised",
   "contracts_90d": [],
-  "investments": "R&D about 2% of revenue ($1.1B in Q2); 6M capex $2.2B; GAAP FCF weak ($0.99B in Q2) on AI-server working capital.",
+  "investments": "R&D about 2% of revenue ($973M in Q3); 9M capex $3.2B; Q3 FCF $3.5B as AI shipments convert; more than 7,500 AI Factory customers.",
   "news_90d": [
    {
-    "what": "Q2 FY27 revenue up 58% to $47.0B; AI server backlog $95B; FY27 revenue outlook raised to $192B from $167B",
+    "what": "Q3 FY27 revenue doubled to $54.9B; AI server revenue $22.0B (+291%); AI orders $60.2B and AI backlog $132.3B",
     "tone": "good",
-    "date": null,
-    "source": "Dell IR",
-    "url": "https://investors.delltechnologies.com/static-files/86d4752c-0d07-45e8-b920-d83e8727005b"
+    "date": "2026-11-24",
+    "source": "Dell 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
    },
    {
-    "what": "Expanded Dell AI Factory with Nvidia and new servers",
+    "what": "FY27 revenue outlook raised to $202B from $192B and AI server outlook to $78B",
     "tone": "good",
-    "date": "2026-10-21",
-    "source": "StreetInsider",
-    "url": "https://www.streetinsider.com/entities/Michael+Dell"
+    "date": "2026-11-24",
+    "source": "Dell 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
    }
   ],
   "industries_served": [
@@ -458,23 +626,34 @@
   ],
   "bottleneck_note": "Largest enterprise AI server/storage integrator with global service reach; competes with Supermicro, HPE, Lenovo and ODMs; thin hardware margins.",
   "sources": [
-   "https://investors.delltechnologies.com/static-files/86d4752c-0d07-45e8-b920-d83e8727005b",
-   "https://www.storagenewsletter.com/2026/09/03/dell-technologies-fiscal-2q27-financial-results/"
+   "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+   "https://www.constellationr.com/insights/news/dell-delivers-blowout-q3-gains-operating-leverage",
+   "https://stockanalysis.com/stocks/dell/financials/?period=quarterly"
   ],
   "rev_size_est_b": 170
  },
  {
   "ticker": "CLS",
   "period": "Q3 FY26 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
+  "rev_ttm_b": 18.23,
+  "rev_growth_ttm_pct": 61.6,
   "rev_growth_q_pct": 82.5,
   "organic_share": 1.0,
   "gross_margin_pct": 11.0,
   "gross_margin_prior_pct": 13.0,
   "op_margin_pct": 7.9,
   "op_margin_prior_pct": 10.2,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   28.5,
+   21.2,
+   9.8
+  ],
+  "op_margin_hist_pct": [
+   8.6,
+   6.4,
+   4.4
+  ],
+  "fcf_ttm_b": 0.52,
   "cash_b": 3.96,
   "debt_b": 0.82,
   "pre_revenue": false,
@@ -482,27 +661,34 @@
   "customer_growth_pct": null,
   "rev_per_customer_growth_pct": null,
   "nrr_pct": null,
-  "top_customer_pct": null,
+  "top_customer_pct": 33.0,
   "top3_customers_pct": null,
   "backlog_b": null,
   "backlog_growth_pct": null,
   "guidance": "raised",
   "contracts_90d": [],
-  "investments": "9M capex $767M (vs $107M); 2027 capex planned at $1.5-2.0B; FY26 FCF outlook cut to $460M from $600M to fund working capital.",
+  "investments": "9M capex $767M (vs $107M); 2027 capex planned at $1.5-2.0B; raised about $3.5B in an August 2026 share sale; FY26 FCF outlook cut to $460M from $600M.",
   "news_90d": [
    {
     "what": "Q3 revenue up 83% to $5.83B; FY26 revenue raised to $21.0B; first 2027 outlook of $40B revenue",
     "tone": "good",
-    "date": null,
+    "date": "2026-10-26",
     "source": "Celestica 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001030894/000103089426000049/cls-20260930prcondensedfs.htm"
    },
    {
     "what": "FY26 free cash flow outlook cut to $460M from $600M",
     "tone": "bad",
-    "date": null,
+    "date": "2026-10-26",
     "source": "Celestica 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001030894/000103089426000049/cls-20260930prcondensedfs.htm"
+   },
+   {
+    "what": "Shares fell about 11% in an AI hardware sell-off after reports that OpenAI missed an internal revenue target",
+    "tone": "bad",
+    "date": "2026-12-04",
+    "source": "Boerse Express",
+    "url": "https://www.boerse-express.com/news/articles/celestica-aktie-freitagsminus-im-ki-ausverkauf-969410"
    }
   ],
   "industries_served": [
@@ -515,8 +701,171 @@
   "bottleneck_note": "Leading ODM for hyperscaler custom switches and AI servers; competes with Accton, Foxconn, Quanta, Jabil; moderate switching costs, thin margins.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001030894/000103089426000049/cls-20260930prcondensedfs.htm",
-   "https://finviz.com/news/408117/celestica-announces-third-quarter-2026-financial-results-and-will-hold-2026-investor-and-analyst-day"
+   "https://finviz.com/news/408117/celestica-announces-third-quarter-2026-financial-results-and-will-hold-2026-investor-and-analyst-day",
+   "https://stockanalysis.com/stocks/cls/financials/",
+   "https://www.boerse-express.com/news/articles/celestica-aktie-freitagsminus-im-ki-ausverkauf-969410"
   ],
   "rev_size_est_b": 30
+ },
+ {
+  "ticker": "GLW",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 17.72,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 18.4,
+  "organic_share": 1.0,
+  "gross_margin_pct": 37.3,
+  "gross_margin_prior_pct": 37.1,
+  "op_margin_pct": 18.8,
+  "op_margin_prior_pct": 14.4,
+  "rev_growth_hist_pct": [
+   19.1,
+   4.2,
+   -11.3
+  ],
+  "op_margin_hist_pct": [
+   14.9,
+   10.1,
+   9.5
+  ],
+  "fcf_ttm_b": 2.46,
+  "cash_b": 2.54,
+  "debt_b": 8.2,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": null,
+  "contracts_90d": [
+   {
+    "what": "Fiber supply agreement with AT&T worth more than $3B",
+    "value_b": 3.0,
+    "date": "2026-09-29",
+    "source": "Fierce Network",
+    "url": "https://www.fierce-network.com/broadband/corning-bags-3b-fiber-supply-deal-att"
+   }
+  ],
+  "investments": "9M 2026 capex $1.3B (vs $0.85B) for fiber capacity, including plants dedicated to Nvidia (up to $3.2B deal) plus multiyear Meta (up to $6B) and Amazon fiber deals; Springboard plan targets $40B annualized sales by end-2030.",
+  "news_90d": [
+   {
+    "what": "Q3 GAAP sales up 18% to $4.86B (core +19%); Optical Communications up 44% with enterprise/AI sales up 84%; Q4 core sales guide $5.2-5.3B",
+    "tone": "good",
+    "date": "2026-10-27",
+    "source": "Corning release via Finviz",
+    "url": "https://finviz.com/news/408572/corning-delivers-outstanding-third-quarter-results1"
+   },
+   {
+    "what": "Shares fell about 7% after the Fed raised rates and signaled more hikes",
+    "tone": "bad",
+    "date": "2026-12-10",
+    "source": "StockStory",
+    "url": "https://stockstory.org/us/stocks/nyse/glw/news/why-up-down/corning-stock-trades-up-here-is-why"
+   },
+   {
+    "what": "Stock about 56% below its June 2026 high after the AI hardware sell-off, though still up about 23% year to date",
+    "tone": "bad",
+    "date": "2026-12-17",
+    "source": "StockStory",
+    "url": "https://stockstory.org/us/stocks/nyse/glw/news/why-up-down/corning-stock-trades-up-here-is-why"
+   }
+  ],
+  "industries_served": [
+   "AI data centers",
+   "telecom/broadband",
+   "consumer electronics",
+   "displays",
+   "automotive",
+   "solar",
+   "life sciences"
+  ],
+  "bottleneck_note": "Largest maker of optical fiber and data-center cabling with long-term hyperscaler supply deals, plus display and cover-glass scale; competes with Prysmian, CommScope, YOFC, Fujikura and Sumitomo in fiber and AGC/NEG in glass.",
+  "sources": [
+   "https://finviz.com/news/408572/corning-delivers-outstanding-third-quarter-results1",
+   "https://last10k.com/sec-filings/glw/0000024741-26-000273.htm",
+   "https://stockanalysis.com/quote/vie/GLW/financials",
+   "https://www.fierce-network.com/broadband/corning-bags-3b-fiber-supply-deal-att",
+   "https://thenextweb.com/news/amazon-corning-fibre-ai-data-centres"
+  ]
+ },
+ {
+  "ticker": "FN",
+  "period": "Q1 FY27 (Sep-26)",
+  "rev_ttm_b": 5.14,
+  "rev_growth_ttm_pct": 43.0,
+  "rev_growth_q_pct": 50.8,
+  "organic_share": 1.0,
+  "gross_margin_pct": 11.8,
+  "gross_margin_prior_pct": 11.9,
+  "op_margin_pct": 9.9,
+  "op_margin_prior_pct": 9.6,
+  "rev_growth_hist_pct": [
+   35.7,
+   18.6,
+   9.0
+  ],
+  "op_margin_hist_pct": [
+   10.0,
+   9.5,
+   9.6
+  ],
+  "fcf_ttm_b": null,
+  "cash_b": 0.76,
+  "debt_b": 0.07,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": 19.9,
+  "top3_customers_pct": 46.9,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": null,
+  "contracts_90d": [],
+  "investments": "Capacity build: FQ1 capex $159M (FCF -$137M); FY26 FCF only about $4M; buyback authorization raised to $637M. FY26 customers above 10%: Cisco 19.9%, Nvidia 16.3% (down from 27.6%), Nokia 10.7%, Amazon 10.5%.",
+  "news_90d": [
+   {
+    "what": "FQ1 revenue up 51% to $1.47B; GAAP op margin 9.9%; FQ2 guide $1.60-1.65B",
+    "tone": "good",
+    "date": "2026-11-02",
+    "source": "Fabrinet release via Finviz",
+    "url": "https://finviz.com/news/413587/fabrinet-announces-first-quarter-fiscal-year-2027-financial-results"
+   },
+   {
+    "what": "Marvell agreed to buy Lumentum, a key Fabrinet customer, raising questions over whether that work stays at Fabrinet",
+    "tone": "bad",
+    "date": "2026-11-02",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/fabrinet-is-down-25-in-2026-despite-record-sales-dead-money-or-due-for-a-bounce"
+   },
+   {
+    "what": "Stock down about 31% in 2026 despite record sales, on AI spending worries and capacity-driven cash burn",
+    "tone": "bad",
+    "date": "2026-12-15",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/blog/fabrinet-is-down-25-in-2026-despite-record-sales-dead-money-or-due-for-a-bounce"
+   }
+  ],
+  "industries_served": [
+   "AI data centers",
+   "optical communications",
+   "telecom",
+   "automotive",
+   "industrial lasers",
+   "medical devices"
+  ],
+  "bottleneck_note": "Largest outsourced precision optical manufacturer (Thailand scale, high-mix transceiver builds for Nvidia, Cisco, AWS); competes with Jabil, Celestica, Chinese module makers and customer in-sourcing; heavy customer concentration.",
+  "sources": [
+   "https://finviz.com/news/413587/fabrinet-announces-first-quarter-fiscal-year-2027-financial-results",
+   "https://www.sec.gov/Archives/edgar/data/0001408710/000140871026000026/fn-2026811xex991q426.htm",
+   "https://fourweekmba.com/ai-nvidia-amazon-each-made-up-over-10-of-fabrinets-revenue/",
+   "https://stockanalysis.com/stocks/fn/financials",
+   "https://www.tikr.com/blog/fabrinet-is-down-25-in-2026-despite-record-sales-dead-money-or-due-for-a-bounce"
+  ]
  }
 ]

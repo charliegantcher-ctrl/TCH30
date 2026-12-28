@@ -10,6 +10,16 @@
   "gross_margin_prior_pct": 82.4,
   "op_margin_pct": 46.9,
   "op_margin_prior_pct": 33.3,
+  "rev_growth_hist_pct": [
+   56.2,
+   28.8,
+   16.7
+  ],
+  "op_margin_hist_pct": [
+   31.6,
+   10.8,
+   5.4
+  ],
   "fcf_ttm_b": 4.05,
   "cash_b": 10.56,
   "debt_b": 0.0,
@@ -23,9 +33,46 @@
   "backlog_b": null,
   "backlog_growth_pct": null,
   "guidance": "raised",
-  "contracts_90d": [],
+  "contracts_90d": [
+   {
+    "what": "Multi-year partnership with Italian pharma ingredient maker F.I.S. to deploy Palantir AI in its factories",
+    "value_b": null,
+    "date": "2026-12-01",
+    "source": "Trefis",
+    "url": "https://www.trefis.com/stock/pltr/articles2/630662/why-did-palantir-stock-jump/2026-12-02"
+   },
+   {
+    "what": "FAA reported to plan a sole-source (no-bid) purchase of Palantir software; prior FAA awards total ~$72M",
+    "value_b": null,
+    "date": "2026-12-21",
+    "source": "FourWeekMBA",
+    "url": "https://fourweekmba.com/ai-faa-plans-no-bid-palantir-deal-after-72m-in-past-awards/"
+   }
+  ],
   "investments": "Asset-light: Q3 R&D $220M (~9.5% of revenue); 9M capex only $30M. US commercial remaining deal value $6.5B (+79% YoY); Q3 closed TCV $2.9B (+6%).",
-  "news_90d": [],
+  "news_90d": [
+   {
+    "what": "Q3 revenue +96% with GAAP op margin ~47%; guidance raised again",
+    "tone": "good",
+    "date": "2026-11-02",
+    "source": "Palantir 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm"
+   },
+   {
+    "what": "USAspending data show Army obligations to Palantir roughly tripled to $1.64B in FY2026 (62% of $2.63B federal total), led by Maven Smart System",
+    "tone": "good",
+    "date": "2026-12-18",
+    "source": "FourWeekMBA (USAspending)",
+    "url": "https://fourweekmba.com/ai-palantirs-army-obligations-tripled-to-1-64b-in-fiscal-2026/"
+   },
+   {
+    "what": "Stock rose ~7% on F.I.S. deal and new Buy/target initiations; traded near record highs into late December",
+    "tone": "good",
+    "date": "2026-12-01",
+    "source": "Trefis",
+    "url": "https://www.trefis.com/stock/pltr/articles2/630662/why-did-palantir-stock-jump/2026-12-02"
+   }
+  ],
   "industries_served": [
    "defense & intelligence",
    "government",
@@ -37,7 +84,10 @@
   "bottleneck_note": "Ontology/AIP deeply embedded in government and enterprise operations with high switching costs and security accreditations; competes with hyperscaler AI stacks, Databricks/Snowflake, defense primes and in-house builds.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm",
-   "https://stockanalysis.com/stocks/pltr/statistics/"
+   "https://stockanalysis.com/stocks/pltr/statistics/",
+   "https://stockanalysis.com/stocks/pltr/financials/",
+   "https://www.trefis.com/stock/pltr/articles2/630662/why-did-palantir-stock-jump/2026-12-02",
+   "https://fourweekmba.com/ai-palantirs-army-obligations-tripled-to-1-64b-in-fiscal-2026/"
   ]
  },
  {
@@ -51,6 +101,16 @@
   "gross_margin_prior_pct": 77.5,
   "op_margin_pct": 9.5,
   "op_margin_prior_pct": 17.0,
+  "rev_growth_hist_pct": [
+   20.9,
+   22.4,
+   23.8
+  ],
+  "op_margin_hist_pct": [
+   15.1,
+   12.7,
+   8.9
+  ],
   "fcf_ttm_b": 4.75,
   "cash_b": 4.61,
   "debt_b": 8.42,
@@ -66,7 +126,22 @@
   "guidance": null,
   "contracts_90d": [],
   "investments": "Large M&A program (Moveworks; $7.75B Armis cybersecurity deal) driving GAAP gross and operating margin compression; debt rose to ~$8.4B.",
-  "news_90d": [],
+  "news_90d": [
+   {
+    "what": "Q3 subscription revenue +21% and cRPO +20.5%, but guide for ~18.5% cc cRPO growth next quarter weighed on shares; stock down roughly half over 12 months",
+    "tone": "bad",
+    "date": "2026-10-28",
+    "source": "Boerse Express / ServiceNow release",
+    "url": "https://www.boerse-express.com/news/articles/servicenow-aktie-abo-umsatz-klettert-um-21--966362"
+   },
+   {
+    "what": "Demonstrated joint automated Azure IT-incident workflow with Microsoft (agents propose fixes, shared approval)",
+    "tone": "neutral",
+    "date": "2026-11-17",
+    "source": "Boerse Express",
+    "url": "https://www.boerse-express.com/news/articles/servicenow-aktie-abo-umsatz-klettert-um-21--966362"
+   }
+  ],
   "industries_served": [
    "IT service management",
    "HR",
@@ -79,23 +154,35 @@
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm",
    "https://stockanalysis.com/stocks/now/statistics",
-   "https://finance.yahoo.com/news/servicenow-acquire-cybersecurity-firm-armis-153057485.html"
+   "https://finance.yahoo.com/news/servicenow-acquire-cybersecurity-firm-armis-153057485.html",
+   "https://stockanalysis.com/stocks/now/financials",
+   "https://www.boerse-express.com/news/articles/servicenow-aktie-abo-umsatz-klettert-um-21--966362"
   ]
  },
  {
   "ticker": "CRM",
-  "period": "Q2 FY27 (Jul-26); TTM to Jul-26",
-  "rev_ttm_b": 43.94,
-  "rev_growth_ttm_pct": 11.2,
-  "rev_growth_q_pct": 10.8,
-  "organic_share": 0.55,
-  "gross_margin_pct": 76.7,
-  "gross_margin_prior_pct": 78.1,
-  "op_margin_pct": 20.5,
-  "op_margin_prior_pct": 22.8,
-  "fcf_ttm_b": 15.15,
-  "cash_b": 11.4,
-  "debt_b": 42.38,
+  "period": "Q3 FY27 (Oct-26); TTM to Oct-26",
+  "rev_ttm_b": 45.31,
+  "rev_growth_ttm_pct": 12.4,
+  "rev_growth_q_pct": 13.4,
+  "organic_share": 0.66,
+  "gross_margin_pct": 77.8,
+  "gross_margin_prior_pct": 78.0,
+  "op_margin_pct": 22.8,
+  "op_margin_prior_pct": 21.0,
+  "rev_growth_hist_pct": [
+   9.6,
+   8.7,
+   11.2
+  ],
+  "op_margin_hist_pct": [
+   21.5,
+   20.2,
+   17.2
+  ],
+  "fcf_ttm_b": 14.41,
+  "cash_b": 7.33,
+  "debt_b": 39.3,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -103,12 +190,27 @@
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 33.5,
+  "backlog_b": 33.6,
   "backlog_growth_pct": 14.0,
   "guidance": "raised",
   "contracts_90d": [],
-  "investments": "Acquisition-led growth (Informatica closed; Contentful and Fin pending). Agentforce ARR >$1.5B; Agentforce + Data 360 ARR ~$3.9B.",
-  "news_90d": [],
+  "investments": "Informatica contributed $470M in Q3 (~4 pts of growth). Completed $25B accelerated buyback (~14% of shares) funded largely by debt: noncurrent debt rose to ~$39.3B from ~$14.4B at Jan-26. Total RPO $65.3B (+10%).",
+  "news_90d": [
+   {
+    "what": "Q3 beat but Q4 revenue guide ($12.14-12.29B, +8-10%) below consensus; shares fell ~5-10%; stock down ~25-28% YTD on AI seat-pricing fears",
+    "tone": "bad",
+    "date": "2026-12-03",
+    "source": "Motley Fool / SalesforceBen",
+    "url": "https://www.salesforceben.com/salesforce-stock-drops-10-with-weak-forecasts-despite-strong-revenue/"
+   },
+   {
+    "what": "Finished $25B accelerated share repurchase, cutting share count ~14%, financed with new long-term debt",
+    "tone": "neutral",
+    "date": "2026-12-03",
+    "source": "Salesforce release (Business Wire)",
+    "url": "https://finviz.com/news/429358/salesforce-delivers-record-third-quarter-fiscal-2027-results"
+   }
+  ],
   "industries_served": [
    "sales & CRM",
    "customer service",
@@ -119,37 +221,87 @@
   ],
   "bottleneck_note": "Dominant CRM installed base with high switching costs; competes with Microsoft Dynamics, ServiceNow, HubSpot, Oracle and AI-native agent startups.",
   "sources": [
-   "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx",
-   "https://stockanalysis.com/stocks/crm/statistics/"
+   "https://finviz.com/news/429358/salesforce-delivers-record-third-quarter-fiscal-2027-results",
+   "https://stockanalysis.com/stocks/crm/financials/",
+   "https://stockanalysis.com/stocks/crm/financials/?p=trailing",
+   "https://fool.com/investing/2026/12/03/why-salesforce-stock-fell-today",
+   "https://www.salesforceben.com/salesforce-stock-drops-10-with-weak-forecasts-despite-strong-revenue/"
   ]
  },
  {
   "ticker": "SNOW",
-  "period": "Q2 FY27 (Jul-26); TTM to Jul-26",
-  "rev_ttm_b": 5.43,
-  "rev_growth_ttm_pct": 33.4,
-  "rev_growth_q_pct": 35.1,
+  "period": "Q3 FY27 (Oct-26); TTM to Oct-26",
+  "rev_ttm_b": 5.96,
+  "rev_growth_ttm_pct": 35.8,
+  "rev_growth_q_pct": 43.1,
   "organic_share": null,
-  "gross_margin_pct": 67.0,
-  "gross_margin_prior_pct": 67.5,
-  "op_margin_pct": -17.0,
-  "op_margin_prior_pct": -30.0,
-  "fcf_ttm_b": 1.2,
-  "cash_b": 2.34,
-  "debt_b": 2.76,
+  "gross_margin_pct": 65.9,
+  "gross_margin_prior_pct": 67.8,
+  "op_margin_pct": -12.9,
+  "op_margin_prior_pct": -27.2,
+  "rev_growth_hist_pct": [
+   29.2,
+   29.2,
+   35.9
+  ],
+  "op_margin_hist_pct": [
+   -28.3,
+   -40.2,
+   -38.8
+  ],
+  "fcf_ttm_b": 1.25,
+  "cash_b": 5.39,
+  "debt_b": 6.27,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
   "rev_per_customer_growth_pct": null,
-  "nrr_pct": 126,
+  "nrr_pct": 129,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 9.0,
-  "backlog_growth_pct": 30.0,
+  "backlog_b": 9.57,
+  "backlog_growth_pct": 21.0,
   "guidance": "raised",
-  "contracts_90d": [],
-  "investments": "H1 FY27 acquisitions ~$254M (incl. Natoma); heavy SBC keeps GAAP losses. $1M+ TTM customers 828 (+27%).",
-  "news_90d": [],
+  "contracts_90d": [
+   {
+    "what": "Expanded multi-year agentic-AI collaboration with Microsoft incl. multibillion-dollar ~5-year Azure commitment",
+    "value_b": null,
+    "date": "2026-12-02",
+    "source": "Snowflake Q3 call / Motley Fool",
+    "url": "https://fool.com/investing/2026/12/02/snowflake-stock-surges-on-soaring-sales"
+   },
+   {
+    "what": "Largest contract in company history: 3-year deal at ~$100M per year (customer not named)",
+    "value_b": 0.3,
+    "date": "2026-12-02",
+    "source": "Snowflake Q3 call (Benzinga)",
+    "url": "https://www.benzinga.com/content/63817563/snowflake-q3-2027-earnings-call-transcript"
+   },
+   {
+    "what": "Oracle to offer Snowflake as a first-party service on OCI (first hyperscaler to do so)",
+    "value_b": null,
+    "date": "2026-12-02",
+    "source": "Snowflake Q3 call (Benzinga)",
+    "url": "https://www.benzinga.com/content/63817563/snowflake-q3-2027-earnings-call-transcript"
+   }
+  ],
+  "investments": "Sold $4.3B zero-coupon converts in Oct-26 (total converts ~$6.27B); cash+investments $7.6B incl. $2.17B long-term. Bought Observe and Natoma in 2026 (9M M&A cash $254M). $1M+ customers 906 (+32%).",
+  "news_90d": [
+   {
+    "what": "Q3 product revenue +45% (4th straight quarter of acceleration), NRR 129%, FY product revenue guide raised to $6.232B; shares jumped",
+    "tone": "good",
+    "date": "2026-12-02",
+    "source": "Snowflake release / Motley Fool",
+    "url": "https://fool.com/investing/2026/12/02/snowflake-stock-surges-on-soaring-sales"
+   },
+   {
+    "what": "CFO Brian Robins replaced by Brad Floering effective Dec 1",
+    "tone": "neutral",
+    "date": "2026-12-02",
+    "source": "Motley Fool",
+    "url": "https://fool.com/investing/2026/12/02/snowflake-stock-surges-on-soaring-sales"
+   }
+  ],
   "industries_served": [
    "data warehousing",
    "enterprise AI",
@@ -160,8 +312,11 @@
   ],
   "bottleneck_note": "Consumption data platform with data-gravity lock-in; main rivals Databricks plus hyperscaler-native tools (BigQuery, Redshift, Fabric).",
   "sources": [
-   "https://www.businesswire.com/news/home/20260902386235/en/Snowflake-Reports-Financial-Results-for-the-Second-Quarter-of-Fiscal-2027",
-   "https://stockanalysis.com/stocks/snow/statistics/"
+   "https://investingnews.com/snowflake-reports-financial-results-for-the-third-quarter-of-fiscal-2027/",
+   "https://www.benzinga.com/content/63817563/snowflake-q3-2027-earnings-call-transcript",
+   "https://guptadeepak.com/earnings/snowflake-q3-fy2027/",
+   "https://stockanalysis.com/stocks/snow/financials/",
+   "https://fool.com/investing/2026/12/02/snowflake-stock-surges-on-soaring-sales"
   ]
  },
  {
@@ -175,6 +330,16 @@
   "gross_margin_prior_pct": 80.1,
   "op_margin_pct": 6.2,
   "op_margin_prior_pct": -0.7,
+  "rev_growth_hist_pct": [
+   27.7,
+   26.1,
+   27.1
+  ],
+  "op_margin_hist_pct": [
+   -1.3,
+   2.0,
+   -1.6
+  ],
   "fcf_ttm_b": 1.22,
   "cash_b": 5.23,
   "debt_b": 1.0,
@@ -197,6 +362,13 @@
     "date": "2026-11-04",
     "source": "valueaddvc / TIKR",
     "url": "https://valueaddvc.com/pulse/datadog-q3-revenue-1-2b-stock-falls-14pct-ai-customer-2026"
+   },
+   {
+    "what": "Launched autonomous-operations Bits AI capabilities and an AI control plane",
+    "tone": "neutral",
+    "date": "2026-11-30",
+    "source": "Datadog release (GlobeNewswire)",
+    "url": "https://www.financialcontent.com/article/gnwcq-2026-11-30-datadog-makes-operations-fully-autonomous-with-new-bits-ai-capabilities-and-ai-control-plane"
    }
   ],
   "industries_served": [
@@ -211,36 +383,62 @@
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001561550/000162828026069792/ex-991x20260930x8k.htm",
    "https://sec-api.io/insights/datadog-ddog-q3-2026-earnings-largest-customer-cuts-usage-as-rpo-reaches-3-85bn-sec-filing-analysis",
-   "https://stockanalysis.com/stocks/ddog/statistics/"
+   "https://stockanalysis.com/stocks/ddog/statistics/",
+   "https://stockanalysis.com/stocks/ddog/financials/"
   ]
  },
  {
   "ticker": "MDB",
-  "period": "Q2 FY27 (Jul-26); TTM to Jul-26",
-  "rev_ttm_b": 2.78,
-  "rev_growth_ttm_pct": 25.4,
-  "rev_growth_q_pct": 30.5,
+  "period": "Q3 FY27 (Oct-26); TTM to Oct-26",
+  "rev_ttm_b": 2.94,
+  "rev_growth_ttm_pct": 26.7,
+  "rev_growth_q_pct": 24.4,
   "organic_share": 1.0,
-  "gross_margin_pct": 73.8,
-  "gross_margin_prior_pct": 71.0,
-  "op_margin_pct": 3.7,
-  "op_margin_prior_pct": -11.0,
-  "fcf_ttm_b": 0.66,
-  "cash_b": 2.41,
+  "gross_margin_pct": 72.5,
+  "gross_margin_prior_pct": 71.5,
+  "op_margin_pct": 4.4,
+  "op_margin_prior_pct": -2.9,
+  "rev_growth_hist_pct": [
+   22.8,
+   19.2,
+   31.1
+  ],
+  "op_margin_hist_pct": [
+   -5.5,
+   -10.8,
+   -13.9
+  ],
+  "fcf_ttm_b": 0.69,
+  "cash_b": 2.38,
   "debt_b": 0.055,
   "pre_revenue": false,
   "peak_cycle": false,
-  "customer_growth_pct": 17.9,
-  "rev_per_customer_growth_pct": 11,
-  "nrr_pct": null,
+  "customer_growth_pct": 15.0,
+  "rev_per_customer_growth_pct": 8.1,
+  "nrr_pct": 121,
   "top_customer_pct": null,
   "top3_customers_pct": null,
   "backlog_b": null,
   "backlog_growth_pct": null,
   "guidance": "raised",
   "contracts_90d": [],
-  "investments": "Minimal M&A ($9.2M in quarter); converts largely retired. Q3 guide below Q2 actual (likely license timing).",
-  "news_90d": [],
+  "investments": "Bought Firebolt (real-time analytics) in Nov-26 for ~$164M net cash. Atlas revenue $605M (+29%), 77% of total. $100K+ ARR customers 3,080 (+14%). Capex negligible.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +24% (Atlas +29%), GAAP profitable; FY27 revenue guide raised to $3.055-3.060B from $2.99-3.03B",
+    "tone": "good",
+    "date": "2026-12-01",
+    "source": "MongoDB release / Zacks",
+    "url": "https://www.zacks.com/stock/news/3038860/mdb-q3-earnings-beat-estimates-on-atlas-ea-strength-outlook-raised"
+   },
+   {
+    "what": "Acquired Firebolt for ~$164M to add real-time analytics on operational data",
+    "tone": "neutral",
+    "date": "2026-11",
+    "source": "MongoDB release",
+    "url": "https://finviz.com/news/428783/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results"
+   }
+  ],
   "industries_served": [
    "application development",
    "enterprise AI apps",
@@ -251,37 +449,56 @@
   ],
   "bottleneck_note": "Leading document database (Atlas) with developer mindshare; competes with Postgres-based services, hyperscaler DBs (DynamoDB, Cosmos DB) and Oracle.",
   "sources": [
-   "https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-second-quarter-fiscal-2027-financial",
-   "https://stockanalysis.com/stocks/mdb/statistics/"
+   "https://finviz.com/news/428783/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results",
+   "https://www.zacks.com/stock/news/3038860/mdb-q3-earnings-beat-estimates-on-atlas-ea-strength-outlook-raised",
+   "https://stockanalysis.com/stocks/mdb/financials/"
   ]
  },
  {
   "ticker": "IOT",
-  "period": "Q2 FY27 (Aug 1, 2026); TTM to Jul-26",
-  "rev_ttm_b": 1.85,
-  "rev_growth_ttm_pct": 29.8,
-  "rev_growth_q_pct": 29.9,
+  "period": "Q3 FY27 (Oct-26); TTM to Oct-26",
+  "rev_ttm_b": 1.97,
+  "rev_growth_ttm_pct": 29.7,
+  "rev_growth_q_pct": 30.1,
   "organic_share": 1.0,
-  "gross_margin_pct": 77.2,
-  "gross_margin_prior_pct": 76.9,
-  "op_margin_pct": 1.0,
-  "op_margin_prior_pct": -6.8,
-  "fcf_ttm_b": 0.26,
+  "gross_margin_pct": 77.5,
+  "gross_margin_prior_pct": null,
+  "op_margin_pct": 8.4,
+  "op_margin_prior_pct": -0.4,
+  "rev_growth_hist_pct": [
+   29.6,
+   33.3,
+   43.7
+  ],
+  "op_margin_hist_pct": [
+   -3.3,
+   -14.8,
+   -26.7
+  ],
+  "fcf_ttm_b": 0.25,
   "cash_b": 0.83,
   "debt_b": 0.0,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
   "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
+  "nrr_pct": 115,
   "top_customer_pct": null,
   "top3_customers_pct": null,
   "backlog_b": null,
   "backlog_growth_pct": null,
-  "guidance": null,
+  "guidance": "raised",
   "contracts_90d": [],
-  "investments": "Q2 R&D $103M (~20% of revenue); H1 capex $17M. ARR $2.12B (+30%); $1M+ ARR customers hold >$500M ARR (+50%+). Extra $0.50B long-term investments not counted in cash.",
-  "news_90d": [],
+  "investments": "ARR $2.26B (+30%); $100K+ ARR customers 3,832 (64% of ARR); $1M+ customers 234 (record +24 in Q3). FCF margin 11% (down 3 pts) on IoT device inventory purchases. Cash figure is Q2 (cash+ST investments); Q3 cash & equivalents alone $244M.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +30% beat, fifth straight GAAP-profitable quarter, FY27 revenue guide raised to $2.075-2.077B from $2.043-2.047B",
+    "tone": "good",
+    "date": "2026-12-03",
+    "source": "Samsara release / Webull",
+    "url": "https://www.webull.com/news/16035009065542656"
+   }
+  ],
   "industries_served": [
    "transportation & logistics",
    "construction",
@@ -292,21 +509,34 @@
   ],
   "bottleneck_note": "Leader in connected-operations/fleet telematics with sensor data moat; competes with Motive, Verizon Connect, Geotab, Trimble.",
   "sources": [
-   "https://www.businesswire.com/news/home/20260903120692/en/Samsara-Reports-Second-Quarter-Fiscal-Year-2027-Financial-Results",
-   "https://finspry.com/stocks/iot/statistics"
+   "https://www.quiverquant.com/news/Samsara+Q3+Revenue+Rises+30%25+to+%24541.2+Million",
+   "https://www.webull.com/news/16035009065542656",
+   "https://www.webull.com/news/16036094359725056",
+   "https://s29.q4cdn.com/853855404/files/content_files/Q3-FY27-Shareholder-Letter.pdf",
+   "https://stockanalysis.com/stocks/iot/financials/"
   ]
  },
  {
   "ticker": "APP",
   "period": "Q3 2026 (Sep-26); TTM to Sep-26",
   "rev_ttm_b": 7.61,
-  "rev_growth_ttm_pct": null,
+  "rev_growth_ttm_pct": 57.8,
   "rev_growth_q_pct": 55.5,
   "organic_share": 1.0,
   "gross_margin_pct": 89.0,
   "gross_margin_prior_pct": 87.6,
   "op_margin_pct": 78.2,
   "op_margin_prior_pct": null,
+  "rev_growth_hist_pct": [
+   70.0,
+   75.1,
+   null
+  ],
+  "op_margin_hist_pct": [
+   75.8,
+   59.3,
+   41.9
+  ],
   "fcf_ttm_b": 4.9,
   "cash_b": 3.17,
   "debt_b": 3.52,
@@ -321,7 +551,7 @@
   "backlog_growth_pct": null,
   "guidance": null,
   "contracts_90d": [],
-  "investments": "Capital-light ad engine (Axon); FCF used for buybacks; adjusted EBITDA margin 84%.",
+  "investments": "Capital-light ad engine (Axon); FCF used for buybacks (authorization raised by $3.2B to $3.6B); adjusted EBITDA margin 84%. History restated to continuing ads business after apps sale.",
   "news_90d": [
    {
     "what": "Stock rallied roughly 30% after Q3 revenue grew 55% and Q4 outlook beat expectations",
@@ -341,7 +571,9 @@
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001751008/000175100826000068/exhibit991-3q26earningspre.htm",
    "https://stockanalysis.com/stocks/app/statistics/",
-   "https://stockanalysis.com/news/applovin-q3-2026-earnings/"
+   "https://stockanalysis.com/news/applovin-q3-2026-earnings/",
+   "https://stockanalysis.com/stocks/app/financials/income-statement/",
+   "https://journalarta.com/en/2026/12/19/applovin-reports-2-19-billion-in-q3-revenue-and-expands-buyback-authorization/"
   ]
  },
  {
@@ -355,6 +587,16 @@
   "gross_margin_prior_pct": 69.4,
   "op_margin_pct": -30.5,
   "op_margin_prior_pct": -414.6,
+  "rev_growth_hist_pct": [
+   41.0,
+   48.4,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -122.2,
+   -117.2,
+   -14.5
+  ],
   "fcf_ttm_b": 0.23,
   "cash_b": 1.72,
   "debt_b": 0.0,
@@ -370,7 +612,29 @@
   "guidance": "raised",
   "contracts_90d": [],
   "investments": "Q3 R&D $205M GAAP (~52% of revenue, SBC-heavy); 9M capex $21M. Prior-year quarter distorted by IPO-related stock comp.",
-  "news_90d": [],
+  "news_90d": [
+   {
+    "what": "Q3 revenue +43% beat, but Q4 guide implies ~33% growth as AI credits are given without price increases; stock fell ~17% next day",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/"
+   },
+   {
+    "what": "Piper Sandler downgraded to Neutral (target $20) citing AI design competition (e.g. Anthropic's Claude Design), tougher 2027 comps and falling margins",
+    "tone": "bad",
+    "date": "2026-12-15",
+    "source": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/"
+   },
+   {
+    "what": "Shares hit record low close (~$14.28), down ~62% in 2026 and ~88% from post-IPO peak",
+    "tone": "bad",
+    "date": "2026-12-22",
+    "source": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/"
+   }
+  ],
   "industries_served": [
    "software & product design",
    "digital agencies",
@@ -382,7 +646,9 @@
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001579878/000162828026070133/q326pressrelease.htm",
    "https://stockanalysis.com/stocks/fig/statistics",
-   "https://finviz.com/news/416439/figma-beats-and-raises-again-but-a-33-q4-guide-and-sliding-retention-show-the-cost-of-its-ai-push"
+   "https://finviz.com/news/416439/figma-beats-and-raises-again-but-a-33-q4-guide-and-sliding-retention-show-the-cost-of-its-ai-push",
+   "https://www.stocktitan.net/financials/FIG",
+   "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/"
   ]
  },
  {
@@ -396,6 +662,16 @@
   "gross_margin_prior_pct": 62.8,
   "op_margin_pct": -13.8,
   "op_margin_prior_pct": -18.3,
+  "rev_growth_hist_pct": [
+   83.4,
+   30.4,
+   65.9
+  ],
+  "op_margin_hist_pct": [
+   -19.4,
+   -99.7,
+   -35.6
+  ],
   "fcf_ttm_b": -0.26,
   "cash_b": 0.85,
   "debt_b": 1.35,
@@ -409,9 +685,25 @@
   "backlog_b": null,
   "backlog_growth_pct": null,
   "guidance": "raised",
-  "contracts_90d": [],
+  "contracts_90d": [
+   {
+    "what": "Five-year extension (2027-2031) of strategic oncology data/Lens/compute collaboration with AstraZeneca",
+    "value_b": null,
+    "date": "2026-11-25",
+    "source": "Tempus release (Business Wire)",
+    "url": "https://finviz.com/news/427324/tempus-announces-five-year-extension-of-strategic-oncology-collaboration-with-astrazeneca"
+   }
+  ],
   "investments": "Q3 R&D ~$92M incl. technology R&D (~22% of revenue). Repaid term loan and revolver in 2026; ~$1.17B convertible notes plus $0.18B promissory note remain.",
-  "news_90d": [],
+  "news_90d": [
+   {
+    "what": "Extended AstraZeneca oncology collaboration for five years from Jan 2027",
+    "tone": "good",
+    "date": "2026-11-25",
+    "source": "Tempus release (Business Wire)",
+    "url": "https://finviz.com/news/427324/tempus-announces-five-year-extension-of-strategic-oncology-collaboration-with-astrazeneca"
+   }
+  ],
   "industries_served": [
    "oncology diagnostics",
    "hereditary testing",
@@ -421,36 +713,64 @@
   "bottleneck_note": "Large multimodal clinical-genomic dataset is hard to replicate; competes with Foundation Medicine (Roche), Guardant, Caris, Natera, Myriad and Flatiron.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm",
-   "https://stockanalysis.com/stocks/tem/statistics/"
+   "https://stockanalysis.com/stocks/tem/statistics/",
+   "https://stockanalysis.com/stocks/tem/financials",
+   "https://finviz.com/news/427324/tempus-announces-five-year-extension-of-strategic-oncology-collaboration-with-astrazeneca"
   ]
  },
  {
   "ticker": "GTLB",
-  "period": "Q2 FY27 (Jul-26); TTM to Jul-26",
-  "rev_ttm_b": 1.06,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 21.3,
+  "period": "Q3 FY27 (Oct-26); TTM to Oct-26",
+  "rev_ttm_b": 1.1,
+  "rev_growth_ttm_pct": 21.9,
+  "rev_growth_q_pct": 20.1,
   "organic_share": 1.0,
-  "gross_margin_pct": 84.0,
-  "gross_margin_prior_pct": 88.0,
-  "op_margin_pct": -20.0,
-  "op_margin_prior_pct": -8.0,
-  "fcf_ttm_b": 0.21,
-  "cash_b": 1.26,
+  "gross_margin_pct": 83.2,
+  "gross_margin_prior_pct": 86.8,
+  "op_margin_pct": -14.0,
+  "op_margin_prior_pct": -5.1,
+  "rev_growth_hist_pct": [
+   25.8,
+   30.9,
+   36.7
+  ],
+  "op_margin_hist_pct": [
+   -7.1,
+   -17.9,
+   -30.9
+  ],
+  "fcf_ttm_b": 0.25,
+  "cash_b": 1.18,
   "debt_b": 0.0,
   "pre_revenue": false,
   "peak_cycle": false,
-  "customer_growth_pct": 8.0,
+  "customer_growth_pct": 17.0,
   "rev_per_customer_growth_pct": null,
-  "nrr_pct": 117,
+  "nrr_pct": 119,
   "top_customer_pct": null,
   "top3_customers_pct": null,
   "backlog_b": 1.2,
   "backlog_growth_pct": 16.0,
-  "guidance": null,
-  "contracts_90d": [],
-  "investments": "Margins compressing as AI investment rises; adjusted FCF fell to $9.8M in Q2. cRPO $745M (+20%).",
-  "news_90d": [],
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "Anthropic models power new security flows in GitLab Duo Agent Platform for select customers",
+    "value_b": null,
+    "date": "2026-12-01",
+    "source": "GitLab Q3 investor letter",
+    "url": "https://s204.q4cdn.com/984476563/files/content_files/GTLB-Q3-FY27-Investor-Letter.pdf"
+   }
+  ],
+  "investments": "AI investment (Duo Agent Platform; paid consumption run-rate +80% QoQ) compressing margins; adjusted FCF $51M (17%) in Q3. Backlog figures are from Q2 (RPO not given in Q3 release). $100K+ ARR customers 1,643 (+17%).",
+  "news_90d": [
+   {
+    "what": "Beat-and-raise Q3 (revenue +20%, NRR up to 119%); stock jumped as much as ~23% intraday",
+    "tone": "good",
+    "date": "2026-12-02",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/02/why-gitlab-stock-skyrocketed-today/?.tsrc=rss"
+   }
+  ],
   "industries_served": [
    "software development",
    "financial services",
@@ -460,9 +780,87 @@
   ],
   "bottleneck_note": "Integrated DevSecOps platform with sticky workflows; competes with Microsoft GitHub, Atlassian and AI coding agents (Copilot, Cursor, Claude Code) that pressure seat pricing.",
   "sources": [
-   "https://about.gitlab.com/press/releases/2026-09-01-gitlab-reports-second-quarter-fiscal-year-2027-financial-results/",
-   "https://www.01net.it/gitlab-reports-second-quarter-fiscal-year-2027-financial-results/",
-   "https://stockanalysis.com/stocks/gtlb/statistics/"
+   "https://finviz.com/news/428815/gitlab-reports-third-quarter-fiscal-year-2027-financial-results",
+   "https://s204.q4cdn.com/984476563/files/content_files/GTLB-Q3-FY27-Investor-Letter.pdf",
+   "https://stockanalysis.com/stocks/gtlb/financials/",
+   "https://www.fool.com/investing/2026/12/02/why-gitlab-stock-skyrocketed-today/?.tsrc=rss"
+  ]
+ },
+ {
+  "ticker": "SHOP",
+  "period": "Q3 2026 (Sep-26); TTM to Sep-26",
+  "rev_ttm_b": 14.17,
+  "rev_growth_ttm_pct": 32.5,
+  "rev_growth_q_pct": 31.6,
+  "organic_share": 1.0,
+  "gross_margin_pct": 47.6,
+  "gross_margin_prior_pct": 48.9,
+  "op_margin_pct": 15.2,
+  "op_margin_prior_pct": 12.1,
+  "rev_growth_hist_pct": [
+   30.1,
+   25.8,
+   26.1
+  ],
+  "op_margin_hist_pct": [
+   16.4,
+   14.0,
+   3.7
+  ],
+  "fcf_ttm_b": 2.66,
+  "cash_b": 4.73,
+  "debt_b": null,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": null,
+  "contracts_90d": [
+   {
+    "what": "Meta's Muse AI shopping agent routes checkouts through Shop Pay (agentic payments partnership; expanded to Europe)",
+    "value_b": null,
+    "date": "2026-09-18",
+    "source": "American Banker",
+    "url": "https://www.americanbanker.com/payments/news/shopify-adds-meta-muse-to-agentic-ai-strategy?.tsrc=rss"
+   }
+  ],
+  "investments": "Asset-light (Q3 capex $2M); $562M buybacks in Q3; small tuck-ins (~$100M intangible purchases). GMV $119B (+29%); payments penetration ~68%; Shop Pay GMV +50%; B2B GMV +74%. Plus $0.52B long-term investments not counted in cash.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +32%, GMV +29%, GAAP op margin 15.2%, FCF margin 22%; Q4 guided to low-30s% revenue growth",
+    "tone": "good",
+    "date": "2026-11-03",
+    "source": "Shopify 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001594805/000159480526000067/exhibit991pressreleaseq320.htm"
+   },
+   {
+    "what": "Black Friday-weekend merchant sales up ~24% YoY, with Shop Pay used by third-party AI agents such as Meta Muse",
+    "tone": "good",
+    "date": "2026-12-12",
+    "source": "Yahoo Finance via SwingTradeBot",
+    "url": "https://swingtradebot.com/news-articles/23243427-holiday-sales-surge-change-case-shopify"
+   }
+  ],
+  "industries_served": [
+   "e-commerce",
+   "retail & DTC brands",
+   "payments",
+   "point-of-sale retail",
+   "B2B wholesale",
+   "agentic/AI commerce"
+  ],
+  "bottleneck_note": "Default commerce operating system for independent brands, with payments, app ecosystem and checkout network effects (no merchant >5% of revenue); competes with Amazon, WooCommerce, BigCommerce, Wix, Salesforce Commerce Cloud and Adobe Commerce.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001594805/000159480526000067/exhibit991pressreleaseq320.htm",
+   "https://stockanalysis.com/stocks/shop/financials/",
+   "https://stockanalysis.com/stocks/shop/financials/?p=trailing",
+   "https://singjupost.com/shopify-q3-2026-earnings-call-transcript/",
+   "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm"
   ]
  }
 ]

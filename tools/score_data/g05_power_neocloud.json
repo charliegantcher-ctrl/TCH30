@@ -3,15 +3,25 @@
   "ticker": "VRT",
   "period": "Q3 2026 (Sep-26)",
   "rev_ttm_b": 13.12,
-  "rev_growth_ttm_pct": null,
+  "rev_growth_ttm_pct": 35.3,
   "rev_growth_q_pct": 61.2,
   "organic_share": 0.9,
   "gross_margin_pct": 38.1,
   "gross_margin_prior_pct": 37.8,
   "op_margin_pct": 22.8,
   "op_margin_prior_pct": 19.3,
-  "fcf_ttm_b": null,
-  "cash_b": 3.51,
+  "rev_growth_hist_pct": [
+   27.7,
+   16.7,
+   20.6
+  ],
+  "op_margin_hist_pct": [
+   17.9,
+   17.1,
+   13.4
+  ],
+  "fcf_ttm_b": 3.14,
+  "cash_b": 3.71,
   "debt_b": 2.93,
   "pre_revenue": false,
   "peak_cycle": false,
@@ -51,20 +61,32 @@
   "bottleneck_note": "Leading independent data-center power and thermal (UPS, liquid cooling, 800V DC) supplier with NVIDIA reference-design ties; competes with Schneider Electric, Eaton, ABB; moderately hard to replace given qualification and scale.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067707/q32026exhibit991vrt10282026.htm",
-   "https://pulse2.com/vertiv-completes-utilityinnovation-group-acquisition-for-up-to-2-6-billion/"
+   "https://pulse2.com/vertiv-completes-utilityinnovation-group-acquisition-for-up-to-2-6-billion/",
+   "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000006/exhibit991vrt02112026.htm",
+   "https://investors.vertiv.com/news/news-details/2026/Vertiv-Marks-10-Years-Builds-for-the-Next-Era-of-AI-Infrastructure/"
   ]
  },
  {
   "ticker": "ETN",
   "period": "Q3 2026 (Sep-26)",
   "rev_ttm_b": 31.98,
-  "rev_growth_ttm_pct": null,
+  "rev_growth_ttm_pct": 20.1,
   "rev_growth_q_pct": 28.0,
   "organic_share": 0.68,
   "gross_margin_pct": 34.7,
   "gross_margin_prior_pct": 38.3,
-  "op_margin_pct": null,
-  "op_margin_prior_pct": null,
+  "op_margin_pct": 15.3,
+  "op_margin_prior_pct": 18.2,
+  "rev_growth_hist_pct": [
+   10.3,
+   7.3,
+   11.8
+  ],
+  "op_margin_hist_pct": [
+   18.0,
+   18.4,
+   null
+  ],
   "fcf_ttm_b": null,
   "cash_b": 0.82,
   "debt_b": 20.11,
@@ -106,21 +128,32 @@
   ],
   "bottleneck_note": "Scale incumbent in switchgear, transformers, UPS and now liquid cooling, with long lead times and installed-base switching costs; competes with Schneider, ABB, Siemens, Vertiv.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm"
+   "https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm",
+   "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000002/etn12312025exhibit99.htm"
   ]
  },
  {
   "ticker": "GEV",
   "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": 44.04,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 27.0,
+  "rev_ttm_b": 44.07,
+  "rev_growth_ttm_pct": 16.9,
+  "rev_growth_q_pct": 26.8,
   "organic_share": 0.67,
   "gross_margin_pct": null,
   "gross_margin_prior_pct": null,
   "op_margin_pct": null,
   "op_margin_prior_pct": null,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   9.0,
+   5.1,
+   11.8
+  ],
+  "op_margin_hist_pct": [
+   null,
+   null,
+   null
+  ],
+  "fcf_ttm_b": 17.11,
   "cash_b": 16.8,
   "debt_b": null,
   "pre_revenue": false,
@@ -142,8 +175,15 @@
     "url": "https://www.tikr.com/es/blog/ge-vernova-and-venture-global-sign-a-power-deal-worth-up-to-17-2-billion-heres-whats-firm"
    }
   ],
-  "investments": "Agreed to buy Trench Group for ~$9.0B (close late 2027); Prolec GE acquisition already consolidated; FCF boosted by customer down-payments and turbine slot reservations.",
+  "investments": "Agreed to buy Trench Group (~$9.0B, close H2 2027); Prolec GE closed Feb-26; 9M capex $1.43B (vs $0.61B); >400 new machines installed at Greenville; FCF ($15.3B 9M) inflated by customer down-payments and slot reservations.",
   "news_90d": [
+   {
+    "what": "CEO at Goldman conference: Q4 gas contracts now seen at 15-20 GW (vs >=13 GW in Oct), backlog to reach >=$250B by end-2027, 2026 revenue ~ $47B; gas pricing up 10-20 pts",
+    "tone": "good",
+    "date": "2026-12-03",
+    "source": "GE Vernova transcript",
+    "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf"
+   },
    {
     "what": "Q3 orders $29.3B (+96% organic), backlog $197B (+$20B QoQ); FY26 revenue, margin and FCF ($16-17B) guidance raised",
     "tone": "good",
@@ -169,23 +209,36 @@
   "bottleneck_note": "One of three global heavy-duty gas turbine makers (with Siemens Energy, Mitsubishi) with slots sold out years ahead, plus grid equipment; very hard to replace near term.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gevpressrelease3q26.htm",
-   "https://www.tikr.com/es/blog/ge-vernova-and-venture-global-sign-a-power-deal-worth-up-to-17-2-billion-heres-whats-firm"
+   "https://www.tikr.com/es/blog/ge-vernova-and-venture-global-sign-a-power-deal-worth-up-to-17-2-billion-heres-whats-firm",
+   "https://last10k.com/sec-filings/gev/0001996810-26-000162.htm",
+   "https://www.gevernova.com/news/press-releases/ge-vernova-reports-fourth-quarter-full-year-2025-financial-results",
+   "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf"
   ]
  },
  {
   "ticker": "BE",
   "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
+  "rev_ttm_b": 3.83,
+  "rev_growth_ttm_pct": 111.0,
   "rev_growth_q_pct": 138.1,
   "organic_share": 1.0,
   "gross_margin_pct": 33.8,
   "gross_margin_prior_pct": 29.2,
   "op_margin_pct": 18.2,
   "op_margin_prior_pct": 1.5,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   37.4,
+   10.5,
+   11.2
+  ],
+  "op_margin_hist_pct": [
+   3.6,
+   1.6,
+   null
+  ],
+  "fcf_ttm_b": 0.44,
   "cash_b": 2.49,
-  "debt_b": 2.48,
+  "debt_b": 2.66,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -196,7 +249,15 @@
   "backlog_b": null,
   "backlog_growth_pct": null,
   "guidance": "raised",
-  "contracts_90d": [],
+  "contracts_90d": [
+   {
+    "what": "NTT DATA agreement for 900 MW of onsite fuel-cell power across global data centers, shipments from 2027, Bloom's largest international project",
+    "value_b": null,
+    "date": "2026-11-05",
+    "source": "NTT DATA",
+    "url": "https://www.nttdata.com/en-us/news/2026/11/ntt-data-announces-agreement-with-bloom-energy"
+   }
+  ],
   "investments": "Doubling Fremont fuel-cell capacity toward 2 GW; Q3 capex jumped to $153.5M (vs $12.3M), leaving quarterly FCF about -$181M.",
   "news_90d": [
    {
@@ -205,6 +266,13 @@
     "date": "2026-10-29",
     "source": "SEC 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm"
+   },
+   {
+    "what": "NTT DATA picks Bloom fuel cells as primary power for 900 MW of data centers, with intent to reach GW scale",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "NTT DATA",
+    "url": "https://www.nttdata.com/en-us/news/2026/11/ntt-data-announces-agreement-with-bloom-energy"
    },
    {
     "what": "Operating cash flow turned negative in Q3 (-$27M) as capex ramped",
@@ -224,50 +292,78 @@
   "bottleneck_note": "Leading scaled solid-oxide fuel-cell maker offering fast behind-the-meter power that skips grid queues; competes with gas turbines/recips (Caterpillar, GEV aeroderivatives) and grid power; moderate replaceability.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001664703/000162828026066890/ex991_q326financialresults.htm",
-   "https://rallies.ai/news/oracle-signs-3b-deal-for-28gw-bloom-energy-fuel-cells-microsoft-data-center-boost"
+   "https://rallies.ai/news/oracle-signs-3b-deal-for-28gw-bloom-energy-fuel-cells-microsoft-data-center-boost",
+   "https://www.sec.gov/Archives/edgar/data/1664703/000162828026005798/ex991_q42025financialresul.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001664703/000162828026050150/ex991_q226financialresults.htm",
+   "https://www.nttdata.com/en-us/news/2026/11/ntt-data-announces-agreement-with-bloom-energy"
   ],
   "rev_size_est_b": 3.5
  },
  {
   "ticker": "CRWV",
-  "period": "Q2 2026 (Jun-26); Q3 reports Nov 10",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 112.5,
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 9.89,
+  "rev_growth_ttm_pct": 129.6,
+  "rev_growth_q_pct": 168.2,
   "organic_share": 1.0,
-  "gross_margin_pct": 65.9,
-  "gross_margin_prior_pct": 74.2,
-  "op_margin_pct": -1.9,
-  "op_margin_prior_pct": 1.6,
-  "fcf_ttm_b": null,
-  "cash_b": 5.52,
-  "debt_b": 35.1,
+  "gross_margin_pct": 67.7,
+  "gross_margin_prior_pct": 73.0,
+  "op_margin_pct": 5.7,
+  "op_margin_prior_pct": 3.8,
+  "rev_growth_hist_pct": [
+   168.0,
+   737.0,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -0.9,
+   16.9,
+   null
+  ],
+  "fcf_ttm_b": -20.42,
+  "cash_b": 4.18,
+  "debt_b": 46.9,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
   "rev_per_customer_growth_pct": null,
   "nrr_pct": null,
-  "top_customer_pct": 36.0,
-  "top3_customers_pct": 72.0,
-  "backlog_b": 104.2,
-  "backlog_growth_pct": null,
+  "top_customer_pct": 30.0,
+  "top3_customers_pct": null,
+  "backlog_b": 132.5,
+  "backlog_growth_pct": 138.0,
   "guidance": "raised",
-  "contracts_90d": [],
-  "investments": "FY26 capex guide $35-39B vs revenue guide $12.4-13.2B; funded by DDTL 5.5 ($2.6B, Aug-26) and $3.7B 2.875% converts due 2033 (Sep-26); Reuters puts total debt near $50B.",
+  "contracts_90d": [
+   {
+    "what": "New customer expected to prepay >$1.5B; total prepayments/deposits expected >$10.5B in the three months after Q3",
+    "value_b": null,
+    "date": "2026-12-07",
+    "source": "CoreWeave release",
+    "url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
+   }
+  ],
+  "investments": "FY26 capex guide $37-39B (Q3 company-defined capex $14.5B) vs revenue guide $13.0-13.3B; >4.6 GW contracted / >1.7 GW active power; Dec-26 raised $3B equity (Jane Street buyer, with $95 warrants), ~$650M ATM and a $4.3B investment-grade DDTL, saying parent-level needs for backlog are funded through 2027.",
   "news_90d": [
    {
-    "what": "Reuters: CDS pricing implies ~63% five-year default probability, up from ~30% a year earlier; total debt ~ $50B",
-    "tone": "bad",
-    "date": "2026-10-15",
-    "source": "Reuters (via WHBL)",
-    "url": "https://whbl.com/2026/10/15/factbox-coreweaves-ai-contracts-and-the-lenders-financing-its-build-out/"
+    "what": "Q3 revenue +168% to $3.66B, backlog $132.5B (+138% YoY), FY26 guide raised; GAAP net loss widened to $709M on interest costs",
+    "tone": "good",
+    "date": "2026-11-10",
+    "source": "RTTNews / Pulse 2.0",
+    "url": "https://www.rttnews.com/3712745/coreweave-reports-wider-q3-net-loss.aspx?type=ern"
    },
    {
-    "what": "Priced $3.7B of 2.875% convertible notes due 2033",
+    "what": "Priced $3B equity sale (shares, pre-funded warrants plus $95 warrants) bought by Jane Street, plus ~$650M ATM; says backlog funded through 2027 (dilutive)",
     "tone": "neutral",
-    "date": "2026-09-15",
-    "source": "Reuters (via WHBL)",
-    "url": "https://whbl.com/2026/10/15/factbox-coreweaves-ai-contracts-and-the-lenders-financing-its-build-out/"
+    "date": "2026-12-07",
+    "source": "CoreWeave release",
+    "url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
+   },
+   {
+    "what": "Closed $4.3B DDTL 4.5 rated investment grade (Fitch A-, Moody's Baa1) at SOFR+300 bp, backed by an IG customer contract",
+    "tone": "good",
+    "date": "2026-12-14",
+    "source": "Business Wire via Finviz",
+    "url": "https://finviz.com/news/433169/coreweave-closes-43-billion-investment-grade-financing-facility-further-capitalizing-on-the-strength-of-its-contracted-customer-demand"
    }
   ],
   "industries_served": [
@@ -276,27 +372,42 @@
    "enterprise AI inference",
    "finance/quant"
   ],
-  "bottleneck_note": "Largest independent GPU cloud with early NVIDIA allocation and multi-year take-or-pay contracts (Microsoft, OpenAI, Meta, Anthropic); competes with hyperscalers, Nebius, Oracle, Lambda; replaceable over time.",
+  "bottleneck_note": "Largest independent GPU cloud with early NVIDIA allocation and multi-year take-or-pay contracts (Microsoft, OpenAI, Meta, Anthropic, Jane Street); customer mix diversifying (top customer 30% in Q3 vs 67% a year ago); competes with hyperscalers, Nebius, Oracle, Lambda; replaceable over time.",
   "sources": [
-   "https://beancount.io/blog/2026/09/22/coreweave-fy2026-q2-earnings-analysis",
-   "https://whbl.com/2026/10/15/factbox-coreweaves-ai-contracts-and-the-lenders-financing-its-build-out/"
+   "https://www.rttnews.com/3712745/coreweave-reports-wider-q3-net-loss.aspx?type=ern",
+   "https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/",
+   "https://sec-api.io/insights/coreweave-crwv-q3-2026-earnings-132-5bn-backlog-4-6-gw-contracted-power-and-46-9bn-of-debt-sec-filing-analysis",
+   "https://unite.ai/coreweave-ai-cloud-revenue-climbs-168-as-backlog-more-than-doubles",
+   "https://www.businesswire.com/news/home/20260226281661/en/CoreWeave-Reports-Strong-Fourth-Quarter-and-Fiscal-Year-2025-Results",
+   "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+   "https://finviz.com/news/433169/coreweave-closes-43-billion-investment-grade-financing-facility-further-capitalizing-on-the-strength-of-its-contracted-customer-demand"
   ],
   "rev_size_est_b": 10
  },
  {
   "ticker": "NBIS",
-  "period": "Q2 2026 (Jun-26); Q3 reports Nov 12",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 454.0,
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 2.19,
+  "rev_growth_ttm_pct": 549.0,
+  "rev_growth_q_pct": 571.3,
   "organic_share": 1.0,
-  "gross_margin_pct": 77.1,
-  "gross_margin_prior_pct": 71.4,
-  "op_margin_pct": -30.2,
-  "op_margin_prior_pct": -105.8,
-  "fcf_ttm_b": null,
-  "cash_b": 8.0,
-  "debt_b": null,
+  "gross_margin_pct": 77.6,
+  "gross_margin_prior_pct": 70.6,
+  "op_margin_pct": 5.1,
+  "op_margin_prior_pct": -89.1,
+  "rev_growth_hist_pct": [
+   479.0,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   null,
+   null,
+   null
+  ],
+  "fcf_ttm_b": -12.47,
+  "cash_b": 7.43,
+  "debt_b": 14.19,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -304,18 +415,47 @@
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 40.0,
+  "backlog_b": 38.7,
   "backlog_growth_pct": null,
-  "guidance": "maintained",
-  "contracts_90d": [],
-  "investments": "Q2 capex ~$5.7B (~10x revenue); targeting 5 GW contracted power by YE26 and >1 GW/yr deployments from 2027; funded by ~$2.8B ATM equity, $775M asset-backed facility and >$9B expected customer prepayments.",
+  "guidance": "cut",
+  "contracts_90d": [
+   {
+    "what": "Israeli government 6-year deal for NVIDIA GPU capacity (NIS 2.59B) for academia, public sector and industry, from Nov 2027",
+    "value_b": 0.78,
+    "date": "2026-12-22",
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nebius-bags-778-m-ai-computing-deal-in-israel-set-to-offer-access-to-nvidia-s-ai-accelerators/cNdhiccRa4M"
+   },
+   {
+    "what": ">$12B of contract value signed since start of Q3 incl. first 5-year AI cloud deals; Palantir names Nebius a preferred AI cloud partner",
+    "value_b": 12.0,
+    "date": "2026-11-12",
+    "source": "SEC 6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126008/tm2629571d1_ex99-2.htm"
+   }
+  ],
+  "investments": "Q3 capex ~$7.3B (9M $15.4B); FY26 capex raised to ~$27B, prelim 2027 capex $40-45B vs 2027 revenue $12-13B, pre-tax breakeven targeted Q4 2027; >4 GW contracted power (5 GW YE target); funded by $5.75B converts, $3.5B Citi secured facility (Oct), $775M ABS and large customer prepayments.",
   "news_90d": [
    {
-    "what": "Q2 revenue +454%, ARR $3.0B, >$40B customer commitments; contracted-power target raised to 5 GW",
+    "what": "Q3 revenue +571% to $981M, first positive GAAP operating income (~$50M), ARR $6.4B",
     "tone": "good",
-    "date": "2026-08-12",
+    "date": "2026-11-12",
     "source": "SEC 6-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001513845/000110465926094568/tm2622968d1_ex99-2.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126008/tm2629571d1_ex99-2.htm"
+   },
+   {
+    "what": "FY26 revenue steered to low end of $3.0-3.4B, >$7B ARR goal pushed to Feb-27, capex raised to ~$27B; debt reached $14.2B",
+    "tone": "bad",
+    "date": "2026-11-12",
+    "source": "SEC 6-K / Business Wire",
+    "url": "https://www.morningstar.com/news/business-wire/20261112208769/nebius-reports-third-quarter-2026-financial-results"
+   },
+   {
+    "what": "Won ~$778M Israeli national AI compute contract",
+    "tone": "good",
+    "date": "2026-12-22",
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nebius-bags-778-m-ai-computing-deal-in-israel-set-to-offer-access-to-nvidia-s-ai-accelerators/cNdhiccRa4M"
    }
   ],
   "industries_served": [
@@ -327,22 +467,35 @@
   ],
   "bottleneck_note": "Full-stack European/US AI cloud with own data centers and software; competes with CoreWeave, hyperscalers, Oracle; replaceable but capacity-constrained market.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001513845/000110465926094568/tm2622968d1_ex99-2.htm",
-   "https://www.streetinsider.com/Basic+Content/Nebius+secures+%2427+billion+AI+infrastructure+deal+with+Meta/26162165.html"
+   "https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126008/tm2629571d1_ex99-2.htm",
+   "https://www.morningstar.com/news/business-wire/20261112208769/nebius-reports-third-quarter-2026-financial-results",
+   "https://finviz.com/news/421695/nebius-group-reports-571-revenue-growth-to-9808-million-in-third-quarter-of-2026",
+   "https://247wallst.com/investing/2026/02/12/nebius-groups-mushrooming-capex-overshadows-its-hypergrowth/",
+   "https://stocktwits.com/news-articles/markets/equity/nebius-bags-778-m-ai-computing-deal-in-israel-set-to-offer-access-to-nvidia-s-ai-accelerators/cNdhiccRa4M"
   ],
   "rev_size_est_b": 1.5
  },
  {
   "ticker": "IREN",
   "period": "Q1 FY27 (Sep-26)",
-  "rev_ttm_b": null,
+  "rev_ttm_b": 0.69,
   "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": null,
+  "rev_growth_q_pct": -5.1,
   "organic_share": 1.0,
   "gross_margin_pct": 79.8,
   "gross_margin_prior_pct": null,
   "op_margin_pct": -81.6,
   "op_margin_prior_pct": null,
+  "rev_growth_hist_pct": [
+   41.1,
+   168.0,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -148.0,
+   3.5,
+   null
+  ],
   "fcf_ttm_b": null,
   "cash_b": 3.52,
   "debt_b": 10.21,
@@ -361,8 +514,8 @@
     "what": "Expanded contract with unnamed frontier AI lab plus new 5-year contract (~$22M/IT-MW, customer prepays 90% of GPU capex)",
     "value_b": null,
     "date": "2026-11-05",
-    "source": "SEC 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000065/irenreportsq1-fy27result.htm"
+    "source": "GlobeNewswire (company release)",
+    "url": "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html"
    }
   ],
   "investments": "$15B of remaining FY27 capex, $9B funded by cash/GPU financing/prepayments and $6B still to be raised; targeting 0.8 GW data-center capacity by end-2027.",
@@ -371,15 +524,15 @@
     "what": ">$4B ARR target slipped from YE26 to Jan (possibly Feb) 2027; net debt jumped to $4.4B from $0.2B",
     "tone": "bad",
     "date": "2026-11-05",
-    "source": "SEC 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000065/irenreportsq1-fy27result.htm"
+    "source": "GlobeNewswire (company release)",
+    "url": "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html"
    },
    {
     "what": "Revenue +66% QoQ to $228M, AI Cloud $200M; backlog $20.3B (+22% QoQ); contract pricing up 11-12%",
     "tone": "good",
     "date": "2026-11-05",
-    "source": "SEC 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000065/irenreportsq1-fy27result.htm"
+    "source": "GlobeNewswire (company release)",
+    "url": "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html"
    }
   ],
   "industries_served": [
@@ -390,69 +543,34 @@
   ],
   "bottleneck_note": "Owns large powered sites (key scarce input) and runs GPU cloud; competes with CoreWeave, Nebius, Applied Digital, Cipher/TeraWulf; moderate replaceability.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000065/irenreportsq1-fy27result.htm"
+   "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html",
+   "https://www.globenewswire.com/news-release/2026/08/27/3352401/0/en/iren-reports-fy26-results.html",
+   "https://247wallst.com/cards/customers-are-now-funding-iren-s-gpu-buildout-up-front-whic-iren-quote-01m6prssqwd3kdk2zhzykr0jxr"
   ],
   "rev_size_est_b": 2
  },
  {
-  "ticker": "APLD",
-  "period": "FQ1 FY27 (Aug-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 322.0,
-  "organic_share": 1.0,
-  "gross_margin_pct": 15.3,
-  "gross_margin_prior_pct": 27.2,
-  "op_margin_pct": -18.3,
-  "op_margin_prior_pct": -12.1,
-  "fcf_ttm_b": null,
-  "cash_b": 2.95,
-  "debt_b": 6.38,
-  "pre_revenue": false,
-  "peak_cycle": false,
-  "customer_growth_pct": null,
-  "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": 36.0,
-  "backlog_growth_pct": null,
-  "guidance": "none",
-  "contracts_90d": [],
-  "investments": "Quarterly capex $2.07B (6x revenue) building Polaris Forge 1-3 and Delta Forge 1-2; issued $1.59B 7% secured notes due 2031; Finland power deal up to ~1 GW.",
-  "news_90d": [
-   {
-    "what": "FQ1 revenue +322% to $342M, but $183.5M was one-off tenant fit-out; base rent only ~$66M; op loss widened to $62M",
-    "tone": "neutral",
-    "date": "2026-10-07",
-    "source": "SEC 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001144879/000114487926000057/apldq127earningsrelease.htm"
-   }
-  ],
-  "industries_served": [
-   "hyperscalers",
-   "AI neoclouds (CoreWeave)",
-   "AI training/inference hosting"
-  ],
-  "bottleneck_note": "Developer/lessor of powered AI campuses (1.41 GW leased) on 15-year take-or-pay leases; competes with other powered-land developers (IREN, Cipher, Galaxy, colo REITs); limited moat beyond power access.",
-  "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001144879/000114487926000057/apldq127earningsrelease.htm",
-   "https://stocktwits.com/news-articles/markets/equity/apld-stock-rallies-after-hours-on-massive-7.5-billion-hyperscaler-lease/cZXxQg3RenY"
-  ],
-  "rev_size_est_b": 1
- },
- {
   "ticker": "EQIX",
   "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
+  "rev_ttm_b": 10.06,
+  "rev_growth_ttm_pct": 11.1,
   "rev_growth_q_pct": 11.0,
   "organic_share": 1.0,
   "gross_margin_pct": 51.1,
   "gross_margin_prior_pct": 50.7,
   "op_margin_pct": 23.3,
   "op_margin_prior_pct": 20.5,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   5.4,
+   6.8,
+   12.7
+  ],
+  "op_margin_hist_pct": [
+   20.1,
+   15.2,
+   null
+  ],
+  "fcf_ttm_b": -2.49,
   "cash_b": 3.6,
   "debt_b": 22.84,
   "pre_revenue": false,
@@ -492,8 +610,157 @@
   ],
   "bottleneck_note": "Largest global interconnection-rich colocation platform with strong network effects and switching costs; competes with Digital Realty, hyperscaler self-build and regional colos.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001101239/000110123926000178/a991eqix-q326xpr.htm"
+   "https://www.sec.gov/Archives/edgar/data/0001101239/000110123926000178/a991eqix-q326xpr.htm",
+   "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000030/february112026pressrelease-.htm"
   ],
   "rev_size_est_b": 9.3
+ },
+ {
+  "ticker": "NVT",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 5.3,
+  "rev_growth_ttm_pct": 48.0,
+  "rev_growth_q_pct": 43.7,
+  "organic_share": 1.0,
+  "gross_margin_pct": 35.8,
+  "gross_margin_prior_pct": 37.4,
+  "op_margin_pct": 18.6,
+  "op_margin_prior_pct": 15.8,
+  "rev_growth_hist_pct": [
+   29.5,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   15.8,
+   17.5,
+   null
+  ],
+  "fcf_ttm_b": 0.68,
+  "cash_b": 1.12,
+  "debt_b": 2.18,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 2.6,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "Closed Maverick Power (power distribution for data centers) Oct 1, partly funded by $800M 10-yr notes; 2026 capex ~$140M (~2.5% of sales); new Arizona engineered-buildings plant and Blaine 2 liquid-cooling plant to produce from mid-2027.",
+  "news_90d": [
+   {
+    "what": "Q3 sales +44% (all organic), op income +70%; FY26 guide raised to 48-49% reported / 38-39% organic growth",
+    "tone": "good",
+    "date": "2026-10-30",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001720635/000162828026068391/q32026nvtpressrelease.htm"
+   },
+   {
+    "what": "Q4 organic growth guided down to 26-29% and gross margin slipped to 35.8% from 37.4%; shares fell >6% pre-market despite the raise",
+    "tone": "bad",
+    "date": "2026-10-30",
+    "source": "RTTNews",
+    "url": "https://www.rttnews.com/3706497/nvent-electric-q3-profit-rises-raises-full-year-outlook.aspx"
+   },
+   {
+    "what": "Completed Maverick Power acquisition, adding a power-distribution platform for data centers",
+    "tone": "neutral",
+    "date": "2026-10-01",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001720635/000162828026068391/q32026nvtpressrelease.htm"
+   }
+  ],
+  "industries_served": [
+   "AI/hyperscale data centers",
+   "utilities/power",
+   "commercial & industrial buildings",
+   "energy",
+   "infrastructure"
+  ],
+  "bottleneck_note": "Specialist in enclosures, electrical connections, and data-center liquid cooling and power distribution; infrastructure now ~60% of sales; competes with Vertiv, Schneider, Eaton, Rittal, Hubbell; moderately replaceable.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001720635/000162828026068391/q32026nvtpressrelease.htm",
+   "https://www.rttnews.com/3706497/nvent-electric-q3-profit-rises-raises-full-year-outlook.aspx",
+   "https://s22.q4cdn.com/268397047/files/content_files/NVT-Q3_26-Earnings-Transcript.pdf",
+   "https://s22.q4cdn.com/268397047/files/doc_financials/2025/q4/2025-Q4-Earnings-Deck.pdf"
+  ]
+ },
+ {
+  "ticker": "CORZ",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 0.59,
+  "rev_growth_ttm_pct": 77.2,
+  "rev_growth_q_pct": 187.2,
+  "organic_share": 1.0,
+  "gross_margin_pct": 52.9,
+  "gross_margin_prior_pct": 4.8,
+  "op_margin_pct": 31.1,
+  "op_margin_prior_pct": -67.6,
+  "rev_growth_hist_pct": [
+   -37.5,
+   1.7,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -77.0,
+   -27.8,
+   1.8
+  ],
+  "fcf_ttm_b": -1.32,
+  "cash_b": 0.8,
+  "debt_b": 4.3,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "Q3 capex $985M (9M $1.49B, part customer-funded); $3.3B 7.75% senior secured notes due 2031; bought Polaris DS (~$444M, Aug) adding 440 MW at Muskogee, planned 1.5 GW there; AMD 530 MW leases deliver H1'27-2028.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +187% to $233M with colocation $215M; GAAP op income $72M; 485 MW billing (>$700M annualized)",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001839341/000183934126000028/q32026corescientificinc-ea.htm"
+   },
+   {
+    "what": "Plans to exit bitcoin mining by end-2026 and run as pure high-density colocation provider in 2027",
+    "tone": "neutral",
+    "date": "2026-11-05",
+    "source": "Baxtel",
+    "url": "https://baxtel.com/news/core-scientific-to-exit-bitcoin-mining-as-colocation-billing-reaches-485mw"
+   },
+   {
+    "what": "Q3 net income of $1.18B was mostly a $1.03B non-cash warrant/CVR revaluation gain; 9M GAAP operating loss $317M",
+    "tone": "neutral",
+    "date": "2026-11-05",
+    "source": "SEC 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001839341/000183934126000030/core-20260930.htm"
+   }
+  ],
+  "industries_served": [
+   "AI/HPC colocation",
+   "GPU cloud providers (CoreWeave)",
+   "chipmakers (AMD)",
+   "bitcoin mining (exiting)"
+  ],
+  "bottleneck_note": "Owns large grid-connected powered campuses (scarce input) but colocation revenue is concentrated in a single customer (CoreWeave, 590 MW) with AMD as second; competes with IREN, Applied Digital, Cipher, TeraWulf, Galaxy and traditional colos; moderately replaceable.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001839341/000183934126000028/q32026corescientificinc-ea.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001839341/000183934126000030/core-20260930.htm",
+   "https://investors.corescientific.com/news-events/press-releases/detail/127/core-scientific-announces-fourth-quarter-fiscal-year-2025-results",
+   "https://www.sec.gov/Archives/edgar/data/1839341/000162828025008130/q42024corescientificinc-ea.htm",
+   "https://baxtel.com/news/core-scientific-to-exit-bitcoin-mining-as-colocation-billing-reaches-485mw"
+  ]
  }
 ]

@@ -2,7 +2,7 @@
  {
   "ticker": "EOSE",
   "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
+  "rev_ttm_b": 0.266,
   "rev_growth_ttm_pct": null,
   "rev_growth_q_pct": 171.1,
   "organic_share": 1.0,
@@ -10,20 +10,27 @@
   "gross_margin_prior_pct": -111.1,
   "op_margin_pct": -95.9,
   "op_margin_prior_pct": -200.7,
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": -0.443,
   "cash_b": 0.344,
-  "debt_b": null,
+  "debt_b": 0.656,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
   "rev_per_customer_growth_pct": null,
   "nrr_pct": null,
-  "top_customer_pct": null,
+  "top_customer_pct": 76.8,
   "top3_customers_pct": null,
   "backlog_b": 0.765,
   "backlog_growth_pct": 19.0,
   "guidance": "cut",
   "contracts_90d": [
+   {
+    "what": "Sale of 2026-27 Section 45X production tax credits to an unnamed Fortune 500 buyer (min $150M, up to $165M; $135-148.5M net cash, ~$27M received in Dec)",
+    "value_b": 0.15,
+    "date": "2026-12-22",
+    "source": "Eos release (GlobeNewswire via Finviz)",
+    "url": "https://finviz.com/news/435931/eos-energy-to-receive-up-to-1485-million-in-net-proceeds-through-sale-of-section-45x-production-tax-credits"
+   },
    {
     "what": "10 MW/100 MWh Z3 long-duration storage project with MN8 Energy serving Google data centers in West Virginia",
     "value_b": null,
@@ -39,28 +46,28 @@
     "url": "https://www.sec.gov/Archives/edgar/data/0001805077/000162828026070528/eoseq3fy26earningsreleas.htm"
    }
   ],
-  "investments": "Scaling zinc-battery manufacturing (Thorn Hill consolidation); received $87M first advance of second DOE loan tranche; Cerberus credit agreement. 9M operating cash burn $262M.",
+  "investments": "Scaling zinc-battery manufacturing (Thorn Hill consolidation); 9M capex $106M; $87M DOE loan advance; Cerberus credit line (~$547M drawn) and $109M related-party notes; 45X credit sale adds up to $148.5M net through 2028.",
   "news_90d": [
    {
-    "what": "Q3 revenue up 171% to $82.7M with gross margin improving to about -53% from -111%, but still deeply gross-negative",
+    "what": "Q3 revenue +171% to $82.7M and gross margin up ~58 pts to about -53%, but ~83% of Q3 revenue was from related parties and FY26 revenue now guided to lower half of $300-350M",
     "tone": "mixed",
-    "date": "2026-10-19",
-    "source": "Energy-Storage.news",
-    "url": "https://www.energy-storage.news/eos-releases-preliminary-q3-results-reports-record-quarterly-revenue-as-gross-margin-losses-narrow/"
+    "date": "2026-11-05",
+    "source": "Eos Q3 release (GlobeNewswire via Finviz)",
+    "url": "https://finviz.com/news/416632/eos-energy-enterprises-reports-third-quarter-2026-revenue-of-827-million-up-171-year-over-year-with-gross-margin-improving-58-percentage-points"
    },
    {
-    "what": "FY2026 revenue now expected in lower half of $300-350M range; Thorn Hill consolidation to cut Q4 capacity",
-    "tone": "bad",
-    "date": null,
-    "source": "Eos Q3 2026 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001805077/000162828026070528/eoseq3fy26earningsreleas.htm"
+    "what": "Agreed to sell 45X tax credits for up to $148.5M net proceeds paid quarterly through May 2028, easing cash burn",
+    "tone": "good",
+    "date": "2026-12-22",
+    "source": "Eos release (GlobeNewswire via Finviz)",
+    "url": "https://finviz.com/news/435931/eos-energy-to-receive-up-to-1485-million-in-net-proceeds-through-sale-of-section-45x-production-tax-credits"
    },
    {
-    "what": "About $68M of Q3 revenue came from related-party customers; Q3 net income driven by non-cash mark-to-market gains",
+    "what": "9M operating cash burn $262M plus $106M capex; one customer was ~77% of Q3 revenue",
     "tone": "bad",
-    "date": null,
-    "source": "Eos Q3 2026 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001805077/000162828026070528/eoseq3fy26earningsreleas.htm"
+    "date": "2026-11-05",
+    "source": "Eos Q3 10-Q (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001805077/000162828026070529/eose-20260930.htm"
    }
   ],
   "industries_served": [
@@ -71,70 +78,27 @@
   ],
   "bottleneck_note": "Niche non-lithium zinc long-duration storage; differentiated chemistry and US manufacturing but easily substituted by lithium-ion BESS (Tesla, Fluence, Wartsila, Chinese LFP) and other LDES (Form Energy, ESS).",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001805077/000162828026070528/eoseq3fy26earningsreleas.htm",
-   "https://www.energy-storage.news/eos-releases-preliminary-q3-results-reports-record-quarterly-revenue-as-gross-margin-losses-narrow/"
+   "https://finviz.com/news/416632/eos-energy-enterprises-reports-third-quarter-2026-revenue-of-827-million-up-171-year-over-year-with-gross-margin-improving-58-percentage-points",
+   "https://www.sec.gov/Archives/edgar/data/0001805077/000162828026070529/eose-20260930.htm",
+   "https://finviz.com/news/435931/eos-energy-to-receive-up-to-1485-million-in-net-proceeds-through-sale-of-section-45x-production-tax-credits",
+   "https://stockanalysis.com/stocks/eose/financials/"
   ],
-  "rev_size_est_b": 0.25
- },
- {
-  "ticker": "FLNC",
-  "period": "Q3 FY26 (Jun-26); FQ4 not yet reported",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 7.9,
-  "organic_share": 1.0,
-  "gross_margin_pct": 5.1,
-  "gross_margin_prior_pct": 14.8,
-  "op_margin_pct": -8.8,
-  "op_margin_prior_pct": 0.7,
-  "fcf_ttm_b": null,
-  "cash_b": 0.365,
-  "debt_b": 0.392,
-  "pre_revenue": false,
-  "peak_cycle": false,
-  "customer_growth_pct": null,
-  "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": 6.4,
-  "backlog_growth_pct": null,
-  "guidance": "cut",
-  "contracts_90d": [],
-  "investments": "Light capex (9M ~$21M); ~$15M upfront cost for planned battery supply agreement to localize cells; 9M FCF -$299M; liquidity ~$863M. Siemens and AES are founding shareholders.",
-  "news_90d": [
-   {
-    "what": "FY26 guidance cut: revenue to $2.9-3.1B from $3.2-3.6B and adj. EBITDA to about -$30M to $10M as ~$400M of deliveries slip to FY27 on contract-manufacturing delays",
-    "tone": "bad",
-    "date": "2026-08-05",
-    "source": "Fluence FQ3 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001868941/000186894126000028/flncq3fy26earningspressrel.htm"
-   },
-   {
-    "what": "Record ~$6.4B backlog; ~$850M of data-center business secured incl. ~$550M hyperscaler awards in July",
-    "tone": "good",
-    "date": "2026-08-05",
-    "source": "Fluence FQ3 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001868941/000186894126000028/flncq3fy26earningspressrel.htm"
-   }
+  "rev_size_est_b": 0.25,
+  "rev_growth_hist_pct": [
+   631.8,
+   -4.7,
+   -8.6
   ],
-  "industries_served": [
-   "utility grid storage",
-   "renewables",
-   "data centers",
-   "energy trading software"
-  ],
-  "bottleneck_note": "Top-3 global BESS integrator with bankable track record and software, but low-margin, commoditizing integration business; competes with Tesla Megapack, Sungrow, BYD, Wartsila, Powin.",
-  "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001868941/000186894126000028/flncq3fy26earningspressrel.htm",
-   "https://www.pulse.bot/climatetech/news/fluence-energy-signs-master-supply-agreements-with-two-major-hyperscalers-ab152262-12ca-4748-906d-ce9e2b811a11/"
-  ],
-  "rev_size_est_b": 3
+  "op_margin_hist_pct": [
+   -225.5,
+   -1064.1,
+   -890.1
+  ]
  },
  {
   "ticker": "FSLR",
   "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": 5.0,
+  "rev_ttm_b": 5.014,
   "rev_growth_ttm_pct": -1.1,
   "rev_growth_q_pct": -22.8,
   "organic_share": 1.0,
@@ -142,7 +106,7 @@
   "gross_margin_prior_pct": 38.3,
   "op_margin_pct": 44.4,
   "op_margin_prior_pct": 29.2,
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": 0.233,
   "cash_b": 1.624,
   "debt_b": 0.108,
   "pre_revenue": false,
@@ -190,88 +154,32 @@
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001274494/000127449426000211/ex991pressreleaseq3-2026.htm",
    "https://mercomindia.com/first-solar-cuts-2026-guidance-as-q3-revenue-falls-23-yoy",
-   "https://www.pv-tech.org/first-solar-net-sales-gross-profit-tick-upwards-2025/"
-  ]
- },
- {
-  "ticker": "QS",
-  "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": null,
-  "organic_share": 1.0,
-  "gross_margin_pct": null,
-  "gross_margin_prior_pct": null,
-  "op_margin_pct": null,
-  "op_margin_prior_pct": null,
-  "fcf_ttm_b": null,
-  "cash_b": 0.82,
-  "debt_b": 0.0,
-  "pre_revenue": true,
-  "peak_cycle": false,
-  "customer_growth_pct": null,
-  "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": null,
-  "backlog_growth_pct": null,
-  "guidance": "maintained",
-  "contracts_90d": [
-   {
-    "what": "Ecosystem partnership with Muehlbauer for cell-assembly equipment for planned 100-MWh line",
-    "value_b": null,
-    "date": "2026-10-21",
-    "source": "QuantumScape Q3 2026 shareholder letter (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001811414/000119312526427862/qs-ex99_1.htm"
-   },
-   {
-    "what": "Agreement with a new unnamed mobility customer; Honda billings began",
-    "value_b": null,
-    "date": "2026-10-21",
-    "source": "QuantumScape Q3 2026 shareholder letter (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001811414/000119312526427862/qs-ex99_1.htm"
-   }
+   "https://www.pv-tech.org/first-solar-net-sales-gross-profit-tick-upwards-2025/",
+   "https://stockanalysis.com/stocks/fslr/financials/"
   ],
-  "investments": "R&D $74M in Q3 (9M $241M); 2026 capex guide $27-37M; capital-light licensing model with PowerCo; liquidity ~$820M (~2.8 yrs at guided burn).",
-  "news_90d": [
-   {
-    "what": "PowerCo statement of work being realigned and IP license pending, with risk no agreement is reached on updated milestones",
-    "tone": "bad",
-    "date": "2026-10-21",
-    "source": "QuantumScape Q3 2026 shareholder letter (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001811414/000119312526427862/qs-ex99_1.htm"
-   },
-   {
-    "what": "Q3 customer billings of $9.8M; 2026 adj. EBITDA loss guide of $250-275M reiterated",
-    "tone": "neutral",
-    "date": "2026-10-21",
-    "source": "QuantumScape Q3 2026 shareholder letter (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001811414/000119312526427862/qs-ex99_1.htm"
-   }
+  "rev_growth_hist_pct": [
+   24.1,
+   26.8,
+   26.7
   ],
-  "industries_served": [
-   "electric vehicles",
-   "automotive OEMs",
-   "energy storage"
-  ],
-  "bottleneck_note": "Leading solid-state cell IP with OEM licensing deals (VW PowerCo, Honda), but unproven at scale; competes with Solid Power, Factorial, Samsung SDI, Toyota, CATL and improving lithium-ion.",
-  "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001811414/000119312526427862/qs-ex99_1.htm"
+  "op_margin_hist_pct": [
+   30.6,
+   33.1,
+   26.7
   ]
  },
  {
   "ticker": "ALB",
   "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
+  "rev_ttm_b": 6.153,
+  "rev_growth_ttm_pct": 24.4,
   "rev_growth_q_pct": 18.8,
   "organic_share": 1.0,
   "gross_margin_pct": 19.4,
   "gross_margin_prior_pct": 9.0,
   "op_margin_pct": 9.5,
   "op_margin_prior_pct": -16.6,
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": 1.444,
   "cash_b": 1.846,
   "debt_b": 1.881,
   "pre_revenue": false,
@@ -285,7 +193,7 @@
   "backlog_growth_pct": null,
   "guidance": "raised",
   "contracts_90d": [],
-  "investments": "2026 capex cut to $300-350M from ~$500M; R&D ~0.5% of revenue ($8M in Q3); Ketjen controlling stake and Eurecat divested in Q1 2026.",
+  "investments": "2026 capex cut to $300-350M from ~$500M; 9M FCF about $1.2B; Kemerton abandoned (Q4 write-off $2.3-2.6B); exploring sale of Chinese refineries; R&D ~0.5% of revenue; Ketjen stake and Eurecat divested Q1 2026.",
   "news_90d": [
    {
     "what": "Q3 sales up 19% (about 43% ex-divested catalysts) on realized lithium price nearly doubling to ~$20/kg; Energy Storage volume down 19%",
@@ -295,11 +203,18 @@
     "url": "https://www.sec.gov/Archives/edgar/data/0000915913/000091591326000128/a3q26earningsreleaseex991.htm"
    },
    {
-    "what": "Specialties EBITDA outlook raised; Q4 expected to fall sequentially on lower lithium prices; Talison CGP3 delay after fire",
+    "what": "Will not restart Kemerton lithium hydroxide plant; expects $2.3-2.6B mostly non-cash Q4 restructuring charges as lithium hydroxide price fell >50% from May high",
+    "tone": "bad",
+    "date": "2026-12-07",
+    "source": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120826-albemarle-abandons-kemerton-lithium-plant-in-western-australia-amid-weak-prices"
+   },
+   {
+    "what": "Reported to be exploring sale of its four Chinese lithium refineries with JPMorgan (Bloomberg report)",
     "tone": "mixed",
-    "date": "2026-11-04",
-    "source": "Albemarle Q3 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000915913/000091591326000128/a3q26earningsreleaseex991.htm"
+    "date": "2026-12-11",
+    "source": "Bloomberg via Mining.com.au",
+    "url": "https://mining.com.au/albemarle-explores-sale-china-lithium-refineries/"
    }
   ],
   "industries_served": [
@@ -311,22 +226,35 @@
   ],
   "bottleneck_note": "Largest Western lithium producer with tier-1 resources (Greenbushes, Atacama); commodity pricing limits moat; competes with SQM, Ganfeng, Tianqi, Pilbara, Arcadium/Rio Tinto.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0000915913/000091591326000128/a3q26earningsreleaseex991.htm"
+   "https://www.sec.gov/Archives/edgar/data/0000915913/000091591326000128/a3q26earningsreleaseex991.htm",
+   "https://stockanalysis.com/stocks/ALB/financials/",
+   "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120826-albemarle-abandons-kemerton-lithium-plant-in-western-australia-amid-weak-prices",
+   "https://mining.com.au/albemarle-explores-sale-china-lithium-refineries/"
   ],
-  "rev_size_est_b": 5
+  "rev_size_est_b": 5,
+  "rev_growth_hist_pct": [
+   -4.4,
+   -44.1,
+   31.4
+  ],
+  "op_margin_hist_pct": [
+   1.5,
+   -11.1,
+   2.4
+  ]
  },
  {
   "ticker": "MP",
   "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
+  "rev_ttm_b": 0.45,
+  "rev_growth_ttm_pct": 93.5,
   "rev_growth_q_pct": 175.6,
   "organic_share": 1.0,
   "gross_margin_pct": 42.0,
   "gross_margin_prior_pct": 9.5,
   "op_margin_pct": -15.0,
   "op_margin_prior_pct": -125.0,
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": -0.537,
   "cash_b": 1.338,
   "debt_b": 0.936,
   "pre_revenue": false,
@@ -355,6 +283,13 @@
     "date": "2026-11-05",
     "source": "MP Q3 release (SEC 8-K)",
     "url": "https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm"
+   },
+   {
+    "what": "Shares jumped ~12% as House chip-export bill revived fears of Chinese rare-earth retaliation; DoD rule from Jan 1, 2027 bars magnets with Chinese-origin material at any stage",
+    "tone": "good",
+    "date": "2026-12-22",
+    "source": "Kalkine",
+    "url": "https://kalkine.com.au/news/mining/what-drove-mp-materials-nysemp-up-1208-today-as-rare-earth-stocks-gained-ahead-of-a-january-rule"
    }
   ],
   "industries_served": [
@@ -367,9 +302,21 @@
   ],
   "bottleneck_note": "Only scaled US mine-to-magnet rare-earth chain, backed by DoD price floor and offtake; strategic near-monopoly outside China; competitors Lynas, USA Rare Earth, Neo Performance, Chinese producers.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm"
+   "https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm",
+   "https://stockanalysis.com/stocks/mp/financials/",
+   "https://kalkine.com.au/news/mining/what-drove-mp-materials-nysemp-up-1208-today-as-rare-earth-stocks-gained-ahead-of-a-january-rule"
   ],
-  "rev_size_est_b": 0.4
+  "rev_size_est_b": 0.4,
+  "rev_growth_hist_pct": [
+   35.1,
+   -19.6,
+   -52.0
+  ],
+  "op_margin_hist_pct": [
+   -45.6,
+   -79.8,
+   5.8
+  ]
  },
  {
   "ticker": "RKLB",
@@ -382,9 +329,9 @@
   "gross_margin_prior_pct": 36.9,
   "op_margin_pct": -29.6,
   "op_margin_prior_pct": -38.0,
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": -0.326,
   "cash_b": 4.704,
-  "debt_b": 0.001,
+  "debt_b": 0.003,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -411,7 +358,7 @@
     "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm"
    }
   ],
-  "investments": "Neutron medium-lift development; 9M capex $84M; pending Iridium Communications acquisition funded by completed ATM equity offering; prior Mynaric, Motiv, Geost acquisitions.",
+  "investments": "Neutron medium-lift development; 9M capex $84M; Iridium acquisition closed Dec 17, 2026 (~$2.9B cash funded by ATM equity + ~42M shares); prior Mynaric, Motiv, Geost acquisitions.",
   "news_90d": [
    {
     "what": "Q3 revenue $268M (+73%) and backlog ~$3.6B (+52% QoQ); first positive quarterly operating cash flow (~$7M)",
@@ -421,11 +368,18 @@
     "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm"
    },
    {
-    "what": "Pending acquisition of Iridium Communications, funded via ATM equity raise (dilution)",
+    "what": "Completed ~$8B EV Iridium acquisition ($27 cash + 0.4 RKLB share per Iridium share; ~42M new shares), adding 66-satellite constellation and ~$0.87B 2025 revenue",
     "tone": "mixed",
-    "date": "2026-11-09",
-    "source": "Rocket Lab Q3 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm"
+    "date": "2026-12-17",
+    "source": "Breaking Defense / FourWeekMBA",
+    "url": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/"
+   },
+   {
+    "what": "Shares fell >5% after Q3 EPS miss despite 73% revenue growth; Q4 guide $270-290M revenue",
+    "tone": "mixed",
+    "date": "2026-11-10",
+    "source": "Finviz",
+    "url": "https://finviz.com/news/419807/rocket-lab-shares-fall-over-5-after-q3-earnings-miss-despite-73-revenue-growth-and-record-backlog"
    }
   ],
   "industries_served": [
@@ -438,23 +392,36 @@
   "bottleneck_note": "Second-most-active US launcher and vertically integrated space prime; strong position in small launch and spacecraft components; competes with SpaceX, Firefly, Blue Origin, ULA, and satellite builders.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm",
-   "https://ground.news/article/rocket-lab-announces-fourth-quarter-and-full-year-2025-financial-results-posts-record-quarterly-revenue-of-180m-record-annual-revenue-of-60"
+   "https://ground.news/article/rocket-lab-announces-fourth-quarter-and-full-year-2025-financial-results-posts-record-quarterly-revenue-of-180m-record-annual-revenue-of-60",
+   "https://stockanalysis.com/stocks/rklb/financials/",
+   "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/",
+   "https://fourweekmba.com/ai-rocket-lab-closes-8b-iridium-deal-54-offer-now-worth-51/"
+  ],
+  "rev_growth_hist_pct": [
+   38.0,
+   78.3,
+   15.9
+  ],
+  "op_margin_hist_pct": [
+   -38.0,
+   -43.5,
+   -72.7
   ]
  },
  {
   "ticker": "ASTS",
-  "period": "Q2 2026 (Jun-26); Q3 not yet retrieved",
-  "rev_ttm_b": null,
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 0.143,
   "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 2616.0,
+  "rev_growth_q_pct": 187.1,
   "organic_share": 1.0,
-  "gross_margin_pct": 25.1,
-  "gross_margin_prior_pct": null,
-  "op_margin_pct": -944.8,
-  "op_margin_prior_pct": null,
-  "fcf_ttm_b": null,
-  "cash_b": 2.723,
-  "debt_b": 2.972,
+  "gross_margin_pct": 40.2,
+  "gross_margin_prior_pct": 62.6,
+  "op_margin_pct": -398.8,
+  "op_margin_prior_pct": -540.7,
+  "fcf_ttm_b": -1.799,
+  "cash_b": 2.799,
+  "debt_b": 4.093,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -465,22 +432,51 @@
   "backlog_b": 1.3,
   "backlog_growth_pct": null,
   "guidance": "maintained",
-  "contracts_90d": [],
-  "investments": "6M capex ~$859M building BlueBird constellation (production through BlueBird 46); $1.15B 1.625% convertible notes raised July 2026 (pro forma cash >$3.7B); Japan J-LEO JV with Rakuten could bring up to ~$1B government capital.",
-  "news_90d": [
+  "contracts_90d": [
    {
-    "what": "FY2026 revenue guide $150-200M reiterated; ~$1.3B contracted revenue and 60+ MNO partners",
-    "tone": "good",
-    "date": null,
-    "source": "AST Q2 2026 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526342540/asts-ex99_1.htm"
+    "what": "Japan MIC J-LEO agreement (with Rakuten) for about $1.0B non-dilutive funding of midband satellites and launch",
+    "value_b": 1.0,
+    "date": "2026-11-09",
+    "source": "AST Q3 2026 release (Business Wire via Finviz)",
+    "url": "https://finviz.com/news/419591/ast-spacemobile-provides-business-update-and-third-quarter-2026-results"
    },
    {
-    "what": "Q2 operating loss ~$298M including $126M loss on involuntary conversion (satellite loss)",
+    "what": "US Space Force SB-AMTI space-based sensing contract, ~$100M revenue",
+    "value_b": 0.1,
+    "date": "2026-11-09",
+    "source": "AST Q3 2026 presentation (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_2.htm"
+   },
+   {
+    "what": "Firefly to supply 36 engines (+ license) for AST's planned Blacklift heavy rocket, >$1.3B paid partly in AST stock (a cost commitment, not revenue)",
+    "value_b": 1.3,
+    "date": "2026-11-06",
+    "source": "Firefly release (GlobeNewswire via Finviz)",
+    "url": "https://finviz.com/news/418299/firefly-aerospace-signs-rocket-engine-deal-valued-at-more-than-13-billion-with-ast-spacemobile"
+   }
+  ],
+  "investments": "9M capex $1.15B building BlueBird constellation (target 6 satellites/month); ~$4.1B debt (converts) vs ~$2.8B cash + $0.43B restricted; ~$1.0B Japan MIC funding; Blacklift rocket program with >$1.3B Firefly engine commitment.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue $42.3M (+187%) but operating loss widened to ~$169M and constellation timeline slipped again as spending climbed; ~45 satellites now targeted by mid-2027",
     "tone": "bad",
-    "date": null,
-    "source": "AST Q2 2026 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526342540/asts-ex99_1.htm"
+    "date": "2026-11-09",
+    "source": "Finviz",
+    "url": "https://finviz.com/news/419709/ast-spacemobile-edges-the-whisper-but-slips-its-timeline-again-as-spending-climbs"
+   },
+   {
+    "what": "Announced Blacklift, its own 20-ton reusable rocket targeting first launch late 2028, with Firefly engine deal",
+    "tone": "mixed",
+    "date": "2026-11-09",
+    "source": "AST Q3 2026 presentation (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_2.htm"
+   },
+   {
+    "what": "Next BlueBird launch slated for Dec 30, 2026",
+    "tone": "neutral",
+    "date": "2026-12-01",
+    "source": "Advanced Television",
+    "url": "https://www.advanced-television.com/2026/12/01/dec-30th-for-ast-spacemobile-launch/"
    }
   ],
   "industries_served": [
@@ -491,72 +487,92 @@
   ],
   "bottleneck_note": "Large spectrum/patent and MNO-partnership moat in direct-to-cell broadband, but faces SpaceX Starlink Direct-to-Cell (T-Mobile), Lynk, and Apple/Globalstar; execution risk on deployment.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526342540/asts-ex99_1.htm"
+   "https://finviz.com/news/419591/ast-spacemobile-provides-business-update-and-third-quarter-2026-results",
+   "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_2.htm",
+   "https://finviz.com/news/419709/ast-spacemobile-edges-the-whisper-but-slips-its-timeline-again-as-spending-climbs",
+   "https://stockanalysis.com/stocks/ASTS/financials/"
   ],
-  "rev_size_est_b": 0.1
+  "rev_size_est_b": 0.1,
+  "rev_growth_hist_pct": [
+   1505.2,
+   null,
+   -100.0
+  ],
+  "op_margin_hist_pct": [
+   -405.7,
+   -5494.8,
+   null
+  ]
  },
  {
   "ticker": "FLY",
-  "period": "Q2 2026 (Jun-26); Q3 reports Nov 10",
-  "rev_ttm_b": null,
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 0.367,
   "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 659.4,
-  "organic_share": null,
-  "gross_margin_pct": 20.3,
-  "gross_margin_prior_pct": 25.8,
-  "op_margin_pct": -80.9,
-  "op_margin_prior_pct": -351.0,
-  "fcf_ttm_b": null,
-  "cash_b": 0.635,
-  "debt_b": 0.027,
+  "rev_growth_q_pct": 259.6,
+  "organic_share": 0.27,
+  "gross_margin_pct": 22.9,
+  "gross_margin_prior_pct": 27.6,
+  "op_margin_pct": -91.8,
+  "op_margin_prior_pct": -202.1,
+  "fcf_ttm_b": -0.35,
+  "cash_b": 0.535,
+  "debt_b": 0.025,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
   "rev_per_customer_growth_pct": null,
   "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": null,
+  "top_customer_pct": 28.9,
+  "top3_customers_pct": 71.2,
+  "backlog_b": 1.7,
   "backlog_growth_pct": null,
-  "guidance": "none",
+  "guidance": "raised",
   "contracts_90d": [
    {
-    "what": "NASA CLPS award for a rapid Blue Ghost lunar mission",
-    "value_b": 0.144,
-    "date": null,
-    "source": "Firefly Q2 2026 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000022/fly-ex99_1.htm"
+    "what": "Supply 27 Miranda + 9 Vira engines and license to AST SpaceMobile over 3 years, partly paid in AST stock",
+    "value_b": 1.3,
+    "date": "2026-11-06",
+    "source": "Firefly release (GlobeNewswire via Finviz)",
+    "url": "https://finviz.com/news/418299/firefly-aerospace-signs-rocket-engine-deal-valued-at-more-than-13-billion-with-ast-spacemobile"
    },
    {
-    "what": "Space Force Ground-Based Radar Digitization contract",
-    "value_b": 0.094,
-    "date": null,
-    "source": "Firefly Q2 2026 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000022/fly-ex99_1.htm"
+    "what": "Synspective agreement for up to 10 Alpha launches through 2030",
+    "value_b": null,
+    "date": "2026-11-10",
+    "source": "CoinCentral (Q3 results)",
+    "url": "https://coincentral.com/firefly-aerospace-fly-stock-edges-up-after-q3-beat-and-record-1-7b-backlog/"
    },
    {
-    "what": "JPL subcontract for NASA MoonFall mission (Elytra spacecraft delivering lunar drones)",
-    "value_b": 0.075,
-    "date": null,
-    "source": "Firefly Q2 2026 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000022/fly-ex99_1.htm"
+    "what": "SSC Space: two Alpha launches from Sweden",
+    "value_b": null,
+    "date": "2026-11-10",
+    "source": "CoinCentral (Q3 results)",
+    "url": "https://coincentral.com/firefly-aerospace-fly-stock-edges-up-after-q3-beat-and-record-1-7b-backlog/"
    }
   ],
-  "investments": "Alpha Block II and Eclipse (with Northrop) launch development; 6M capex $41M; acquisitions of SciTec (defense software) and Space-ng; 6M FCF about -$185M.",
+  "investments": "Alpha Block II and Eclipse (with Northrop) development; 9M capex $57M; 9M operating cash burn $214M; SciTec acquired Oct 31, 2025 (~$550M adjusted price) drives most growth; Space-ng ($16M) June 2026; $305M revolver undrawn.",
   "news_90d": [
    {
-    "what": "Lockheed Martin Alpha launch agreement extended to up to 25 launches through 2031",
+    "what": "Q3 revenue $110.7M (+260%, ~+24% pro forma for SciTec), backlog record $1.7B, FY26 revenue guide narrowed up to $440-450M; adj. EBITDA loss $69.5M",
     "tone": "good",
-    "date": null,
-    "source": "Firefly Q2 2026 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000022/fly-ex99_1.htm"
+    "date": "2026-11-10",
+    "source": "CoinCentral / Firefly 10-Q",
+    "url": "https://coincentral.com/firefly-aerospace-fly-stock-edges-up-after-q3-beat-and-record-1-7b-backlog/"
    },
    {
-    "what": "Q3 2026 results scheduled for Nov 10, 2026",
-    "tone": "neutral",
+    "what": "Alpha return to flight (Flight 8, Block 2) slated for Q1 2027; launch revenue fell to $4.7M in Q3",
+    "tone": "bad",
     "date": "2026-11-10",
-    "source": "Finviz/Business Wire",
-    "url": "https://finviz.com/news/402667/firefly-aerospace-to-announce-third-quarter-2026-financial-results-on-november-10-2026"
+    "source": "CoinCentral / Firefly 10-Q",
+    "url": "https://coincentral.com/firefly-aerospace-fly-stock-edges-up-after-q3-beat-and-record-1-7b-backlog/"
+   },
+   {
+    "what": ">$1.3B engine supply and license deal with AST SpaceMobile",
+    "tone": "good",
+    "date": "2026-11-06",
+    "source": "Firefly release (GlobeNewswire via Finviz)",
+    "url": "https://finviz.com/news/418299/firefly-aerospace-signs-rocket-engine-deal-valued-at-more-than-13-billion-with-ast-spacemobile"
    }
   ],
   "industries_served": [
@@ -567,24 +583,36 @@
   ],
   "bottleneck_note": "One of few US small/medium launch plus lunar lander providers (Blue Ghost success); competes with Rocket Lab, SpaceX, Intuitive Machines, Astrobotic; Alpha reliability still unproven.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000022/fly-ex99_1.htm",
-   "https://finviz.com/news/402667/firefly-aerospace-to-announce-third-quarter-2026-financial-results-on-november-10-2026"
+   "https://www.sec.gov/Archives/edgar/data/0001860160/000186016026000031/fly-20260930.htm",
+   "https://coincentral.com/firefly-aerospace-fly-stock-edges-up-after-q3-beat-and-record-1-7b-backlog/",
+   "https://finviz.com/news/418299/firefly-aerospace-signs-rocket-engine-deal-valued-at-more-than-13-billion-with-ast-spacemobile",
+   "https://stockanalysis.com/stocks/fly/financials/"
   ],
-  "rev_size_est_b": 0.4
+  "rev_size_est_b": 0.4,
+  "rev_growth_hist_pct": [
+   163.0,
+   10.1,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -139.0,
+   -341.7,
+   -238.8
+  ]
  },
  {
   "ticker": "PL",
-  "period": "Q2 FY27 (Jul-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 58.2,
+  "period": "Q3 FY27 (Oct-26)",
+  "rev_ttm_b": 0.404,
+  "rev_growth_ttm_pct": 43.0,
+  "rev_growth_q_pct": 31.8,
   "organic_share": 1.0,
-  "gross_margin_pct": 56.5,
-  "gross_margin_prior_pct": 57.6,
-  "op_margin_pct": -11.6,
-  "op_margin_prior_pct": -24.5,
+  "gross_margin_pct": 58.4,
+  "gross_margin_prior_pct": 57.0,
+  "op_margin_pct": -20.6,
+  "op_margin_prior_pct": -22.6,
   "fcf_ttm_b": null,
-  "cash_b": 0.865,
+  "cash_b": 0.785,
   "debt_b": 0.448,
   "pre_revenue": false,
   "peak_cycle": false,
@@ -593,40 +621,47 @@
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 0.815,
-  "backlog_growth_pct": null,
-  "guidance": "none",
+  "backlog_b": 0.778,
+  "backlog_growth_pct": 5.9,
+  "guidance": "cut",
   "contracts_90d": [
+   {
+    "what": "EUR 450.8M multi-year expansion with a European defense & intelligence customer (dedicated satellite capacity + analytics), largest in Planet's history; closed after quarter end",
+    "value_b": null,
+    "date": "2026-12-10",
+    "source": "Planet Q3 FY27 results (via Gotrade/StockStory)",
+    "url": "https://www.heygotrade.com/en/news/planet-labs-q3-fiscal-2027-earnings/"
+   },
    {
     "what": "German government tender for dedicated satellite services (max EUR 25M over 5 years)",
     "value_b": null,
     "date": null,
     "source": "Planet Q2 FY27 release (SEC 8-K)",
     "url": "https://www.sec.gov/Archives/edgar/data/0001836833/000119312526381874/pl-ex99_1.htm"
-   },
-   {
-    "what": "NGA $8M OTA award to deploy Global Monitoring Service",
-    "value_b": 0.008,
-    "date": "2026-08",
-    "source": "Planet Q2 FY27 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001836833/000119312526381874/pl-ex99_1.htm"
    }
   ],
-  "investments": "6M capex $47M on satellite fleet (Pelican, Tanager); $448M convertible notes outstanding; 6M operating cash flow +$68M.",
+  "investments": "Tripled next-gen satellite production capacity with new Berlin facility; Q3 capex $28M; launched Planet AI; $448M convertible notes; CEO sold ~200K shares in past 6 months.",
   "news_90d": [
    {
-    "what": "Q2 FY27 revenue +58% to $116M with positive adj. EBITDA, but Q3 guide of $101-105M implies sequential decline; backlog fell to $815M from $900M in January",
+    "what": "Q3 FY27 revenue +32% to $107.1M with adj. EBITDA $9.3M, but Q4 revenue guide ($113-118M) ~7% below consensus and FY27 range narrowed to $430-435M from $430-441M; shares fell",
     "tone": "mixed",
-    "date": null,
-    "source": "Planet Q2 FY27 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001836833/000119312526381874/pl-ex99_1.htm"
+    "date": "2026-12-10",
+    "source": "StockStory",
+    "url": "https://stockstory.org/us/stocks/nyse/pl/news/earnings-call/planet-labs-q3-cy2026-deep-dive-large-european-defense-contract-boosts-backlog-guidance-disappoints"
    },
    {
-    "what": "Renewal with a hyperscaler AI developer for global data-center and semiconductor facility monitoring",
+    "what": "Signed record EUR 450.8M European defense contract; defense & intelligence revenue up ~40%",
     "tone": "good",
-    "date": null,
-    "source": "Planet Q2 FY27 release (SEC 8-K)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001836833/000119312526381874/pl-ex99_1.htm"
+    "date": "2026-12-10",
+    "source": "StockStory",
+    "url": "https://stockstory.org/us/stocks/nyse/pl/news/earnings-call/planet-labs-q3-cy2026-deep-dive-large-european-defense-contract-boosts-backlog-guidance-disappoints"
+   },
+   {
+    "what": "Q3 operating cash flow -$41M and capex $28M (FCF about -$69M)",
+    "tone": "bad",
+    "date": "2026-12-10",
+    "source": "Quiver Quantitative",
+    "url": "https://www.quiverquant.com/news/Planet+Labs+PBC+%28PL%29+Releases+Q3+2027+Earnings%3A+Revenue+Growth+but+EPS+Miss"
    }
   ],
   "industries_served": [
@@ -638,8 +673,122 @@
   ],
   "bottleneck_note": "Largest daily-revisit Earth-imaging fleet with deep archive; moderate switching costs; competes with Maxar/Vantor, Airbus, BlackSky, Satellogic and government systems.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001836833/000119312526381874/pl-ex99_1.htm"
+   "https://www.heygotrade.com/en/news/planet-labs-q3-fiscal-2027-earnings/",
+   "https://stockstory.org/us/stocks/nyse/pl/news/earnings-call/planet-labs-q3-cy2026-deep-dive-large-european-defense-contract-boosts-backlog-guidance-disappoints",
+   "https://www.quiverquant.com/news/Planet+Labs+PBC+%28PL%29+Releases+Q3+2027+Earnings%3A+Revenue+Growth+but+EPS+Miss",
+   "https://stockanalysis.com/stocks/pl/financials/",
+   "https://www.webull.com/news/15529730510611456"
   ],
-  "rev_size_est_b": 0.35
+  "rev_size_est_b": 0.35,
+  "rev_growth_hist_pct": [
+   25.9,
+   10.7,
+   15.4
+  ],
+  "op_margin_hist_pct": [
+   -27.1,
+   -42.0,
+   -73.2
+  ]
+ },
+ {
+  "ticker": "KRMN",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 0.669,
+  "rev_growth_ttm_pct": 56.3,
+  "rev_growth_q_pct": 65.6,
+  "organic_share": 0.38,
+  "gross_margin_pct": 42.7,
+  "gross_margin_prior_pct": 41.0,
+  "op_margin_pct": 15.8,
+  "op_margin_prior_pct": 17.9,
+  "rev_growth_hist_pct": [
+   36.6,
+   23.0,
+   24.0
+  ],
+  "op_margin_hist_pct": [
+   15.5,
+   18.4,
+   17.3
+  ],
+  "fcf_ttm_b": -0.007,
+  "cash_b": 0.068,
+  "debt_b": 0.859,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 1.7,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "Seven-year LTA with L3Harris for solid rocket motor nozzle production on Munitions Acceleration Council programs",
+    "value_b": 0.3,
+    "date": "2026-12-10",
+    "source": "Karman release (Business Wire via Finviz)",
+    "url": "https://finviz.com/news/432187/karman-space-defense-secures-300-million-l3harris-long-term-agreement-for-solid-rocket-motor-nozzle-production"
+   },
+   {
+    "what": "Seven-year LTA with an unnamed customer for SRM nozzles on a MAC program (part of ~$950M of 2026 LTAs)",
+    "value_b": 0.18,
+    "date": "2026-12-21",
+    "source": "Karman release (Business Wire via Finviz)",
+    "url": "https://finviz.com/news/435610/karman-space-defense-secures-four-long-term-agreements-valued-at-approximately-950-million-in-2026"
+   },
+   {
+    "what": "Seven-year LTA with Lockheed Martin for THAAD front-end shrouds (in Q3 bookings of ~$465M)",
+    "value_b": 0.218,
+    "date": "2026-11-05",
+    "source": "Karman Q3 2026 release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002040127/000119312526449899/krmn-ex99_1.htm"
+   }
+  ],
+  "investments": "Roll-up strategy: 9M 2026 acquisition spend $304M (Seemann Composites + Materials Sciences closed Feb 2026; Walker Precision, Glasgow, ~$94M, July 2026; Five Axis late 2025), funded by term loan raised to $772M; 9M capex $35M; guides Q4 capex 5-6% of revenue.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +66% to $201.6M (only ~25% organic growth; rest acquired), FY26 guide raised to $755-760M revenue, backlog $1.7B; shares fell 6% on the day",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "Karman Q3 release (SEC 8-K) / OCBJ",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002040127/000119312526449899/krmn-ex99_1.htm"
+   },
+   {
+    "what": "Says it secured four seven/five-year LTAs worth ~$950M in 2026 (Lockheed THAAD, L3Harris, two others), expected to grow in 2027; stock up ~8%",
+    "tone": "good",
+    "date": "2026-12-21",
+    "source": "Karman release (Business Wire via Finviz)",
+    "url": "https://finviz.com/news/435610/karman-space-defense-secures-four-long-term-agreements-valued-at-approximately-950-million-in-2026"
+   },
+   {
+    "what": "Net debt ~$0.8B (plus ~$131M finance leases) vs $68M cash after acquisitions; TTM FCF slightly negative",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "Karman Q3 release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002040127/000119312526449899/krmn-ex99_1.htm"
+   }
+  ],
+  "industries_served": [
+   "missile defense",
+   "tactical missiles & munitions",
+   "hypersonics",
+   "space launch & satellites",
+   "maritime/undersea defense"
+  ],
+  "bottleneck_note": "Qualified, often sole-source maker of energetic, composite and structural subsystems (SRM nozzles, shrouds, payload adapters) on long missile programs; requalification makes switching slow; competes with prime in-house shops, L3Harris Aerojet, Northrop, Ducommun and other niche suppliers.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0002040127/000119312526449899/krmn-ex99_1.htm",
+   "https://www.tradingkey.com/news/transcripts/262288917-",
+   "https://finviz.com/news/435610/karman-space-defense-secures-four-long-term-agreements-valued-at-approximately-950-million-in-2026",
+   "https://stockanalysis.com/stocks/KRMN/financials/",
+   "https://www.businesswire.com/news/home/20260325074947/en/Karman-Space-Defense-Reports-Fourth-Quarter-and-Full-Fiscal-Year-2025-Financial-Results",
+   "https://www.nasdaq.com/press-release/karman-space-defense-completes-acquisition-seemann-composites-and-msc-increases",
+   "https://aviationweek.com/defense/missile-defense-weapons/karman-bursts-europe-walker-acquisition-missiles",
+   "https://www.ocbj.com/newsletter-feed/karman-space-earnings-top-estimates/"
+  ]
  }
 ]

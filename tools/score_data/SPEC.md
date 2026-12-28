@@ -1,8 +1,7 @@
 # Scoring data spec (TCH score research)
 
-Today is November 9, 2026. For each assigned ticker, collect the fields below from the latest reported quarter / trailing twelve months, using company earnings releases, SEC filings and major outlets (Reuters, Bloomberg, WSJ, FT, CNBC, AP). Never invent numbers: use null when not found. Be efficient: about 2-3 searches per company.
+Today is December 27, 2026. For each assigned ticker, collect the fields below from the latest reported quarter / trailing twelve months, using company earnings releases, SEC filings and major outlets (Reuters, Bloomberg, WSJ, FT, CNBC, AP). Never invent numbers: use null when not found. Be efficient: about 2-3 searches per company.
 
-Background notes for many companies already exist in /home/claude/research_notes/Top 100 tech stocks ranked/ (files 00-09). Read the file for your companies first and reuse what is there; only search for what is missing.
 
 Write a JSON array to the output path you were given. One object per ticker with exactly these keys:
 

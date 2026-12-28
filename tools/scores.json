@@ -1,15 +1,15 @@
 {
  "MSFT": {
-  "score": 764,
+  "score": 746,
   "parts": {
    "growth": {
-    "pts": 95,
+    "pts": 91,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 132,
+    "pts": 127,
     "max": 157,
     "of": 150,
     "missing": false
@@ -27,13 +27,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 48,
+    "pts": 43,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 75,
+    "pts": 71,
     "max": 131,
     "of": 125,
     "missing": false
@@ -59,16 +59,16 @@
   }
  },
  "GOOGL": {
-  "score": 738,
+  "score": 710,
   "parts": {
    "growth": {
-    "pts": 130,
+    "pts": 108,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 110,
+    "pts": 108,
     "max": 157,
     "of": 150,
     "missing": false
@@ -86,13 +86,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 48,
+    "pts": 43,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 50,
+    "pts": 51,
     "max": 131,
     "of": 125,
     "missing": false
@@ -118,16 +118,16 @@
   }
  },
  "AMZN": {
-  "score": 675,
+  "score": 655,
   "parts": {
    "growth": {
-    "pts": 71,
+    "pts": 65,
     "max": 127,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 93,
+    "pts": 84,
     "max": 173,
     "of": 150,
     "missing": false
@@ -145,7 +145,7 @@
     "missing": false
    },
    "momentum": {
-    "pts": 53,
+    "pts": 48,
     "max": 116,
     "of": 100,
     "missing": false
@@ -177,53 +177,53 @@
   }
  },
  "META": {
-  "score": 669,
+  "score": 690,
   "parts": {
    "growth": {
-    "pts": 109,
-    "max": 127,
+    "pts": 115,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 110,
-    "max": 173,
+    "pts": 103,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 43,
-    "max": 87,
+    "pts": 99,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 29,
-    "max": 35,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 53,
-    "max": 116,
+    "pts": 43,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 42,
-    "max": 145,
+    "pts": 46,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 87,
-    "max": 87,
+    "pts": 79,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 197,
-    "max": 231,
+    "pts": 178,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -236,16 +236,16 @@
   }
  },
  "AAPL": {
-  "score": 699,
+  "score": 692,
   "parts": {
    "growth": {
-    "pts": 77,
+    "pts": 65,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 105,
+    "pts": 107,
     "max": 157,
     "of": 150,
     "missing": false
@@ -263,13 +263,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 48,
+    "pts": 43,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 60,
+    "pts": 68,
     "max": 131,
     "of": 125,
     "missing": false
@@ -295,53 +295,53 @@
   }
  },
  "ORCL": {
-  "score": 724,
+  "score": 644,
   "parts": {
    "growth": {
-    "pts": 84,
-    "max": 127,
+    "pts": 68,
+    "max": 120,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 141,
-    "max": 173,
+    "pts": 122,
+    "max": 164,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 43,
-    "max": 87,
+    "pts": 52,
+    "max": 137,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 29,
-    "max": 35,
+    "pts": 28,
+    "max": 33,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 53,
-    "max": 116,
+    "pts": 45,
+    "max": 109,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 108,
-    "max": 145,
+    "pts": 78,
+    "max": 137,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 69,
-    "max": 87,
+    "pts": 66,
+    "max": 82,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 197,
-    "max": 231,
+    "pts": 186,
+    "max": 219,
     "of": 200,
     "missing": false
    },
@@ -354,53 +354,53 @@
   }
  },
  "IBM": {
-  "score": 554,
+  "score": 580,
   "parts": {
    "growth": {
-    "pts": 22,
-    "max": 199,
+    "pts": 17,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 0,
-    "max": 0,
+    "pts": 77,
+    "max": 157,
     "of": 150,
-    "missing": true
+    "missing": false
    },
    "cash": {
-    "pts": 60,
-    "max": 99,
+    "pts": 95,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 34,
-    "max": 40,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 60,
-    "max": 132,
+    "pts": 43,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 94,
-    "max": 166,
+    "pts": 95,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 99,
-    "max": 99,
+    "pts": 79,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 185,
-    "max": 265,
+    "pts": 147,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -413,7 +413,7 @@
   }
  },
  "NVDA": {
-  "score": 876,
+  "score": 836,
   "parts": {
    "growth": {
     "pts": 157,
@@ -422,7 +422,7 @@
     "missing": false
    },
    "profit": {
-    "pts": 148,
+    "pts": 134,
     "max": 157,
     "of": 150,
     "missing": false
@@ -440,13 +440,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 67,
+    "pts": 56,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 98,
+    "pts": 84,
     "max": 131,
     "of": 125,
     "missing": false
@@ -472,81 +472,22 @@
   }
  },
  "TSM": {
-  "score": 863,
+  "score": 844,
   "parts": {
    "growth": {
-    "pts": 127,
-    "max": 127,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 116,
-    "max": 116,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 143,
-    "max": 145,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 29,
-    "max": 35,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 74,
-    "max": 116,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 60,
-    "max": 145,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 87,
-    "max": 87,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 231,
-    "max": 231,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": -4,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "AVGO": {
-  "score": 833,
-  "parts": {
-   "growth": {
-    "pts": 157,
+    "pts": 138,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 157,
+    "pts": 148,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 120,
+    "pts": 129,
     "max": 131,
     "of": 125,
     "missing": false
@@ -558,13 +499,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 67,
+    "pts": 56,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 54,
+    "pts": 58,
     "max": 131,
     "of": 125,
     "missing": false
@@ -582,15 +523,15 @@
     "missing": false
    },
    "boom": {
-    "pts": -37,
+    "pts": 0,
     "max": 0,
     "of": 80,
     "missing": false
    }
   }
  },
- "AMD": {
-  "score": 745,
+ "AVGO": {
+  "score": 852,
   "parts": {
    "growth": {
     "pts": 157,
@@ -599,7 +540,66 @@
     "missing": false
    },
    "profit": {
-    "pts": 109,
+    "pts": 148,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 124,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 56,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 73,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 209,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -21,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "AMD": {
+  "score": 693,
+  "parts": {
+   "growth": {
+    "pts": 125,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 83,
     "max": 157,
     "of": 150,
     "missing": false
@@ -617,13 +617,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 67,
+    "pts": 56,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 65,
+    "pts": 72,
     "max": 131,
     "of": 125,
     "missing": false
@@ -641,7 +641,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -10,
+    "pts": 0,
     "max": 0,
     "of": 80,
     "missing": false
@@ -649,16 +649,16 @@
   }
  },
  "ARM": {
-  "score": 696,
+  "score": 674,
   "parts": {
    "growth": {
-    "pts": 67,
+    "pts": 62,
     "max": 127,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 52,
+    "pts": 47,
     "max": 116,
     "of": 150,
     "missing": false
@@ -676,7 +676,7 @@
     "missing": false
    },
    "momentum": {
-    "pts": 74,
+    "pts": 62,
     "max": 116,
     "of": 100,
     "missing": false
@@ -708,58 +708,58 @@
   }
  },
  "MRVL": {
-  "score": 701,
+  "score": 691,
   "parts": {
    "growth": {
-    "pts": 120,
-    "max": 166,
+    "pts": 99,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 55,
-    "max": 110,
+    "pts": 62,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 113,
-    "max": 138,
+    "pts": 106,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 28,
-    "max": 33,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 71,
-    "max": 110,
+    "pts": 56,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 81,
-    "max": 138,
+    "pts": 117,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 83,
-    "max": 83,
+    "pts": 79,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 155,
-    "max": 221,
+    "pts": 147,
+    "max": 209,
     "of": 200,
     "missing": false
    },
    "boom": {
-    "pts": -4,
+    "pts": 0,
     "max": 0,
     "of": 80,
     "missing": false
@@ -767,16 +767,16 @@
   }
  },
  "INTC": {
-  "score": 616,
+  "score": 540,
   "parts": {
    "growth": {
-    "pts": 107,
+    "pts": 57,
     "max": 166,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 52,
+    "pts": 33,
     "max": 110,
     "of": 150,
     "missing": false
@@ -794,13 +794,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 71,
+    "pts": 59,
     "max": 110,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 59,
+    "pts": 64,
     "max": 138,
     "of": 125,
     "missing": false
@@ -826,16 +826,16 @@
   }
  },
  "MPWR": {
-  "score": 722,
+  "score": 670,
   "parts": {
    "growth": {
-    "pts": 192,
+    "pts": 139,
     "max": 192,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 93,
+    "pts": 89,
     "max": 128,
     "of": 150,
     "missing": false
@@ -853,7 +853,7 @@
     "missing": false
    },
    "momentum": {
-    "pts": 82,
+    "pts": 69,
     "max": 128,
     "of": 100,
     "missing": false
@@ -877,7 +877,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -22,
+    "pts": -2,
     "max": 0,
     "of": 80,
     "missing": false
@@ -885,10 +885,10 @@
   }
  },
  "ON": {
-  "score": 596,
+  "score": 595,
   "parts": {
    "growth": {
-    "pts": 48,
+    "pts": 20,
     "max": 175,
     "of": 150,
     "missing": false
@@ -912,13 +912,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 75,
+    "pts": 63,
     "max": 117,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 62,
+    "pts": 101,
     "max": 146,
     "of": 125,
     "missing": false
@@ -944,7 +944,7 @@
   }
  },
  "MU": {
-  "score": 672,
+  "score": 708,
   "parts": {
    "growth": {
     "pts": 102,
@@ -971,13 +971,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 85,
+    "pts": 92,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 49,
+    "pts": 78,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1003,7 +1003,7 @@
   }
  },
  "SKHY": {
-  "score": 655,
+  "score": 683,
   "parts": {
    "growth": {
     "pts": 85,
@@ -1012,7 +1012,7 @@
     "missing": false
    },
    "profit": {
-    "pts": 116,
+    "pts": 115,
     "max": 179,
     "of": 150,
     "missing": false
@@ -1030,13 +1030,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 97,
+    "pts": 104,
     "max": 119,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 56,
+    "pts": 77,
     "max": 149,
     "of": 125,
     "missing": false
@@ -1062,7 +1062,7 @@
   }
  },
  "SNDK": {
-  "score": 585,
+  "score": 616,
   "parts": {
    "growth": {
     "pts": 102,
@@ -1077,7 +1077,7 @@
     "missing": false
    },
    "cash": {
-    "pts": 99,
+    "pts": 131,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1089,13 +1089,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 85,
+    "pts": 92,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 56,
+    "pts": 49,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1124,19 +1124,19 @@
   "score": 647,
   "parts": {
    "growth": {
-    "pts": 96,
+    "pts": 93,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 67,
+    "pts": 60,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 84,
+    "pts": 91,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1148,13 +1148,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 85,
+    "pts": 92,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 79,
+    "pts": 75,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1180,16 +1180,16 @@
   }
  },
  "ASML": {
-  "score": 834,
+  "score": 795,
   "parts": {
    "growth": {
-    "pts": 166,
+    "pts": 134,
     "max": 181,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 179,
+    "pts": 170,
     "max": 181,
     "of": 150,
     "missing": false
@@ -1207,13 +1207,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 82,
+    "pts": 67,
     "max": 120,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 85,
+    "pts": 99,
     "max": 151,
     "of": 125,
     "missing": false
@@ -1231,7 +1231,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -4,
+    "pts": 0,
     "max": 0,
     "of": 80,
     "missing": false
@@ -1239,22 +1239,22 @@
   }
  },
  "AMAT": {
-  "score": 725,
+  "score": 773,
   "parts": {
    "growth": {
-    "pts": 68,
+    "pts": 102,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 120,
+    "pts": 133,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 99,
+    "pts": 110,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1266,13 +1266,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 71,
+    "pts": 58,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 82,
+    "pts": 87,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1298,22 +1298,22 @@
   }
  },
  "LRCX": {
-  "score": 771,
+  "score": 738,
   "parts": {
    "growth": {
-    "pts": 154,
+    "pts": 114,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 139,
+    "pts": 124,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 99,
+    "pts": 122,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1325,13 +1325,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 71,
+    "pts": 58,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 48,
+    "pts": 52,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1349,7 +1349,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -8,
+    "pts": 0,
     "max": 0,
     "of": 80,
     "missing": false
@@ -1357,16 +1357,16 @@
   }
  },
  "KLAC": {
-  "score": 763,
+  "score": 733,
   "parts": {
    "growth": {
-    "pts": 80,
+    "pts": 66,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 140,
+    "pts": 132,
     "max": 157,
     "of": 150,
     "missing": false
@@ -1384,13 +1384,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 71,
+    "pts": 58,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 48,
+    "pts": 52,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1416,16 +1416,16 @@
   }
  },
  "TER": {
-  "score": 721,
+  "score": 688,
   "parts": {
    "growth": {
-    "pts": 143,
+    "pts": 113,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 131,
+    "pts": 119,
     "max": 157,
     "of": 150,
     "missing": false
@@ -1443,13 +1443,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 71,
+    "pts": 58,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 55,
+    "pts": 52,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1467,7 +1467,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -29,
+    "pts": -5,
     "max": 0,
     "of": 80,
     "missing": false
@@ -1475,22 +1475,22 @@
   }
  },
  "SNPS": {
-  "score": 683,
+  "score": 679,
   "parts": {
    "growth": {
-    "pts": 62,
+    "pts": 45,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 80,
+    "pts": 94,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 82,
+    "pts": 114,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1502,13 +1502,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 71,
+    "pts": 58,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 74,
+    "pts": 53,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1534,16 +1534,16 @@
   }
  },
  "CDNS": {
-  "score": 702,
+  "score": 694,
   "parts": {
    "growth": {
-    "pts": 56,
+    "pts": 50,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 80,
+    "pts": 86,
     "max": 157,
     "of": 150,
     "missing": false
@@ -1561,13 +1561,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 71,
+    "pts": 58,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 86,
+    "pts": 90,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1593,22 +1593,22 @@
   }
  },
  "ANET": {
-  "score": 801,
+  "score": 810,
   "parts": {
    "growth": {
-    "pts": 157,
+    "pts": 134,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 136,
+    "pts": 129,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 99,
+    "pts": 131,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1620,13 +1620,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 73,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 55,
+    "pts": 65,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1644,7 +1644,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -19,
+    "pts": -5,
     "max": 0,
     "of": 80,
     "missing": false
@@ -1652,7 +1652,7 @@
   }
  },
  "ALAB": {
-  "score": 642,
+  "score": 571,
   "parts": {
    "growth": {
     "pts": 157,
@@ -1661,13 +1661,13 @@
     "missing": false
    },
    "profit": {
-    "pts": 116,
+    "pts": 47,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 99,
+    "pts": 110,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1679,13 +1679,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 73,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 55,
+    "pts": 60,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1711,53 +1711,53 @@
   }
  },
  "CRDO": {
-  "score": 602,
+  "score": 581,
   "parts": {
    "growth": {
-    "pts": 164,
-    "max": 181,
+    "pts": 143,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 98,
-    "max": 181,
+    "pts": 56,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 0,
-    "max": 0,
+    "pts": 120,
+    "max": 131,
     "of": 125,
-    "missing": true
+    "missing": false
    },
    "customers": {
-    "pts": 31,
-    "max": 36,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 102,
-    "max": 120,
+    "pts": 73,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 63,
-    "max": 151,
+    "pts": 48,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 54,
-    "max": 90,
+    "pts": 47,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 169,
-    "max": 241,
+    "pts": 147,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -1770,7 +1770,66 @@
   }
  },
  "COHR": {
-  "score": 647,
+  "score": 595,
+  "parts": {
+   "growth": {
+    "pts": 101,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 65,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 52,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 73,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 52,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "LITE": {
+  "score": 713,
   "parts": {
    "growth": {
     "pts": 157,
@@ -1779,13 +1838,13 @@
     "missing": false
    },
    "profit": {
-    "pts": 79,
+    "pts": 99,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 50,
+    "pts": 92,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1797,13 +1856,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 73,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 48,
+    "pts": 95,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1821,66 +1880,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -27,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "LITE": {
-  "score": 753,
-  "parts": {
-   "growth": {
-    "pts": 170,
-    "max": 170,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 137,
-    "max": 170,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 57,
-    "max": 57,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 29,
-    "max": 34,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 97,
-    "max": 114,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 99,
-    "max": 142,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 85,
-    "max": 85,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 159,
-    "max": 227,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": -80,
+    "pts": -56,
     "max": 0,
     "of": 80,
     "missing": false
@@ -1888,22 +1888,22 @@
   }
  },
  "CIEN": {
-  "score": 730,
+  "score": 664,
   "parts": {
    "growth": {
-    "pts": 126,
+    "pts": 79,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 107,
+    "pts": 93,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 84,
+    "pts": 93,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1915,13 +1915,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 73,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 81,
+    "pts": 74,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1939,7 +1939,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -9,
+    "pts": 0,
     "max": 0,
     "of": 80,
     "missing": false
@@ -1947,7 +1947,7 @@
   }
  },
  "CBRS": {
-  "score": 484,
+  "score": 451,
   "parts": {
    "growth": {
     "pts": 115,
@@ -1974,13 +1974,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 73,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 70,
+    "pts": 74,
     "max": 131,
     "of": 125,
     "missing": false
@@ -1998,7 +1998,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -59,
+    "pts": -80,
     "max": 0,
     "of": 80,
     "missing": false
@@ -2006,7 +2006,7 @@
   }
  },
  "SMCI": {
-  "score": 564,
+  "score": 512,
   "parts": {
    "growth": {
     "pts": 157,
@@ -2015,13 +2015,13 @@
     "missing": false
    },
    "profit": {
-    "pts": 89,
+    "pts": 83,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 50,
+    "pts": 34,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2033,13 +2033,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 73,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 55,
+    "pts": 41,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2065,7 +2065,7 @@
   }
  },
  "DELL": {
-  "score": 691,
+  "score": 711,
   "parts": {
    "growth": {
     "pts": 157,
@@ -2074,13 +2074,13 @@
     "missing": false
    },
    "profit": {
-    "pts": 86,
+    "pts": 76,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 58,
+    "pts": 86,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2092,7 +2092,7 @@
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 73,
     "max": 105,
     "of": 100,
     "missing": false
@@ -2116,7 +2116,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -37,
+    "pts": -19,
     "max": 0,
     "of": 80,
     "missing": false
@@ -2124,7 +2124,7 @@
   }
  },
  "CLS": {
-  "score": 655,
+  "score": 649,
   "parts": {
    "growth": {
     "pts": 157,
@@ -2133,31 +2133,31 @@
     "missing": false
    },
    "profit": {
-    "pts": 53,
+    "pts": 51,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 99,
+    "pts": 83,
     "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 27,
+    "pts": 13,
     "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 73,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 74,
+    "pts": 67,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2175,7 +2175,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -70,
+    "pts": -20,
     "max": 0,
     "of": 80,
     "missing": false
@@ -2183,22 +2183,22 @@
   }
  },
  "VRT": {
-  "score": 780,
+  "score": 768,
   "parts": {
    "growth": {
-    "pts": 148,
+    "pts": 118,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 99,
+    "pts": 87,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 99,
+    "pts": 120,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2210,7 +2210,7 @@
     "missing": false
    },
    "momentum": {
-    "pts": 91,
+    "pts": 81,
     "max": 105,
     "of": 100,
     "missing": false
@@ -2234,7 +2234,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -21,
+    "pts": -2,
     "max": 0,
     "of": 80,
     "missing": false
@@ -2242,53 +2242,53 @@
   }
  },
  "ETN": {
-  "score": 717,
+  "score": 638,
   "parts": {
    "growth": {
-    "pts": 89,
-    "max": 186,
+    "pts": 50,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 0,
-    "max": 0,
+    "pts": 68,
+    "max": 157,
     "of": 150,
-    "missing": true
+    "missing": false
    },
    "cash": {
-    "pts": 99,
-    "max": 155,
+    "pts": 84,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 32,
-    "max": 37,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 107,
-    "max": 124,
+    "pts": 81,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 85,
-    "max": 155,
+    "pts": 72,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 93,
-    "max": 93,
+    "pts": 79,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 211,
-    "max": 248,
+    "pts": 178,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -2301,10 +2301,10 @@
   }
  },
  "GEV": {
-  "score": 777,
+  "score": 774,
   "parts": {
    "growth": {
-    "pts": 83,
+    "pts": 45,
     "max": 154,
     "of": 150,
     "missing": false
@@ -2316,7 +2316,7 @@
     "missing": true
    },
    "cash": {
-    "pts": 63,
+    "pts": 105,
     "max": 105,
     "of": 125,
     "missing": false
@@ -2328,13 +2328,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 121,
+    "pts": 108,
     "max": 140,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 132,
+    "pts": 138,
     "max": 175,
     "of": 125,
     "missing": false
@@ -2360,7 +2360,7 @@
   }
  },
  "BE": {
-  "score": 661,
+  "score": 684,
   "parts": {
    "growth": {
     "pts": 157,
@@ -2369,13 +2369,13 @@
     "missing": false
    },
    "profit": {
-    "pts": 107,
+    "pts": 96,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 92,
+    "pts": 97,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2387,13 +2387,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 91,
+    "pts": 81,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 74,
+    "pts": 87,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2411,7 +2411,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -80,
+    "pts": -54,
     "max": 0,
     "of": 80,
     "missing": false
@@ -2419,7 +2419,7 @@
   }
  },
  "CRWV": {
-  "score": 473,
+  "score": 509,
   "parts": {
    "growth": {
     "pts": 157,
@@ -2428,31 +2428,31 @@
     "missing": false
    },
    "profit": {
-    "pts": 26,
+    "pts": 60,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 22,
+    "pts": 3,
     "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 11,
+    "pts": 16,
     "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 81,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 70,
+    "pts": 94,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2478,125 +2478,7 @@
   }
  },
  "NBIS": {
-  "score": 592,
-  "parts": {
-   "growth": {
-    "pts": 181,
-    "max": 181,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 66,
-    "max": 181,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 0,
-    "max": 0,
-    "of": 125,
-    "missing": true
-   },
-   "customers": {
-    "pts": 31,
-    "max": 36,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 102,
-    "max": 120,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 70,
-    "max": 151,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 90,
-    "max": 90,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 133,
-    "max": 241,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": -80,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "IREN": {
-  "score": 436,
-  "parts": {
-   "growth": {
-    "pts": 0,
-    "max": 0,
-    "of": 150,
-    "missing": true
-   },
-   "profit": {
-    "pts": 0,
-    "max": 132,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 28,
-    "max": 166,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 34,
-    "max": 40,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 113,
-    "max": 132,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 71,
-    "max": 166,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 79,
-    "max": 99,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 111,
-    "max": 265,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "APLD": {
-  "score": 412,
+  "score": 531,
   "parts": {
    "growth": {
     "pts": 157,
@@ -2605,13 +2487,13 @@
     "missing": false
    },
    "profit": {
-    "pts": 11,
+    "pts": 83,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 22,
+    "pts": 8,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2623,25 +2505,25 @@
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 81,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 51,
+    "pts": 62,
     "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 47,
+    "pts": 79,
     "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 88,
+    "pts": 115,
     "max": 209,
     "of": 200,
     "missing": false
@@ -2654,23 +2536,82 @@
    }
   }
  },
- "EQIX": {
-  "score": 631,
+ "IREN": {
+  "score": 452,
   "parts": {
    "growth": {
-    "pts": 36,
+    "pts": 105,
+    "max": 127,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 0,
+    "max": 116,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 25,
+    "max": 145,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 29,
+    "max": 35,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 90,
+    "max": 116,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 62,
+    "max": 145,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 69,
+    "max": 87,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 97,
+    "max": 231,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -26,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "EQIX": {
+  "score": 619,
+  "parts": {
+   "growth": {
+    "pts": 34,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 98,
+    "pts": 88,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 50,
+    "pts": 58,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2682,7 +2623,7 @@
     "missing": false
    },
    "momentum": {
-    "pts": 89,
+    "pts": 81,
     "max": 105,
     "of": 100,
     "missing": false
@@ -2714,53 +2655,53 @@
   }
  },
  "IONQ": {
-  "score": 642,
+  "score": 579,
   "parts": {
    "growth": {
-    "pts": 104,
-    "max": 170,
+    "pts": 96,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 57,
-    "max": 170,
+    "pts": 52,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 57,
-    "max": 57,
+    "pts": 45,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 29,
-    "max": 34,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 92,
-    "max": 114,
+    "pts": 85,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 123,
-    "max": 142,
+    "pts": 107,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 85,
-    "max": 85,
+    "pts": 79,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 95,
-    "max": 227,
+    "pts": 88,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -2773,53 +2714,53 @@
   }
  },
  "RGTI": {
-  "score": 542,
+  "score": 431,
   "parts": {
    "growth": {
-    "pts": 166,
-    "max": 166,
+    "pts": 49,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
     "pts": 0,
-    "max": 110,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 68,
-    "max": 138,
+    "pts": 52,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 28,
-    "max": 33,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 90,
-    "max": 110,
+    "pts": 85,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 54,
-    "max": 138,
+    "pts": 89,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 66,
-    "max": 83,
+    "pts": 63,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 71,
-    "max": 221,
+    "pts": 67,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -2832,53 +2773,53 @@
   }
  },
  "QBTS": {
-  "score": 376,
+  "score": 410,
   "parts": {
    "growth": {
-    "pts": 0,
-    "max": 166,
+    "pts": 23,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
     "pts": 0,
-    "max": 110,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 68,
-    "max": 138,
+    "pts": 46,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 28,
-    "max": 33,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 90,
-    "max": 110,
+    "pts": 85,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 54,
-    "max": 138,
+    "pts": 99,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 66,
-    "max": 83,
+    "pts": 63,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 71,
-    "max": 221,
+    "pts": 67,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -2891,53 +2832,53 @@
   }
  },
  "QUBT": {
-  "score": 489,
+  "score": 404,
   "parts": {
    "growth": {
-    "pts": 0,
-    "max": 0,
+    "pts": 24,
+    "max": 120,
     "of": 150,
-    "missing": true
+    "missing": false
    },
    "profit": {
     "pts": 0,
-    "max": 0,
+    "max": 164,
     "of": 150,
-    "missing": true
+    "missing": false
    },
    "cash": {
-    "pts": 0,
-    "max": 0,
+    "pts": 55,
+    "max": 137,
     "of": 125,
-    "missing": true
+    "missing": false
    },
    "customers": {
-    "pts": 48,
-    "max": 57,
+    "pts": 28,
+    "max": 33,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 153,
-    "max": 189,
+    "pts": 89,
+    "max": 109,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 92,
-    "max": 236,
+    "pts": 95,
+    "max": 137,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 113,
-    "max": 142,
+    "pts": 66,
+    "max": 82,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 83,
-    "max": 377,
+    "pts": 48,
+    "max": 219,
     "of": 200,
     "missing": false
    },
@@ -2950,22 +2891,22 @@
   }
  },
  "CRWD": {
-  "score": 707,
+  "score": 716,
   "parts": {
    "growth": {
-    "pts": 71,
+    "pts": 80,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 65,
+    "pts": 58,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 128,
+    "pts": 130,
     "max": 131,
     "of": 125,
     "missing": false
@@ -2977,13 +2918,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 62,
+    "pts": 71,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 98,
+    "pts": 94,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3009,16 +2950,16 @@
   }
  },
  "NET": {
-  "score": 627,
+  "score": 672,
   "parts": {
    "growth": {
-    "pts": 104,
+    "pts": 97,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 34,
+    "pts": 31,
     "max": 157,
     "of": 150,
     "missing": false
@@ -3036,13 +2977,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 62,
+    "pts": 71,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 77,
+    "pts": 121,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3068,22 +3009,22 @@
   }
  },
  "ZS": {
-  "score": 595,
+  "score": 615,
   "parts": {
    "growth": {
-    "pts": 65,
+    "pts": 71,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 54,
+    "pts": 47,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 119,
+    "pts": 117,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3095,13 +3036,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 62,
+    "pts": 71,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 43,
+    "pts": 57,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3127,16 +3068,16 @@
   }
  },
  "PANW": {
-  "score": 648,
+  "score": 672,
   "parts": {
    "growth": {
-    "pts": 83,
+    "pts": 81,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 30,
+    "pts": 31,
     "max": 157,
     "of": 150,
     "missing": false
@@ -3154,13 +3095,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 62,
+    "pts": 71,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 59,
+    "pts": 75,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3186,53 +3127,53 @@
   }
  },
  "OKTA": {
-  "score": 567,
+  "score": 593,
   "parts": {
    "growth": {
-    "pts": 23,
-    "max": 115,
+    "pts": 41,
+    "max": 150,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 91,
-    "max": 156,
+    "pts": 63,
+    "max": 150,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 99,
-    "max": 130,
+    "pts": 125,
+    "max": 125,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 52,
-    "max": 78,
+    "pts": 50,
+    "max": 75,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 61,
-    "max": 104,
+    "pts": 68,
+    "max": 100,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 49,
-    "max": 130,
+    "pts": 61,
+    "max": 125,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 78,
-    "max": 78,
+    "pts": 75,
+    "max": 75,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 115,
-    "max": 208,
+    "pts": 110,
+    "max": 200,
     "of": 200,
     "missing": false
    },
@@ -3245,22 +3186,81 @@
   }
  },
  "S": {
-  "score": 522,
+  "score": 572,
   "parts": {
    "growth": {
-    "pts": 47,
+    "pts": 51,
+    "max": 120,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 44,
+    "max": 164,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 89,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 74,
+    "max": 109,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 85,
+    "max": 137,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 82,
+    "max": 82,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 120,
+    "max": 219,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "RBRK": {
+  "score": 585,
+  "parts": {
+   "growth": {
+    "pts": 81,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 33,
+    "pts": 3,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 83,
+    "pts": 112,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3272,13 +3272,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 62,
+    "pts": 71,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 77,
+    "pts": 98,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3303,67 +3303,8 @@
    }
   }
  },
- "RBRK": {
-  "score": 679,
-  "parts": {
-   "growth": {
-    "pts": 110,
-    "max": 186,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 0,
-    "max": 0,
-    "of": 150,
-    "missing": true
-   },
-   "cash": {
-    "pts": 118,
-    "max": 155,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 32,
-    "max": 37,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 73,
-    "max": 124,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 116,
-    "max": 155,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 93,
-    "max": 93,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 137,
-    "max": 248,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
  "PLTR": {
-  "score": 871,
+  "score": 864,
   "parts": {
    "growth": {
     "pts": 157,
@@ -3372,7 +3313,7 @@
     "missing": false
    },
    "profit": {
-    "pts": 157,
+    "pts": 116,
     "max": 157,
     "of": 150,
     "missing": false
@@ -3390,13 +3331,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 66,
+    "pts": 70,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 77,
+    "pts": 107,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3425,13 +3366,13 @@
   "score": 620,
   "parts": {
    "growth": {
-    "pts": 57,
+    "pts": 58,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 39,
+    "pts": 41,
     "max": 157,
     "of": 150,
     "missing": false
@@ -3449,13 +3390,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 66,
+    "pts": 70,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 51,
+    "pts": 44,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3481,16 +3422,16 @@
   }
  },
  "CRM": {
-  "score": 596,
+  "score": 610,
   "parts": {
    "growth": {
-    "pts": 30,
+    "pts": 37,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 77,
+    "pts": 88,
     "max": 157,
     "of": 150,
     "missing": false
@@ -3508,13 +3449,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 66,
+    "pts": 70,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 58,
+    "pts": 51,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3540,40 +3481,40 @@
   }
  },
  "SNOW": {
-  "score": 671,
+  "score": 689,
   "parts": {
    "growth": {
-    "pts": 91,
+    "pts": 97,
     "max": 150,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 62,
+    "pts": 44,
     "max": 150,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 110,
+    "pts": 106,
     "max": 125,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 67,
+    "pts": 70,
     "max": 75,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 63,
+    "pts": 67,
     "max": 100,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 64,
+    "pts": 89,
     "max": 125,
     "of": 125,
     "missing": false
@@ -3599,16 +3540,16 @@
   }
  },
  "DDOG": {
-  "score": 675,
+  "score": 660,
   "parts": {
    "growth": {
-    "pts": 98,
+    "pts": 91,
     "max": 150,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 73,
+    "pts": 62,
     "max": 150,
     "of": 150,
     "missing": false
@@ -3626,7 +3567,7 @@
     "missing": false
    },
    "momentum": {
-    "pts": 63,
+    "pts": 67,
     "max": 100,
     "of": 100,
     "missing": false
@@ -3658,22 +3599,22 @@
   }
  },
  "MDB": {
-  "score": 677,
+  "score": 646,
   "parts": {
    "growth": {
-    "pts": 81,
+    "pts": 70,
     "max": 150,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 77,
+    "pts": 49,
     "max": 150,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 115,
+    "pts": 114,
     "max": 125,
     "of": 125,
     "missing": false
@@ -3685,13 +3626,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 63,
+    "pts": 67,
     "max": 100,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 74,
+    "pts": 78,
     "max": 125,
     "of": 125,
     "missing": false
@@ -3717,53 +3658,53 @@
   }
  },
  "IOT": {
-  "score": 593,
+  "score": 614,
   "parts": {
    "growth": {
-    "pts": 83,
-    "max": 157,
+    "pts": 66,
+    "max": 115,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 70,
-    "max": 157,
+    "pts": 45,
+    "max": 156,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 103,
-    "max": 131,
+    "pts": 100,
+    "max": 130,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 27,
-    "max": 31,
+    "pts": 59,
+    "max": 78,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 66,
-    "max": 105,
+    "pts": 70,
+    "max": 104,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 51,
-    "max": 131,
+    "pts": 81,
+    "max": 130,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 79,
-    "max": 79,
+    "pts": 78,
+    "max": 78,
     "of": 75,
     "missing": false
    },
    "durability": {
     "pts": 115,
-    "max": 209,
+    "max": 208,
     "of": 200,
     "missing": false
    },
@@ -3776,7 +3717,7 @@
   }
  },
  "APP": {
-  "score": 824,
+  "score": 827,
   "parts": {
    "growth": {
     "pts": 166,
@@ -3803,7 +3744,7 @@
     "missing": false
    },
    "momentum": {
-    "pts": 70,
+    "pts": 74,
     "max": 110,
     "of": 100,
     "missing": false
@@ -3835,16 +3776,16 @@
   }
  },
  "FIG": {
-  "score": 670,
+  "score": 653,
   "parts": {
    "growth": {
-    "pts": 121,
+    "pts": 123,
     "max": 150,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 55,
+    "pts": 50,
     "max": 150,
     "of": 150,
     "missing": false
@@ -3862,13 +3803,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 63,
+    "pts": 67,
     "max": 100,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 74,
+    "pts": 56,
     "max": 125,
     "of": 125,
     "missing": false
@@ -3894,16 +3835,16 @@
   }
  },
  "TEM": {
-  "score": 536,
+  "score": 531,
   "parts": {
    "growth": {
-    "pts": 74,
+    "pts": 100,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 54,
+    "pts": 7,
     "max": 157,
     "of": 150,
     "missing": false
@@ -3921,13 +3862,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 66,
+    "pts": 70,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 77,
+    "pts": 90,
     "max": 131,
     "of": 125,
     "missing": false
@@ -3953,40 +3894,40 @@
   }
  },
  "GTLB": {
-  "score": 511,
+  "score": 560,
   "parts": {
    "growth": {
-    "pts": 50,
+    "pts": 59,
     "max": 150,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 10,
+    "pts": 12,
     "max": 150,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 108,
+    "pts": 113,
     "max": 125,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 48,
+    "pts": 56,
     "max": 75,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 63,
+    "pts": 67,
     "max": 100,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 46,
+    "pts": 69,
     "max": 125,
     "of": 125,
     "missing": false
@@ -4012,22 +3953,22 @@
   }
  },
  "CEG": {
-  "score": 763,
+  "score": 691,
   "parts": {
    "growth": {
-    "pts": 141,
+    "pts": 92,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 122,
+    "pts": 107,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 82,
+    "pts": 68,
     "max": 131,
     "of": 125,
     "missing": false
@@ -4039,13 +3980,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 48,
+    "pts": 50,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 106,
+    "pts": 107,
     "max": 131,
     "of": 125,
     "missing": false
@@ -4063,7 +4004,7 @@
     "missing": false
    },
    "boom": {
-    "pts": -4,
+    "pts": 0,
     "max": 0,
     "of": 80,
     "missing": false
@@ -4071,22 +4012,22 @@
   }
  },
  "VST": {
-  "score": 667,
+  "score": 646,
   "parts": {
    "growth": {
-    "pts": 109,
+    "pts": 86,
     "max": 166,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 130,
+    "pts": 114,
     "max": 166,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 50,
+    "pts": 51,
     "max": 83,
     "of": 125,
     "missing": false
@@ -4098,13 +4039,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 51,
+    "pts": 53,
     "max": 110,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 95,
+    "pts": 110,
     "max": 138,
     "of": 125,
     "missing": false
@@ -4130,16 +4071,16 @@
   }
  },
  "BWXT": {
-  "score": 602,
+  "score": 617,
   "parts": {
    "growth": {
-    "pts": 43,
+    "pts": 41,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 78,
+    "pts": 74,
     "max": 157,
     "of": 150,
     "missing": false
@@ -4157,13 +4098,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 48,
+    "pts": 50,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 63,
+    "pts": 82,
     "max": 131,
     "of": 125,
     "missing": false
@@ -4189,11 +4130,11 @@
   }
  },
  "CCJ": {
-  "score": 501,
+  "score": 504,
   "parts": {
    "growth": {
-    "pts": 2,
-    "max": 205,
+    "pts": 31,
+    "max": 186,
     "of": 150,
     "missing": false
    },
@@ -4204,274 +4145,38 @@
     "missing": true
    },
    "cash": {
-    "pts": 64,
-    "max": 68,
+    "pts": 75,
+    "max": 155,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 35,
-    "max": 41,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 63,
-    "max": 137,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 23,
-    "max": 171,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 82,
-    "max": 103,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 233,
-    "max": 274,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "LEU": {
-  "score": 339,
-  "parts": {
-   "growth": {
-    "pts": 0,
-    "max": 135,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 0,
-    "max": 123,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 14,
-    "max": 92,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 31,
+    "pts": 32,
     "max": 37,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 56,
-    "max": 123,
+    "pts": 60,
+    "max": 124,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 47,
-    "max": 153,
+    "pts": 20,
+    "max": 155,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 55,
-    "max": 92,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 135,
-    "max": 245,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "OKLO": {
-  "score": 288,
-  "parts": {
-   "growth": {
-    "pts": 0,
-    "max": 175,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 0,
-    "max": 117,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 0,
-    "max": 88,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 30,
-    "max": 35,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 54,
-    "max": 117,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 59,
-    "max": 146,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 70,
-    "max": 88,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
     "pts": 75,
-    "max": 234,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "SMR": {
-  "score": 261,
-  "parts": {
-   "growth": {
-    "pts": 0,
-    "max": 175,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 0,
-    "max": 117,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 0,
-    "max": 88,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 30,
-    "max": 35,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 54,
-    "max": 117,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 50,
-    "max": 146,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 53,
-    "max": 88,
+    "max": 93,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 75,
-    "max": 234,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "NNE": {
-  "score": 262,
-  "parts": {
-   "growth": {
-    "pts": 0,
-    "max": 175,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 0,
-    "max": 117,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 0,
-    "max": 88,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 30,
-    "max": 35,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 54,
-    "max": 117,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 57,
-    "max": 146,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 70,
-    "max": 88,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 51,
-    "max": 234,
+    "pts": 211,
+    "max": 248,
     "of": 200,
     "missing": false
    },
@@ -4484,112 +4189,53 @@
   }
  },
  "STDN": {
-  "score": 436,
+  "score": 541,
   "parts": {
    "growth": {
-    "pts": 135,
-    "max": 135,
+    "pts": 120,
+    "max": 120,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 0,
-    "max": 123,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 14,
-    "max": 92,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 31,
-    "max": 37,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 56,
-    "max": 123,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 66,
-    "max": 153,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
     "pts": 55,
-    "max": 92,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 79,
-    "max": 245,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "FRVO": {
-  "score": 251,
-  "parts": {
-   "growth": {
-    "pts": 0,
-    "max": 175,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 0,
-    "max": 117,
+    "max": 164,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 0,
-    "max": 88,
+    "pts": 67,
+    "max": 137,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 30,
-    "max": 35,
+    "pts": 28,
+    "max": 33,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 54,
-    "max": 117,
+    "pts": 53,
+    "max": 109,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 40,
-    "max": 146,
+    "pts": 99,
+    "max": 137,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 53,
-    "max": 88,
+    "pts": 49,
+    "max": 82,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 75,
-    "max": 234,
+    "pts": 70,
+    "max": 219,
     "of": 200,
     "missing": false
    },
@@ -4602,112 +4248,53 @@
   }
  },
  "EOSE": {
-  "score": 510,
+  "score": 425,
   "parts": {
    "growth": {
-    "pts": 127,
-    "max": 127,
+    "pts": 120,
+    "max": 120,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 58,
-    "max": 173,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 13,
-    "max": 87,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 29,
-    "max": 35,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 50,
-    "max": 116,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 66,
-    "max": 145,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 69,
-    "max": 87,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 97,
-    "max": 231,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
     "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "FLNC": {
-  "score": 368,
-  "parts": {
-   "growth": {
-    "pts": 17,
-    "max": 157,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 16,
-    "max": 157,
+    "max": 164,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 63,
-    "max": 131,
+    "pts": 11,
+    "max": 137,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 27,
-    "max": 31,
+    "pts": 0,
+    "max": 33,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 45,
-    "max": 105,
+    "pts": 63,
+    "max": 109,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 22,
-    "max": 131,
+    "pts": 74,
+    "max": 137,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 63,
-    "max": 79,
+    "pts": 66,
+    "max": 82,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 115,
-    "max": 209,
+    "pts": 92,
+    "max": 219,
     "of": 200,
     "missing": false
    },
@@ -4720,112 +4307,53 @@
   }
  },
  "FSLR": {
-  "score": 562,
+  "score": 574,
   "parts": {
    "growth": {
-    "pts": 15,
-    "max": 170,
+    "pts": 32,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 169,
-    "max": 170,
+    "pts": 145,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 57,
-    "max": 57,
+    "pts": 86,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 29,
-    "max": 34,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 49,
-    "max": 114,
+    "pts": 60,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 33,
-    "max": 142,
+    "pts": 30,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 51,
-    "max": 85,
+    "pts": 47,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 159,
-    "max": 227,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
- "QS": {
-  "score": 298,
-  "parts": {
-   "growth": {
-    "pts": 0,
-    "max": 166,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 0,
-    "max": 110,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 55,
-    "max": 138,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 28,
-    "max": 33,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 48,
-    "max": 110,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 69,
-    "max": 138,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 50,
-    "max": 83,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 49,
-    "max": 221,
+    "pts": 147,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -4838,22 +4366,22 @@
   }
  },
  "ALB": {
-  "score": 651,
+  "score": 647,
   "parts": {
    "growth": {
-    "pts": 84,
+    "pts": 61,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 91,
+    "pts": 82,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 99,
+    "pts": 119,
     "max": 131,
     "of": 125,
     "missing": false
@@ -4865,13 +4393,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 45,
+    "pts": 60,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 80,
+    "pts": 73,
     "max": 131,
     "of": 125,
     "missing": false
@@ -4897,22 +4425,22 @@
   }
  },
  "MP": {
-  "score": 643,
+  "score": 620,
   "parts": {
    "growth": {
-    "pts": 157,
+    "pts": 151,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 65,
+    "pts": 60,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 64,
+    "pts": 33,
     "max": 131,
     "of": 125,
     "missing": false
@@ -4924,13 +4452,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 45,
+    "pts": 60,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 60,
+    "pts": 64,
     "max": 131,
     "of": 125,
     "missing": false
@@ -4956,53 +4484,53 @@
   }
  },
  "SPCX": {
-  "score": 759,
+  "score": 707,
   "parts": {
    "growth": {
-    "pts": 129,
-    "max": 135,
+    "pts": 122,
+    "max": 127,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 66,
-    "max": 123,
+    "pts": 46,
+    "max": 116,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 46,
-    "max": 92,
+    "pts": 76,
+    "max": 145,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 31,
-    "max": 37,
+    "pts": 13,
+    "max": 35,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 92,
-    "max": 123,
+    "pts": 94,
+    "max": 116,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 93,
-    "max": 153,
+    "pts": 71,
+    "max": 145,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 92,
-    "max": 92,
+    "pts": 87,
+    "max": 87,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 209,
-    "max": 245,
+    "pts": 197,
+    "max": 231,
     "of": 200,
     "missing": false
    },
@@ -5015,22 +4543,22 @@
   }
  },
  "RKLB": {
-  "score": 675,
+  "score": 638,
   "parts": {
    "growth": {
-    "pts": 141,
+    "pts": 131,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 49,
+    "pts": 22,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 64,
+    "pts": 59,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5042,13 +4570,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 79,
+    "pts": 85,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 90,
+    "pts": 89,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5074,53 +4602,53 @@
   }
  },
  "ASTS": {
-  "score": 601,
+  "score": 550,
   "parts": {
    "growth": {
-    "pts": 139,
-    "max": 139,
+    "pts": 157,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
     "pts": 0,
-    "max": 127,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 55,
-    "max": 63,
+    "pts": 20,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 32,
-    "max": 38,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 95,
-    "max": 127,
+    "pts": 85,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 64,
-    "max": 158,
+    "pts": 83,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 76,
-    "max": 95,
+    "pts": 63,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 139,
-    "max": 253,
+    "pts": 115,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -5133,10 +4661,10 @@
   }
  },
  "FLY": {
-  "score": 606,
+  "score": 527,
   "parts": {
    "growth": {
-    "pts": 143,
+    "pts": 88,
     "max": 157,
     "of": 150,
     "missing": false
@@ -5148,25 +4676,25 @@
     "missing": false
    },
    "cash": {
-    "pts": 64,
+    "pts": 20,
     "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 27,
+    "pts": 17,
     "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 79,
+    "pts": 85,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 91,
+    "pts": 114,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5192,53 +4720,53 @@
   }
  },
  "PL": {
-  "score": 715,
+  "score": 503,
   "parts": {
    "growth": {
-    "pts": 163,
-    "max": 170,
+    "pts": 78,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 73,
-    "max": 170,
+    "pts": 10,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 57,
-    "max": 57,
+    "pts": 64,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 29,
-    "max": 34,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
     "pts": 85,
-    "max": 114,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 97,
-    "max": 142,
+    "pts": 46,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 85,
-    "max": 85,
+    "pts": 79,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 125,
-    "max": 227,
+    "pts": 115,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -5251,53 +4779,53 @@
   }
  },
  "LUNR": {
-  "score": 532,
+  "score": 585,
   "parts": {
    "growth": {
-    "pts": 109,
-    "max": 120,
+    "pts": 143,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 64,
-    "max": 164,
+    "pts": 60,
+    "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 33,
-    "max": 137,
+    "pts": 61,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 28,
-    "max": 33,
+    "pts": 27,
+    "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 82,
-    "max": 109,
+    "pts": 85,
+    "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 58,
-    "max": 137,
+    "pts": 59,
+    "max": 131,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 66,
-    "max": 82,
+    "pts": 63,
+    "max": 79,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 92,
-    "max": 219,
+    "pts": 88,
+    "max": 209,
     "of": 200,
     "missing": false
    },
@@ -5310,10 +4838,10 @@
   }
  },
  "RDW": {
-  "score": 564,
+  "score": 584,
   "parts": {
    "growth": {
-    "pts": 99,
+    "pts": 98,
     "max": 157,
     "of": 150,
     "missing": false
@@ -5337,13 +4865,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 79,
+    "pts": 85,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 96,
+    "pts": 110,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5369,16 +4897,16 @@
   }
  },
  "KTOS": {
-  "score": 581,
+  "score": 607,
   "parts": {
    "growth": {
-    "pts": 71,
+    "pts": 58,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 39,
+    "pts": 44,
     "max": 157,
     "of": 150,
     "missing": false
@@ -5396,13 +4924,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 55,
+    "pts": 61,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 90,
+    "pts": 118,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5428,22 +4956,22 @@
   }
  },
  "AVAV": {
-  "score": 553,
+  "score": 683,
   "parts": {
    "growth": {
-    "pts": 35,
+    "pts": 114,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 72,
+    "pts": 78,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 78,
+    "pts": 61,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5455,13 +4983,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 55,
+    "pts": 61,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 62,
+    "pts": 117,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5487,53 +5015,53 @@
   }
  },
  "ISRG": {
-  "score": 665,
+  "score": 701,
   "parts": {
    "growth": {
-    "pts": 77,
-    "max": 181,
+    "pts": 66,
+    "max": 166,
     "of": 150,
     "missing": false
    },
    "profit": {
     "pts": 66,
-    "max": 120,
+    "max": 110,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 60,
-    "max": 60,
+    "pts": 138,
+    "max": 138,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 31,
-    "max": 36,
+    "pts": 28,
+    "max": 33,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 63,
-    "max": 120,
+    "pts": 64,
+    "max": 110,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 55,
-    "max": 151,
+    "pts": 50,
+    "max": 138,
     "of": 125,
     "missing": false
    },
    "utility": {
-    "pts": 72,
-    "max": 90,
+    "pts": 66,
+    "max": 83,
     "of": 75,
     "missing": false
    },
    "durability": {
-    "pts": 241,
-    "max": 241,
+    "pts": 221,
+    "max": 221,
     "of": 200,
     "missing": false
    },
@@ -5546,40 +5074,40 @@
   }
  },
  "SYM": {
-  "score": 536,
+  "score": 568,
   "parts": {
    "growth": {
-    "pts": 72,
+    "pts": 90,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 82,
+    "pts": 70,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 64,
+    "pts": 116,
     "max": 131,
     "of": 125,
     "missing": false
    },
    "customers": {
-    "pts": 27,
+    "pts": 0,
     "max": 31,
     "of": 75,
     "missing": false
    },
    "momentum": {
-    "pts": 55,
+    "pts": 61,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 59,
+    "pts": 54,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5604,82 +5132,23 @@
    }
   }
  },
- "SERV": {
-  "score": 439,
-  "parts": {
-   "growth": {
-    "pts": 55,
-    "max": 120,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 55,
-    "max": 164,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 67,
-    "max": 137,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 28,
-    "max": 33,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 57,
-    "max": 109,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 80,
-    "max": 137,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 49,
-    "max": 82,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 48,
-    "max": 219,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
  "TSLA": {
-  "score": 480,
+  "score": 505,
   "parts": {
    "growth": {
-    "pts": 11,
+    "pts": 29,
     "max": 166,
     "of": 150,
     "missing": false
    },
    "profit": {
-    "pts": 48,
+    "pts": 57,
     "max": 166,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 50,
+    "pts": 33,
     "max": 83,
     "of": 125,
     "missing": false
@@ -5691,13 +5160,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 58,
+    "pts": 64,
     "max": 110,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 48,
+    "pts": 56,
     "max": 138,
     "of": 125,
     "missing": false
@@ -5723,7 +5192,7 @@
   }
  },
  "MBLY": {
-  "score": 516,
+  "score": 534,
   "parts": {
    "growth": {
     "pts": 5,
@@ -5732,13 +5201,13 @@
     "missing": false
    },
    "profit": {
-    "pts": 58,
+    "pts": 55,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 99,
+    "pts": 106,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5750,13 +5219,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 55,
+    "pts": 61,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 94,
+    "pts": 102,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5781,67 +5250,8 @@
    }
   }
  },
- "ACHR": {
-  "score": 317,
-  "parts": {
-   "growth": {
-    "pts": 0,
-    "max": 166,
-    "of": 150,
-    "missing": false
-   },
-   "profit": {
-    "pts": 0,
-    "max": 110,
-    "of": 150,
-    "missing": false
-   },
-   "cash": {
-    "pts": 55,
-    "max": 138,
-    "of": 125,
-    "missing": false
-   },
-   "customers": {
-    "pts": 28,
-    "max": 33,
-    "of": 75,
-    "missing": false
-   },
-   "momentum": {
-    "pts": 58,
-    "max": 110,
-    "of": 100,
-    "missing": false
-   },
-   "forward": {
-    "pts": 77,
-    "max": 138,
-    "of": 125,
-    "missing": false
-   },
-   "utility": {
-    "pts": 50,
-    "max": 83,
-    "of": 75,
-    "missing": false
-   },
-   "durability": {
-    "pts": 49,
-    "max": 221,
-    "of": 200,
-    "missing": false
-   },
-   "boom": {
-    "pts": 0,
-    "max": 0,
-    "of": 80,
-    "missing": false
-   }
-  }
- },
  "JOBY": {
-  "score": 539,
+  "score": 472,
   "parts": {
    "growth": {
     "pts": 123,
@@ -5850,13 +5260,13 @@
     "missing": false
    },
    "profit": {
-    "pts": 52,
+    "pts": 0,
     "max": 157,
     "of": 150,
     "missing": false
    },
    "cash": {
-    "pts": 64,
+    "pts": 39,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5868,13 +5278,13 @@
     "missing": false
    },
    "momentum": {
-    "pts": 55,
+    "pts": 61,
     "max": 105,
     "of": 100,
     "missing": false
    },
    "forward": {
-    "pts": 104,
+    "pts": 109,
     "max": 131,
     "of": 125,
     "missing": false
@@ -5888,6 +5298,596 @@
    "durability": {
     "pts": 67,
     "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "QCOM": {
+  "score": 531,
+  "parts": {
+   "growth": {
+    "pts": 2,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 54,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 109,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 22,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 56,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 63,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "RMBS": {
+  "score": 622,
+  "parts": {
+   "growth": {
+    "pts": 49,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 118,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 99,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 56,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 48,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "GLW": {
+  "score": 603,
+  "parts": {
+   "growth": {
+    "pts": 46,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 81,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 94,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 73,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 56,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "FN": {
+  "score": 603,
+  "parts": {
+   "growth": {
+    "pts": 116,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 66,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 64,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 24,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 73,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 41,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -5,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "NVT": {
+  "score": 696,
+  "parts": {
+   "growth": {
+    "pts": 116,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 83,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 96,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 81,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 74,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 147,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -5,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "CORZ": {
+  "score": 516,
+  "parts": {
+   "growth": {
+    "pts": 141,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 82,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 8,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 81,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 55,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 63,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 88,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -29,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "SHOP": {
+  "score": 691,
+  "parts": {
+   "growth": {
+    "pts": 105,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 79,
+    "max": 166,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 62,
+    "max": 83,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 28,
+    "max": 33,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 74,
+    "max": 110,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 72,
+    "max": 138,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 83,
+    "max": 83,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 188,
+    "max": 221,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "TLN": {
+  "score": 523,
+  "parts": {
+   "growth": {
+    "pts": 86,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 49,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 49,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 50,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 100,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 47,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": -1,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "KRMN": {
+  "score": 666,
+  "parts": {
+   "growth": {
+    "pts": 79,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 76,
+    "max": 157,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 92,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 27,
+    "max": 31,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 85,
+    "max": 105,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 114,
+    "max": 131,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 79,
+    "max": 79,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 115,
+    "max": 209,
+    "of": 200,
+    "missing": false
+   },
+   "boom": {
+    "pts": 0,
+    "max": 0,
+    "of": 80,
+    "missing": false
+   }
+  }
+ },
+ "AXON": {
+  "score": 615,
+  "parts": {
+   "growth": {
+    "pts": 74,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "profit": {
+    "pts": 59,
+    "max": 150,
+    "of": 150,
+    "missing": false
+   },
+   "cash": {
+    "pts": 70,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "customers": {
+    "pts": 67,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "momentum": {
+    "pts": 58,
+    "max": 100,
+    "of": 100,
+    "missing": false
+   },
+   "forward": {
+    "pts": 43,
+    "max": 125,
+    "of": 125,
+    "missing": false
+   },
+   "utility": {
+    "pts": 75,
+    "max": 75,
+    "of": 75,
+    "missing": false
+   },
+   "durability": {
+    "pts": 170,
+    "max": 200,
     "of": 200,
     "missing": false
    },

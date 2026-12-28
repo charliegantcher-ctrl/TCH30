@@ -10,7 +10,17 @@
   "gross_margin_prior_pct": 45.7,
   "op_margin_pct": 26.1,
   "op_margin_prior_pct": 16.5,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   8.3,
+   -5.4,
+   2.0
+  ],
+  "op_margin_hist_pct": [
+   11.9,
+   18.1,
+   6.6
+  ],
+  "fcf_ttm_b": 1.323,
   "cash_b": 0.603,
   "debt_b": 23.387,
   "pre_revenue": false,
@@ -25,35 +35,49 @@
   "guidance": "raised",
   "contracts_90d": [
    {
-    "what": "20-yr Google PPA (~890 MW nuclear uprates) plus 15-yr 2,700 MW load-following agreement in PJM",
+    "what": "20-yr Google PPA (~890 MW nuclear uprates, >$4.3B investment) plus 15-yr 2,700 MW load-following agreement in PJM",
     "value_b": null,
-    "date": "2026-10",
-    "source": "CEG 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm"
+    "date": "2026-11-09",
+    "source": "Constellation Q3 release",
+    "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"
    },
    {
     "what": "20-yr 690 MW Amazon PPA tied to Calvert Cliffs, incl. 190 MW expansion 2030-32",
     "value_b": null,
-    "date": "2026-09",
-    "source": "CEG 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm"
+    "date": "2026-11-09",
+    "source": "Constellation Q3 release",
+    "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"
    },
    {
-    "what": "20-yr 270 MW Peak+ agreement starting 2028",
-    "value_b": null,
-    "date": "2026-Q3",
-    "source": "CEG 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm"
+    "what": "Agreed to buy 609 MW Rhode Island State Energy Center from Shell for $715M",
+    "value_b": 0.715,
+    "date": "2026-11-09",
+    "source": "Constellation Q3 release",
+    "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"
    }
   ],
   "investments": "Google-backed uprate program (>$4.3B) with DOE conditional loan commitment up to $5.0B; 9M26 capex $3.46B; buying 609 MW Rhode Island State Energy Center for $715M; Calpine acquired Jan 2026.",
   "news_90d": [
    {
-    "what": "Q3 GAAP EPS $5.19 vs $2.97; FY26 adjusted EPS guide midpoint raised to $12.50-12.80",
+    "what": "Q3 GAAP EPS $5.19 vs $2.97; revenue +45% on Calpine; FY26 adjusted EPS guide raised at midpoint to $12.50-12.80; DOE conditional loan commitment up to $5.0B for uprates",
     "tone": "good",
     "date": "2026-11-09",
-    "source": "CEG 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm"
+    "source": "Constellation Q3 release",
+    "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"
+   },
+   {
+    "what": "Completed divestiture of ~4.4 GW legacy Calpine PJM gas plants to LS Power, meeting final FERC/DOJ merger conditions",
+    "tone": "neutral",
+    "date": "2026-11-25",
+    "source": "Constellation release",
+    "url": "https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html"
+   },
+   {
+    "what": "Daniel Eggers named President and COO effective Jan 1, 2027; Dominguez stays Chairman and CEO",
+    "tone": "neutral",
+    "date": "2026-12-09",
+    "source": "Constellation release",
+    "url": "https://finviz.com/news/431620/constellation-appoints-daniel-l-eggers-as-president-and-chief-operating-officer"
    }
   ],
   "industries_served": [
@@ -64,8 +88,10 @@
   ],
   "bottleneck_note": "Largest US nuclear fleet; existing licensed nuclear capacity cannot be replicated quickly, giving strong position in firm carbon-free PPAs; competitors VST, TLN, NEE, utilities.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001868275/000186827526000116/ceg-20261109991.htm",
-   "https://www.businesswire.com/news/home/20260223802465/en/Constellation-Reports-Fourth-Quarter-and-Full-Year-2025-Results/"
+   "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+   "https://finviz.com/news/418842/constellation-reports-third-quarter-2026-results",
+   "https://stockanalysis.com/stocks/ceg/financials/cash-flow-statement/",
+   "https://stockanalysis.com/stocks/ceg/financials/income-statement/"
   ]
  },
  {
@@ -79,7 +105,17 @@
   "gross_margin_prior_pct": 52.3,
   "op_margin_pct": 26.9,
   "op_margin_prior_pct": 20.9,
-  "fcf_ttm_b": null,
+  "rev_growth_hist_pct": [
+   3.0,
+   16.5,
+   7.7
+  ],
+  "op_margin_hist_pct": [
+   12.5,
+   23.9,
+   18.6
+  ],
+  "fcf_ttm_b": 2.607,
   "cash_b": 2.743,
   "debt_b": null,
   "pre_revenue": false,
@@ -94,28 +130,49 @@
   "guidance": "raised",
   "contracts_90d": [
    {
+    "what": "JV with Diamondback and KKR-backed Helix for ~$2.3B West Texas (Midland) gas power project for data centers; first 486 MW targeted Q4 2027",
+    "value_b": 2.3,
+    "date": "2026-12-02",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/ja/blog/vistra-is-down-23-in-2026-texas-just-cut-11-gw-from-its-data-center-line"
+   },
+   {
     "what": "20-yr 207 MW PPA with New Era Energy and Digital at Odessa, TX",
     "value_b": null,
-    "date": "2026-Q3",
+    "date": "2026-11-06",
     "source": "Vistra 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm"
+   },
+   {
+    "what": "Cleared ~12,529 MW in PJM 2029/30 capacity auction at $337.83/MW-day",
+    "value_b": null,
+    "date": "2026-12-22",
+    "source": "Kalkine (Vistra 8-K)",
+    "url": "https://kalkine.com/news/announcements/vistra-clears-12529-mw-in-pjm-20292030-capacity-auction"
    }
   ],
-  "investments": "Cogentrix (~5.5 GW gas) closed Oct 2026 for ~$2.2B cash plus ~$1.7B debt repaid; 9M26 capex incl. nuclear fuel $2.32B; buyback authorization +$1.5B; 2027 adj. EBITDA guide $7.7-8.5B.",
+  "investments": "Cogentrix (~5.5 GW gas) closed Oct 2026 (~$2.2B cash plus ~$1.7B debt repaid); 9M26 capex incl. nuclear fuel/LTSA $2.32B; ~$2.3B Midland gas JV with Diamondback/Helix; buyback authorization ~$2.5B remaining through 2028.",
   "news_90d": [
    {
-    "what": "Q3 revenue missed consensus but EPS beat; $559M of net income was unrealized hedge gains; shares rose ~10%",
+    "what": "Q3 revenue +28%, GAAP op income $1.71B vs $1.04B; 2026 EBITDA guide narrowed with midpoint raised; 2027 guide $7.7-8.5B; extra $1.5B buyback",
     "tone": "good",
     "date": "2026-11-06",
-    "source": "XTB",
-    "url": "https://www.xtb.com/en/market-analysis/vistra-shares-surge-nearly-10-after-earnings-driven-by-strong-ai-power-demand"
+    "source": "Vistra 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm"
+   },
+   {
+    "what": "ERCOT audit removed ~11.2 GW of large-load (mostly data center) projects from its Batch Zero review; VST down ~23% YTD",
+    "tone": "bad",
+    "date": "2026-12-10",
+    "source": "TIKR",
+    "url": "https://www.tikr.com/ja/blog/vistra-is-down-23-in-2026-texas-just-cut-11-gw-from-its-data-center-line"
    },
    {
     "what": "Closed Cogentrix acquisition adding ~5,500 MW gas generation",
     "tone": "neutral",
     "date": "2026-10",
-    "source": "Vistra 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm"
+    "source": "Vistra Q3 release",
+    "url": "https://finviz.com/news/418259/vistra-reports-third-quarter-2026-results"
    }
   ],
   "industries_served": [
@@ -126,7 +183,10 @@
   "bottleneck_note": "Largest US competitive generator with nuclear plus gas fleet; scale and existing sites hard to replicate; competes with CEG, TLN, NRG, utilities.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm",
-   "https://seekingalpha.com/pr/20414965"
+   "https://finviz.com/news/418259/vistra-reports-third-quarter-2026-results",
+   "https://stockanalysis.com/stocks/vst/financials/",
+   "https://stockanalysis.com/stocks/vst/financials/income-statement/",
+   "https://www.tikr.com/ja/blog/vistra-is-down-23-in-2026-texas-just-cut-11-gw-from-its-data-center-line"
   ]
  },
  {
@@ -140,6 +200,16 @@
   "gross_margin_prior_pct": 21.8,
   "op_margin_pct": 13.9,
   "op_margin_prior_pct": 13.1,
+  "rev_growth_hist_pct": [
+   18.3,
+   8.3,
+   11.8
+  ],
+  "op_margin_hist_pct": [
+   10.6,
+   12.2,
+   12.5
+  ],
   "fcf_ttm_b": 0.372,
   "cash_b": 0.569,
   "debt_b": 2.022,
@@ -155,11 +225,25 @@
   "guidance": "maintained",
   "contracts_90d": [
    {
-    "what": "BANR microreactor selected for US Army Janus Program at Fort Campbell and Prodigy transportable nuclear plant in Canada",
+    "what": "~$189M US Navy contract for naval reactor fuel manufacturing at Nuclear Fuel Services (Erwin, TN)",
+    "value_b": 0.189,
+    "date": "2026-10-01",
+    "source": "BWXT release (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-1-bwxt-awarded-189-million-naval-nuclear-fuel-contract"
+   },
+   {
+    "what": "BANR microreactor chosen for Canadian transportable nuclear plant (Prodigy) project; also US Army Janus at Fort Campbell",
     "value_b": null,
-    "date": "2026-11-02",
-    "source": "BWXT 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001486957/000148695726000053/bwxt_93026xerexhibit991.htm"
+    "date": "2026-10-05",
+    "source": "BWXT release",
+    "url": "https://www.bwxt.com/category/media/"
+   },
+   {
+    "what": "Westinghouse Canada AP1000 manufacturing qualification contracts",
+    "value_b": null,
+    "date": "2026-11-23",
+    "source": "BWXT release",
+    "url": "https://www.bwxt.com/category/media/"
    }
   ],
   "investments": "9M26 acquisitions $187M; one business classified held for sale (~$700M assets); R&D small (~$14M in FY25, <1% of revenue); FY26 FCF guide $350-360M.",
@@ -170,6 +254,13 @@
     "date": "2026-11-02",
     "source": "BWXT 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001486957/000148695726000053/bwxt_93026xerexhibit991.htm"
+   },
+   {
+    "what": "Board leadership appointments announced",
+    "tone": "neutral",
+    "date": "2026-12-10",
+    "source": "BWXT release",
+    "url": "https://www.bwxt.com/category/media/"
    }
   ],
   "industries_served": [
@@ -182,13 +273,15 @@
   "bottleneck_note": "Sole-source supplier of naval reactors to the US Navy (effective monopoly); commercial competitors include Framatome, Westinghouse, Curtiss-Wright.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001486957/000148695726000053/bwxt_93026xerexhibit991.htm",
-   "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000005/bwxt_123125xerexhibit991.htm"
+   "https://stockanalysis.com/stocks/bwxt/financials/income-statement/",
+   "https://www.financialcontent.com/article/bizwire-2026-10-1-bwxt-awarded-189-million-naval-nuclear-fuel-contract",
+   "https://www.bwxt.com/category/media/"
   ]
  },
  {
   "ticker": "CCJ",
-  "period": "Q3 2026 (Sep-26); figures in CAD",
-  "rev_ttm_b": null,
+  "period": "Q3 2026 (Sep-26); figures in CAD (rev_ttm_b, cash, debt in C$B)",
+  "rev_ttm_b": 3.479,
   "rev_growth_ttm_pct": null,
   "rev_growth_q_pct": 0.7,
   "organic_share": 1.0,
@@ -196,6 +289,16 @@
   "gross_margin_prior_pct": 27.6,
   "op_margin_pct": null,
   "op_margin_prior_pct": null,
+  "rev_growth_hist_pct": [
+   11.0,
+   21.2,
+   38.5
+  ],
+  "op_margin_hist_pct": [
+   16.7,
+   15.1,
+   9.5
+  ],
   "fcf_ttm_b": null,
   "cash_b": 0.86,
   "debt_b": 1.0,
@@ -213,11 +316,18 @@
   "investments": "49% Westinghouse stake (Polish orders, Slovakia FEED); non-binding US-Korea framework for up to 8 new US reactors; 2026 dividend C$0.24.",
   "news_90d": [
    {
-    "what": "Q3 adjusted loss C$2M; Key Lake mill outage overran, production guide narrowed to 19.5-20.5M lb; shares fell ~9%",
+    "what": "Q3 adjusted loss C$2M vs C$32M profit; revenue C$619M vs C$615M; Q3 operating cash flow ~C$3M vs C$156M; Key Lake outage, production guide narrowed to 19.5-20.5M lb; shares fell ~9%",
     "tone": "bad",
     "date": "2026-10-30",
-    "source": "Canadian Press/CP24",
-    "url": "https://www.cp24.com/news/money/2026/10/30/uranium-miner-cameco-reports-43m-q3-profit-revenue-edges-up-from-year-ago/"
+    "source": "RTTNews / Canadian Press",
+    "url": "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx"
+   },
+   {
+    "what": "Senior executive changes effective Jan 1, 2027: Grant Isaac becomes President; Dale Clark COO",
+    "tone": "neutral",
+    "date": "2026-12-16",
+    "source": "Business Wire",
+    "url": "https://www.morningstar.com/news/business-wire/20261216637036/cameco-announces-changes-to-senior-executive-team"
    },
    {
     "what": "CFO transition: Leah Hipperson to succeed Heidi Shockey Jan 1, 2027",
@@ -235,255 +345,29 @@
   ],
   "bottleneck_note": "Tier-1 Western uranium supplier with high-grade Athabasca assets and Westinghouse stake; competitors Kazatomprom, Orano, NexGen (future).",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001009001/000119312526439858/d106072dex991.htm",
+   "https://www.rttnews.com/3706590/cameco-9-month-profit-falls-narrows-fy26-guidance.aspx",
+   "https://finsee.ai/earnings/ccj/2026/q3/en/",
+   "https://stockanalysis.com/stocks/ccj/financials/income-statement/",
    "https://www.cp24.com/news/money/2026/10/30/uranium-miner-cameco-reports-43m-q3-profit-revenue-edges-up-from-year-ago/"
   ],
   "rev_size_est_b": 2.4
  },
  {
-  "ticker": "LEU",
-  "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": -25.9,
-  "organic_share": null,
-  "gross_margin_pct": -19.1,
-  "gross_margin_prior_pct": -5.7,
-  "op_margin_pct": -53.5,
-  "op_margin_prior_pct": null,
-  "fcf_ttm_b": null,
-  "cash_b": 2.236,
-  "debt_b": null,
-  "pre_revenue": false,
-  "peak_cycle": false,
-  "customer_growth_pct": null,
-  "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": 7.0,
-  "backlog_growth_pct": null,
-  "guidance": null,
-  "contracts_90d": [],
-  "investments": "Piketon centrifuge build-out: FY26 capital deployment $350-500M; 9M26 capex $226M; ~$5.4B contingent LEU/HALEU commitments tied to expansion; acquired Westerman.",
-  "news_90d": [
-   {
-    "what": "Q3 revenue -26%, gross loss widened; GAAP profit came from warrant gain",
-    "tone": "bad",
-    "date": "2026-11-04",
-    "source": "Centrus 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026070229/ex991-10q2026_11x04.htm"
-   },
-   {
-    "what": "DOE does not plan to exercise further HALEU contract options; ~$0.8B backlog unfunded in FY27 budget proposal",
-    "tone": "bad",
-    "date": "2026-11-04",
-    "source": "Centrus 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026070229/ex991-10q2026_11x04.htm"
-   },
-   {
-    "what": "Centrifuge shipments from Oak Ridge began ahead of target",
-    "tone": "good",
-    "date": "2026-11-04",
-    "source": "Centrus 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026070229/ex991-10q2026_11x04.htm"
-   }
-  ],
-  "industries_served": [
-   "nuclear utilities (LEU)",
-   "advanced reactors (HALEU)",
-   "US government/DOE"
-  ],
-  "bottleneck_note": "Only US-owned enrichment technology and HALEU producer; competitors Urenco (incl. US plant), Orano, Rosatom (restricted).",
-  "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026070229/ex991-10q2026_11x04.htm",
-   "https://www.sec.gov/Archives/edgar/data/1065059/000162828026006909/ex991-10k2026_02x10.htm"
-  ],
-  "rev_size_est_b": 0.4
- },
- {
-  "ticker": "OKLO",
-  "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": null,
-  "organic_share": 1.0,
-  "gross_margin_pct": null,
-  "gross_margin_prior_pct": null,
-  "op_margin_pct": null,
-  "op_margin_prior_pct": null,
-  "fcf_ttm_b": null,
-  "cash_b": 3.131,
-  "debt_b": null,
-  "pre_revenue": true,
-  "peak_cycle": false,
-  "customer_growth_pct": null,
-  "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": null,
-  "backlog_growth_pct": null,
-  "guidance": "none",
-  "contracts_90d": [
-   {
-    "what": "Capacity reservation with U.S. Forged Rings equal to 27 Aurora modules over 2030-35",
-    "value_b": null,
-    "date": "2026-11-06",
-    "source": "Earnings Whispers/Finviz",
-    "url": "https://finviz.com/news/418461/oklo-narrows-its-loss-against-expectations-but-an-aurora-slip-and-pjm-setback-overshadow-construction-progress"
-   },
-   {
-    "what": "Groves 2 selected for NRIC Nuclear Energy Launch Pad; fuel bought from Framatome",
-    "value_b": null,
-    "date": "2026-11-06",
-    "source": "Earnings Whispers/Finviz",
-    "url": "https://finviz.com/news/418461/oklo-narrows-its-loss-against-expectations-but-an-aurora-slip-and-pjm-setback-overshadow-construction-progress"
-   }
-  ],
-  "investments": "9M26 PP&E spend $281M on Aurora-INL (now at structural steel); $68.7M prepaid enriched uranium; ~$2.3B YTD ATM equity issuance (dilution).",
-  "news_90d": [
-   {
-    "what": "First Aurora startup window widened to 2028-2029 from 2028",
-    "tone": "bad",
-    "date": "2026-11-06",
-    "source": "Earnings Whispers/Finviz",
-    "url": "https://finviz.com/news/418461/oklo-narrows-its-loss-against-expectations-but-an-aurora-slip-and-pjm-setback-overshadow-construction-progress"
-   },
-   {
-    "what": "PJM withdrew Virginia interconnection application and FERC dismissed Oklo complaint",
-    "tone": "bad",
-    "date": "2026-11-06",
-    "source": "Earnings Whispers/Finviz",
-    "url": "https://finviz.com/news/418461/oklo-narrows-its-loss-against-expectations-but-an-aurora-slip-and-pjm-setback-overshadow-construction-progress"
-   }
-  ],
-  "industries_served": [
-   "data centers",
-   "utilities",
-   "DOE/defense",
-   "nuclear fuel recycling"
-  ],
-  "bottleneck_note": "Pre-license owner-operator model; no moat yet; competes with NuScale, Kairos, TerraPower, X-energy, GE-Hitachi BWRX-300.",
-  "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001849056/000162828026071319/oklo-20260930.htm",
-   "https://finviz.com/news/418461/oklo-narrows-its-loss-against-expectations-but-an-aurora-slip-and-pjm-setback-overshadow-construction-progress"
-  ]
- },
- {
-  "ticker": "SMR",
-  "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": -96.6,
-  "organic_share": 1.0,
-  "gross_margin_pct": 47.3,
-  "gross_margin_prior_pct": 32.9,
-  "op_margin_pct": null,
-  "op_margin_prior_pct": null,
-  "fcf_ttm_b": null,
-  "cash_b": 1.86,
-  "debt_b": null,
-  "pre_revenue": true,
-  "peak_cycle": false,
-  "customer_growth_pct": null,
-  "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": null,
-  "backlog_growth_pct": null,
-  "guidance": "none",
-  "contracts_90d": [
-   {
-    "what": "Doosan Enerbility agreement to manufacture NuScale Power Modules",
-    "value_b": null,
-    "date": "2026-10-29",
-    "source": "Earnings Whispers/Finviz",
-    "url": "https://finviz.com/news/411025/nuscales-third-quarter-report-hinges-on-tva-clarity-as-shares-sink-near-lows"
-   }
-  ],
-  "investments": "Opex-heavy (Q3 op loss $64.8M); 9M26 operating cash burn ~$401M; capex minimal; cash and investments ~$1.86B.",
-  "news_90d": [
-   {
-    "what": "Barclays cut rating, citing commercial execution risk",
-    "tone": "bad",
-    "date": "2026-10-20",
-    "source": "Earnings Whispers/Finviz",
-    "url": "https://finviz.com/news/411025/nuscales-third-quarter-report-hinges-on-tva-clarity-as-shares-sink-near-lows"
-   },
-   {
-    "what": "TVA/ENTRA1 PPA still unsigned at Q3 report; shares near 52-week lows",
-    "tone": "bad",
-    "date": "2026-11-05",
-    "source": "Earnings Whispers/Finviz",
-    "url": "https://finviz.com/news/411025/nuscales-third-quarter-report-hinges-on-tva-clarity-as-shares-sink-near-lows"
-   }
-  ],
-  "industries_served": [
-   "utilities",
-   "data centers",
-   "industrial"
-  ],
-  "bottleneck_note": "Only NRC-certified US SMR design (first-mover licensing edge) but no firm orders; competitors GE-Hitachi BWRX-300, Westinghouse AP300, Holtec, X-energy.",
-  "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001822966/000182296626000089/pressreleasenuscale2026q.htm",
-   "https://finviz.com/news/411025/nuscales-third-quarter-report-hinges-on-tva-clarity-as-shares-sink-near-lows"
-  ],
-  "rev_size_est_b": 0.03
- },
- {
-  "ticker": "NNE",
-  "period": "Fiscal Q3 2026 (Jun-26); FY ends Sep",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": null,
-  "organic_share": null,
-  "gross_margin_pct": null,
-  "gross_margin_prior_pct": null,
-  "op_margin_pct": null,
-  "op_margin_prior_pct": null,
-  "fcf_ttm_b": null,
-  "cash_b": 0.58,
-  "debt_b": null,
-  "pre_revenue": true,
-  "peak_cycle": false,
-  "customer_growth_pct": null,
-  "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": null,
-  "backlog_growth_pct": null,
-  "guidance": "none",
-  "contracts_90d": [],
-  "investments": "~$580M cash after $378.5M private placement (Oct 2025) and ATM; KRONOS MMR at Univ. of Illinois (construction targeted 2H27); acquired STS (~$7M revenue in 2025).",
-  "news_90d": [],
-  "industries_served": [
-   "data centers",
-   "military",
-   "remote/industrial sites",
-   "universities"
-  ],
-  "bottleneck_note": "Pre-commercial microreactor developer with no moat yet; NRC construction permit under review (SER expected Q3 2027); competitors Oklo, Westinghouse eVinci, BWXT BANR, Radiant.",
-  "sources": [
-   "https://ir.nanonuclearenergy.com/news-releases/news-release-details/nano-nuclear-reports-q3-fy-2026-financial-results-and-provides"
-  ]
- },
- {
   "ticker": "STDN",
-  "period": "Q2 2026 (Jun-26); Q3 not found",
+  "period": "Q3 2026 (Sep-26)",
   "rev_ttm_b": null,
   "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 756.4,
+  "rev_growth_q_pct": 566.7,
   "organic_share": 1.0,
-  "gross_margin_pct": 67.2,
-  "gross_margin_prior_pct": -113.9,
-  "op_margin_pct": -90.7,
-  "op_margin_prior_pct": null,
+  "gross_margin_pct": 30.0,
+  "gross_margin_prior_pct": -169.0,
+  "op_margin_pct": -251.7,
+  "op_margin_prior_pct": -355.6,
+  "rev_growth_hist_pct": null,
+  "op_margin_hist_pct": null,
   "fcf_ttm_b": null,
-  "cash_b": 0.102,
-  "debt_b": null,
+  "cash_b": 0.223,
+  "debt_b": 0.0,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -496,28 +380,49 @@
   "guidance": "none",
   "contracts_90d": [
    {
-    "what": "Multi-year HALEU TRISO fuel supply agreement with Antares (1 MTU firm plus option up to 7 MTU)",
-    "value_b": null,
-    "date": "2026-08",
-    "source": "STDN Q2 release",
-    "url": "https://www.sec.gov/Archives/edgar/data/0002086716/000162828026059143/q2_2026xearningsxpr.htm"
-   }
-  ],
-  "investments": "6M26 capex $17.4M; building SN-TN and SN-ID TRISO lines (target Q4 2026) and Framatome JV in Richland (production 2027); IPO July 2026 raised ~$137.7M net.",
-  "news_90d": [
-   {
-    "what": "Q2 revenue $4.7M vs $0.6M; backlog rose to $577M after Antares deal (mostly options/unfunded)",
-    "tone": "good",
-    "date": "2026-08-26",
-    "source": "STDN Q2 release",
-    "url": "https://www.sec.gov/Archives/edgar/data/0002086716/000162828026059143/q2_2026xearningsxpr.htm"
+    "what": "ARPA-E selection (~$7.0M) to develop TRISO fuel from recycled transuranic material",
+    "value_b": 0.007,
+    "date": "2026-11-02",
+    "source": "STDN Q3 release",
+    "url": "https://finviz.com/news/421417/standard-nuclear-reports-third-quarter-and-year-to-date-2026-results"
    },
    {
-    "what": "IPO cut to ~$150M from $356M planned, priced at $15 on July 17, 2026",
-    "tone": "bad",
-    "date": "2026-07-17",
-    "source": "IPO Scoop",
-    "url": "https://www.iposcoop.com/38870-2/"
+    "what": "Radiant definitive fuel supply agreement; first full Kaleidos core delivered in Q3",
+    "value_b": null,
+    "date": "2026-08-20",
+    "source": "STDN Q3 release",
+    "url": "https://finviz.com/news/421417/standard-nuclear-reports-third-quarter-and-year-to-date-2026-results"
+   },
+   {
+    "what": "Antares HALEU TRISO supply (1 MTU firm plus options up to 7 MTU)",
+    "value_b": null,
+    "date": "2026-08-27",
+    "source": "STDN Q3 release",
+    "url": "https://finviz.com/news/421417/standard-nuclear-reports-third-quarter-and-year-to-date-2026-results"
+   }
+  ],
+  "investments": "Building SN-TN and SN-ID TRISO lines (1 MTU/yr each initially, scalable to 2.5) with construction substantially complete; Framatome Richland JV production 2027; bought Oak Ridge building for $5.5M; IPO July 2026 raised ~$137M net; R&D $1.4M in Q3 (~23% of revenue).",
+  "news_90d": [
+   {
+    "what": "Q3 revenue $6.0M vs $0.9M; op loss widened to $15.1M (IPO/stock comp); backlog $577M (mostly options); DOE authorization to operate SN-TN/SN-ID targeted by Feb 2027, later than earlier Q4 2026 plan",
+    "tone": "neutral",
+    "date": "2026-11-12",
+    "source": "STDN Q3 release",
+    "url": "https://finviz.com/news/421417/standard-nuclear-reports-third-quarter-and-year-to-date-2026-results"
+   },
+   {
+    "what": "Submitted final Documented Safety Analyses to DOE for Tennessee and Idaho fuel plants; stock jumped",
+    "tone": "good",
+    "date": "2026-11-23",
+    "source": "Finviz/company release",
+    "url": "https://finviz.com/news/435086/standard-nuclear-fuels-radiants-kaleidos-microreactor-to-criticality"
+   },
+   {
+    "what": "Its TRISO fuel powered Radiant's Kaleidos microreactor to first criticality at INL DOME",
+    "tone": "good",
+    "date": "2026-12-17",
+    "source": "Finviz/company release",
+    "url": "https://finviz.com/news/435086/standard-nuclear-fuels-radiants-kaleidos-microreactor-to-criticality"
    }
   ],
   "industries_served": [
@@ -527,62 +432,106 @@
   ],
   "bottleneck_note": "One of few licensed TRISO fuel fabricators; competitors BWXT, X-energy TRISO-X, Kairos in-house; depends on reactor developers reaching market.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0002086716/000162828026059143/q2_2026xearningsxpr.htm",
-   "https://www.iposcoop.com/38870-2/"
+   "https://finviz.com/news/421417/standard-nuclear-reports-third-quarter-and-year-to-date-2026-results",
+   "https://finviz.com/news/435086/standard-nuclear-fuels-radiants-kaleidos-microreactor-to-criticality",
+   "https://statisticsoftheworld.com/companies/0002086716"
   ],
   "rev_size_est_b": 0.03
  },
  {
-  "ticker": "FRVO",
-  "period": "Q2 2026 (Jun-26); Q3 released 11/9 not retrieved",
-  "rev_ttm_b": null,
+  "ticker": "TLN",
+  "period": "Q3 2026 (Sep-26); TTM to Sep-26",
+  "rev_ttm_b": 3.952,
   "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": null,
-  "organic_share": 1.0,
-  "gross_margin_pct": null,
-  "gross_margin_prior_pct": null,
-  "op_margin_pct": null,
-  "op_margin_prior_pct": null,
-  "fcf_ttm_b": null,
-  "cash_b": 2.106,
-  "debt_b": null,
-  "pre_revenue": true,
+  "rev_growth_q_pct": 63.4,
+  "organic_share": null,
+  "gross_margin_pct": 50.3,
+  "gross_margin_prior_pct": 64.0,
+  "op_margin_pct": 19.2,
+  "op_margin_prior_pct": 32.4,
+  "rev_growth_hist_pct": [
+   22.0,
+   -15.0,
+   1.1
+  ],
+  "op_margin_hist_pct": [
+   -3.5,
+   10.7,
+   19.2
+  ],
+  "fcf_ttm_b": 0.281,
+  "cash_b": 0.335,
+  "debt_b": 9.569,
+  "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
   "rev_per_customer_growth_pct": null,
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 7.2,
+  "backlog_b": null,
   "backlog_growth_pct": null,
-  "guidance": null,
-  "contracts_90d": [],
-  "investments": "Cape Station build: Q2 capex $226.5M, 2H26 capex guide $850-900M; Phase II 400 MW by 2028 at ~$5,500/kW; 2030 target raised to 1.1 GW; ~$2.2B IPO May 2026.",
-  "news_90d": [
+  "guidance": "maintained",
+  "contracts_90d": [
    {
-    "what": "Stock down ~68% from peak ahead of Q3; first Cape Station power expected Q4 2026 pending grid sync",
-    "tone": "bad",
-    "date": "2026-11-02",
-    "source": "Earnings Whispers/Finviz",
-    "url": "https://finviz.com/news/413414/fervos-cape-first-power-timeline-faces-its-real-test-after-a-68-slide"
+    "what": "Cleared 7,827 MW in PJM 2029/30 capacity auction at $337.83/MW-day (~$965M expected capacity revenue)",
+    "value_b": 0.965,
+    "date": "2026-12-22",
+    "source": "Talen release (GlobeNewswire)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3426527/0/en/talen-energy-reports-pjm-auction-results-for-the-2029-2030-planning-year.html"
    },
    {
-    "what": "2027 revenue outlook $60-80M widened due to third-party transmission curtailment risk",
-    "tone": "bad",
-    "date": "2026-08-12",
-    "source": "Fervo Q2 release",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001853868/000162828026055942/exhibit991earningsrelease8.htm"
+    "what": "7-yr 750 MW Guernsey capacity sale (~$100M/yr, DY2029/30-2035/36) plus Waterford and remaining Guernsey capacity sales to an investment-grade PJM counterparty",
+    "value_b": 0.7,
+    "date": "2026-11-09",
+    "source": "Talen 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000088/tln-20261109.htm"
+   },
+   {
+    "what": "Sold ~$1.5B of future PJM capacity cash flows for ~$1.3B net proceeds",
+    "value_b": 1.3,
+    "date": "2026-10-01",
+    "source": "Talen Q3 release",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm"
+   }
+  ],
+  "investments": "Cornerstone acquisition (~$2.57B net cash in 9M26); 9M26 PP&E capex $348M plus nuclear fuel $101M; buyback upsized to $3.0B through 2028 incl. $1.5B ASR; 2027 adjusted EBITDA guide $2.5-2.85B. Company Adjusted FCF ($995M 9M26) far exceeds GAAP OCF less capex ($41M).",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +63% (acquisitions) but GAAP op income fell to $255M from $263M and EPS $2.88 vs $4.25; 2026 guidance reaffirmed, 2027 guidance introduced",
+    "tone": "neutral",
+    "date": "2026-11-03",
+    "source": "Talen 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm"
+   },
+   {
+    "what": "Long-term capacity sales for Guernsey and Waterford gas plants add multi-year revenue visibility",
+    "tone": "good",
+    "date": "2026-11-09",
+    "source": "Talen 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000088/tln-20261109.htm"
+   },
+   {
+    "what": "PJM 2029/30 auction cleared 7,827 MW (~$965M); stock rose ~7% on the week; BofA and Barclays raised targets",
+    "tone": "good",
+    "date": "2026-12-22",
+    "source": "Talen release / Longbridge",
+    "url": "https://longbridge.com/en/news/309780720"
    }
   ],
   "industries_served": [
-   "utilities",
-   "data centers (behind-the-meter)",
-   "clean firm power"
+   "wholesale power (PJM)",
+   "hyperscale data centers (Amazon at Susquehanna)",
+   "capacity markets"
   ],
-  "bottleneck_note": "Leading enhanced-geothermal developer with drilling know-how lead; competitors Sage Geosystems, Quaise, conventional geothermal (Ormat), plus other firm clean power.",
+  "bottleneck_note": "Owns Susquehanna (~2.2 GW nuclear) with a long-term Amazon supply deal plus a growing PJM gas fleet; licensed nuclear sites are hard to replicate; competes with CEG, VST, NRG and utilities.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001853868/000162828026055942/exhibit991earningsrelease8.htm",
-   "https://finviz.com/news/413414/fervos-cape-first-power-timeline-faces-its-real-test-after-a-68-slide"
+   "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000084/a20261103q32026earningsrel.htm",
+   "https://finviz.com/news/324221/talen-energy-reports-fourth-quarter-and-full-year-2025-results",
+   "https://stockanalysis.com/stocks/tln/financials/",
+   "https://stockanalysis.com/stocks/tln/financials/income-statement/",
+   "https://www.sec.gov/Archives/edgar/data/0001622536/000162253626000088/tln-20261109.htm",
+   "https://www.globenewswire.com/news-release/2026/12/22/3426527/0/en/talen-energy-reports-pjm-auction-results-for-the-2029-2030-planning-year.html"
   ]
  }
 ]

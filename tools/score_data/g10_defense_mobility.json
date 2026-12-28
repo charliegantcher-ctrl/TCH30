@@ -1,18 +1,18 @@
 [
  {
   "ticker": "LUNR",
-  "period": "Q2 2026 (Jun-26); TTM to Jun-26 (Q3 not yet reported)",
-  "rev_ttm_b": 0.49,
+  "period": "Q3 2026 (Sep-26); TTM to Sep-26",
+  "rev_ttm_b": 0.707,
   "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 309.8,
+  "rev_growth_q_pct": 413.7,
   "organic_share": null,
-  "gross_margin_pct": 17.4,
-  "gross_margin_prior_pct": -23.5,
-  "op_margin_pct": -22.9,
-  "op_margin_prior_pct": -56.9,
-  "fcf_ttm_b": -0.188,
-  "cash_b": 0.367,
-  "debt_b": 0.336,
+  "gross_margin_pct": 25.7,
+  "gross_margin_prior_pct": 10.8,
+  "op_margin_pct": -12.7,
+  "op_margin_prior_pct": -29.4,
+  "fcf_ttm_b": -0.135,
+  "cash_b": 0.464,
+  "debt_b": 0.337,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -20,18 +20,47 @@
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 1.76,
+  "backlog_b": 1.867,
   "backlog_growth_pct": null,
-  "guidance": "maintained",
-  "contracts_90d": [],
-  "investments": "Bought Lanteris (Jan 2026) for about $447M cash net plus $404M stock; R&D small at about 3-4% of revenue; H1 capex $34M.",
-  "news_90d": [
+  "guidance": "cut",
+  "contracts_90d": [
    {
-    "what": "Backlog reached $1.76B, but $613M of it came with Lanteris; cash fell to $367M from $583M at year-end",
-    "tone": "neutral",
+    "what": "Selected for NASA CLPS 2 multi-award lunar delivery IDIQ ($10B shared ceiling, up to $15B with option)",
+    "value_b": null,
+    "date": "2026-11-09",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/419019/intuitive-machines-selected-for-nasas-next-generation-lunar-delivery-contract-to-support-moon-base"
+   },
+   {
+    "what": "Space Development Agency Tranche 3 tracking-layer award",
+    "value_b": null,
     "date": null,
     "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026056476/lunr-20260630xexx991.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026073106/lunr-20260930xexx991.htm"
+   },
+   {
+    "what": "NASA JPL FALCON-RADAR contract",
+    "value_b": null,
+    "date": null,
+    "source": "Company 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026073106/lunr-20260930xexx991.htm"
+   }
+  ],
+  "investments": "9M capex $67M; R&D $7.5M in Q3 (about 3% of revenue); closed Goonhilly/COMSAT acquisition Aug 2026 after Lanteris (Jan 2026); $645M of backlog came via acquisitions.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue $269M (+414% YoY, mostly Lanteris), positive FCF $33M and adj. EBITDA; FY26 revenue guide narrowed to $920-950M from $900M-1B",
+    "tone": "good",
+    "date": "2026-11-12",
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/lunr-ceo-highlights-record-q3-revenue-hits-269-m-backlog-reaches-1-9-b/cNGz6b2R9aA"
+   },
+   {
+    "what": "Named a NASA CLPS 2 lunar delivery vendor",
+    "tone": "good",
+    "date": "2026-11-09",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/419019/intuitive-machines-selected-for-nasas-next-generation-lunar-delivery-contract-to-support-moon-base"
    }
   ],
   "industries_served": [
@@ -42,9 +71,21 @@
   ],
   "bottleneck_note": "One of a few NASA CLPS lunar lander/data-relay providers; replaceable by Firefly, Astrobotic, Blue Origin, SpaceX; Lanteris adds satellite-bus scale vs Maxar/Airbus/Lockheed.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026056476/lunr-20260630xexx991.htm",
-   "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026056821/lunr-20260630.htm",
-   "https://www.sec.gov/Archives/edgar/data/1844452/000162828026019633/lunr-20251231xexx991earnin.htm"
+   "https://www.sec.gov/Archives/edgar/data/0001844452/000162828026073106/lunr-20260930xexx991.htm",
+   "https://stocktwits.com/news-articles/markets/equity/lunr-ceo-highlights-record-q3-revenue-hits-269-m-backlog-reaches-1-9-b/cNGz6b2R9aA",
+   "https://finviz.com/news/419019/intuitive-machines-selected-for-nasas-next-generation-lunar-delivery-contract-to-support-moon-base",
+   "https://stockanalysis.com/stocks/lunr/financials/",
+   "https://seekingalpha.com/news/4632635-intuitive-machines-reaffirms-900m-1b-2026-revenue-outlook-while-outlining-2028-full-lunar"
+  ],
+  "rev_growth_hist_pct": [
+   -7.9,
+   186.6,
+   -7.4
+  ],
+  "op_margin_hist_pct": [
+   -41.5,
+   -23.0,
+   -75.6
   ]
  },
  {
@@ -73,25 +114,25 @@
   "guidance": "maintained",
   "contracts_90d": [
    {
-    "what": "DARPA contract for more testing of scaled SabreSat VLEO spacecraft",
+    "what": "NASA selection to demonstrate solar power generation for Moon Base",
+    "value_b": 0.04,
+    "date": null,
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/redwire-wins-fourth-contract-this-month-rdw-signs-new-15-m-satellite-panel-order/cNbiBxxR90I?.tsrc=rss"
+   },
+   {
+    "what": "DARPA contract for more VLEO SabreSat spacecraft testing",
     "value_b": 0.02,
     "date": null,
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001819810/000181981026000139/exhibit991redwire09302026e.htm"
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/redwire-wins-fourth-contract-this-month-rdw-signs-new-15-m-satellite-panel-order/cNbiBxxR90I?.tsrc=rss"
    },
    {
-    "what": "Axiom Space follow-on for two ROSA solar array wings",
-    "value_b": null,
-    "date": null,
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001819810/000181981026000139/exhibit991redwire09302026e.htm"
-   },
-   {
-    "what": "Stalker drone follow-on orders incl. US National Guard",
-    "value_b": null,
-    "date": null,
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001819810/000181981026000139/exhibit991redwire09302026e.htm"
+    "what": "ELSA solar array wings for AscendArc GEO comms satellite",
+    "value_b": 0.015,
+    "date": "2026-11-19",
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/redwire-wins-fourth-contract-this-month-rdw-signs-new-15-m-satellite-panel-order/cNbiBxxR90I?.tsrc=rss"
    }
   ],
   "investments": "R&D $14.4M in Q3 (13% of revenue, up 87% YoY); cash rose to $489M from $95M at Dec-25 after capital raising.",
@@ -102,6 +143,20 @@
     "date": null,
     "source": "Company 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001819810/000181981026000139/exhibit991redwire09302026e.htm"
+   },
+   {
+    "what": "Four new contracts in November (NASA $40M, DARPA $20M, AscendArc ~$15M, Army Stalker)",
+    "tone": "good",
+    "date": "2026-11-19",
+    "source": "Stocktwits",
+    "url": "https://stocktwits.com/news-articles/markets/equity/redwire-wins-fourth-contract-this-month-rdw-signs-new-15-m-satellite-panel-order/cNbiBxxR90I?.tsrc=rss"
+   },
+   {
+    "what": "Marine Corps Stalker UAS follow-on orders; >$56M USMC orders YTD",
+    "tone": "good",
+    "date": "2026-12-03",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/429593/redwire-awarded-follow-on-orders-to-modernize-and-sustain-stalker-uas-capability-across-existing-marine-corps-fleet"
    }
   ],
   "industries_served": [
@@ -113,7 +168,20 @@
   "bottleneck_note": "Niche supplier of roll-out solar arrays and space components plus Stalker/Penguin drones; moderate switching costs; competes with Northrop, Maxar, AeroVironment, Teledyne FLIR.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001819810/000181981026000139/exhibit991redwire09302026e.htm",
-   "https://www.businesswire.com/news/home/20260225862857/en/Redwire-Corporation-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-Achieves-Top-End-of-2025-Revenue-Guidance-Range-with-Record-Contracted-Backlog"
+   "https://www.businesswire.com/news/home/20260225862857/en/Redwire-Corporation-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-Achieves-Top-End-of-2025-Revenue-Guidance-Range-with-Record-Contracted-Backlog",
+   "https://stocktwits.com/news-articles/markets/equity/redwire-wins-fourth-contract-this-month-rdw-signs-new-15-m-satellite-panel-order/cNbiBxxR90I?.tsrc=rss",
+   "https://finviz.com/news/429593/redwire-awarded-follow-on-orders-to-modernize-and-sustain-stalker-uas-capability-across-existing-marine-corps-fleet",
+   "https://stockanalysis.com/stocks/rdw/financials/"
+  ],
+  "rev_growth_hist_pct": [
+   10.3,
+   24.7,
+   51.9
+  ],
+  "op_margin_hist_pct": [
+   -47.7,
+   -10.9,
+   -6.4
   ]
  },
  {
@@ -142,6 +210,20 @@
   "guidance": "raised",
   "contracts_90d": [
    {
+    "what": "About $200M additional funding for hypersonic and national-security programs",
+    "value_b": 0.2,
+    "date": "2026-12-14",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/433089/kratos-receives-approximately-200-million-in-funding-for-hypersonic-system-related-programs"
+   },
+   {
+    "what": "Single-award production contract for air defense system hardware",
+    "value_b": 0.07,
+    "date": "2026-12-10",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/432222/kratos-receives-approximate-70-million-air-defense-system-single-award-production-contract"
+   },
+   {
     "what": "More contract funding on MACH-TB hypersonic test program plus space awards",
     "value_b": null,
     "date": null,
@@ -152,11 +234,18 @@
   "investments": "Heavy capacity buildout: FY26 capex guide $100-110M; R&D $15M in Q3 (3% of revenue); no term debt after equity raises.",
   "news_90d": [
    {
-    "what": "Q3 bookings $1.04B (book-to-bill 2.2), backlog $2.65B; FY26 guidance raised",
+    "what": "Q3 revenue +36% (23% organic), bookings $1.04B, backlog $2.65B; FY26 revenue guide tightened to $1.78-1.81B",
     "tone": "good",
-    "date": null,
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001069258/000106925826000085/ktos202609278kexhibit991.htm"
+    "date": "2026-11-05",
+    "source": "GlobeNewswire (Morningstar)",
+    "url": "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results"
+   },
+   {
+    "what": "Receives ~$200M hypersonic/national-security funding",
+    "tone": "good",
+    "date": "2026-12-14",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/433089/kratos-receives-approximately-200-million-in-funding-for-hypersonic-system-related-programs"
    }
   ],
   "industries_served": [
@@ -169,23 +258,37 @@
   "bottleneck_note": "Leading low-cost attritable jet drone (Valkyrie) and target-drone supplier, key hypersonic test provider; competes with Anduril, General Atomics, Boeing, Northrop.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001069258/000106925826000085/ktos202609278kexhibit991.htm",
-   "https://ir.kratosdefense.com/node/32181"
+   "https://ir.kratosdefense.com/node/32181",
+   "https://www.morningstar.com/news/globe-newswire/9871607/kratos-reports-third-quarter-2026-financial-results",
+   "https://finviz.com/news/433089/kratos-receives-approximately-200-million-in-funding-for-hypersonic-system-related-programs",
+   "https://finviz.com/news/432222/kratos-receives-approximate-70-million-air-defense-system-single-award-production-contract",
+   "https://stockanalysis.com/stocks/ktos/financials/"
+  ],
+  "rev_growth_hist_pct": [
+   18.5,
+   9.6,
+   15.5
+  ],
+  "op_margin_hist_pct": [
+   2.1,
+   2.6,
+   3.0
   ]
  },
  {
   "ticker": "AVAV",
-  "period": "Q1 FY27 (Aug-26); TTM to Aug-26",
-  "rev_ttm_b": 2.003,
+  "period": "Q2 FY27 (Oct-26); TTM to Oct-26",
+  "rev_ttm_b": 2.08,
   "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 5.7,
+  "rev_growth_q_pct": 16.3,
   "organic_share": 1.0,
-  "gross_margin_pct": 25.9,
-  "gross_margin_prior_pct": 20.9,
-  "op_margin_pct": -2.3,
-  "op_margin_prior_pct": -15.2,
-  "fcf_ttm_b": -0.025,
-  "cash_b": 0.58,
-  "debt_b": 0.73,
+  "gross_margin_pct": 27.4,
+  "gross_margin_prior_pct": 22.0,
+  "op_margin_pct": 1.3,
+  "op_margin_prior_pct": -6.4,
+  "fcf_ttm_b": null,
+  "cash_b": 0.499,
+  "debt_b": 0.734,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
@@ -193,18 +296,40 @@
   "nrr_pct": null,
   "top_customer_pct": null,
   "top3_customers_pct": null,
-  "backlog_b": 1.5,
-  "backlog_growth_pct": 37.0,
-  "guidance": "maintained",
-  "contracts_90d": [],
-  "investments": "Q1 capex $44M (expanding Switchblade/munitions capacity); R&D $24M (5% of revenue); BlueHalo acquisition (closed May 2025) added space/cyber/counter-UAS.",
+  "backlog_b": 2.0,
+  "backlog_growth_pct": 80.0,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "LOCUST X3 directed-energy systems direct commercial sale to Middle East customer",
+    "value_b": 0.405,
+    "date": null,
+    "source": "GovConWire",
+    "url": "https://www.govconwire.com/articles/aerovironment-q2-fiscal-2027-record-revenue-raised-guidance-macquarie"
+   },
+   {
+    "what": "Autonomous systems IDIQ ($940M ceiling, $315M initial funded task order)",
+    "value_b": 0.94,
+    "date": null,
+    "source": "GovConWire",
+    "url": "https://www.govconwire.com/articles/aerovironment-q2-fiscal-2027-record-revenue-raised-guidance-macquarie"
+   },
+   {
+    "what": "Sole-source Air Force LOBO IDIQ",
+    "value_b": 0.1,
+    "date": null,
+    "source": "GovConWire",
+    "url": "https://www.govconwire.com/articles/aerovironment-q2-fiscal-2027-record-revenue-raised-guidance-macquarie"
+   }
+  ],
+  "investments": "6M FY27 capex $122M (munitions/counter-UAS capacity); R&D $31M in Q2 (6% of revenue); BlueHalo (May 2025) now fully in base.",
   "news_90d": [
    {
-    "what": "Q1 FY27 revenue +6% with drone/munitions (AxS) +21% but space/cyber segment -21%; record $1.5B funded backlog",
-    "tone": "neutral",
-    "date": "2026-09-10",
-    "source": "BusinessWire (company)",
-    "url": "https://www.businesswire.com/news/home/20260910537472/en/AeroVironment-Announces-Fiscal-2027-First-Quarter-Results"
+    "what": "Q2 FY27 revenue +16% to $550M, GAAP op. profit, bookings $1.2B (book-to-bill 2.2), funded backlog $2.0B (+80%); FY27 guidance raised to $2.175-2.275B",
+    "tone": "good",
+    "date": "2026-12-08",
+    "source": "Company 8-K / GovConWire",
+    "url": "https://www.govconwire.com/articles/aerovironment-q2-fiscal-2027-record-revenue-raised-guidance-macquarie"
    }
   ],
   "industries_served": [
@@ -216,51 +341,83 @@
   ],
   "bottleneck_note": "Incumbent US supplier of small UAS (Puma/Raven) and Switchblade loitering munitions; switching costs via program-of-record; competes with Anduril, Kratos, Teledyne FLIR, Red Cat.",
   "sources": [
-   "https://www.businesswire.com/news/home/20260910537472/en/AeroVironment-Announces-Fiscal-2027-First-Quarter-Results",
-   "https://www.sec.gov/Archives/edgar/data/0001368622/000110465926078824/avav-20260629xex99d1.htm"
+   "https://www.sec.gov/Archives/edgar/data/0001368622/000110465926135575/avav-ex99d1.htm",
+   "https://www.govconwire.com/articles/aerovironment-q2-fiscal-2027-record-revenue-raised-guidance-macquarie",
+   "https://stockanalysis.com/stocks/avav/financials/"
+  ],
+  "rev_growth_hist_pct": [
+   140.9,
+   14.5,
+   32.6
+  ],
+  "op_margin_hist_pct": [
+   -3.6,
+   7.8,
+   10.3
   ]
  },
  {
   "ticker": "SYM",
-  "period": "Q3 FY26 (Jun-26); TTM to Jun-26 (Q4 FY26 not yet reported)",
-  "rev_ttm_b": 2.645,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": 21.7,
-  "organic_share": null,
-  "gross_margin_pct": 22.3,
-  "gross_margin_prior_pct": 18.9,
-  "op_margin_pct": 4.6,
-  "op_margin_prior_pct": -4.4,
-  "fcf_ttm_b": null,
-  "cash_b": 1.746,
+  "period": "Q4 FY26 (Sep-26); TTM = FY26",
+  "rev_ttm_b": 2.805,
+  "rev_growth_ttm_pct": 24.8,
+  "rev_growth_q_pct": 25.7,
+  "organic_share": 1.0,
+  "gross_margin_pct": 22.6,
+  "gross_margin_prior_pct": 20.9,
+  "op_margin_pct": 7.0,
+  "op_margin_prior_pct": -1.9,
+  "fcf_ttm_b": 0.596,
+  "cash_b": 2.025,
   "debt_b": 0.0,
   "pre_revenue": false,
   "peak_cycle": false,
   "customer_growth_pct": null,
   "rev_per_customer_growth_pct": null,
   "nrr_pct": null,
-  "top_customer_pct": null,
+  "top_customer_pct": 86.7,
   "top3_customers_pct": null,
-  "backlog_b": 22.5,
-  "backlog_growth_pct": null,
+  "backlog_b": 22.3,
+  "backlog_growth_pct": -0.9,
   "guidance": "none",
   "contracts_90d": [
    {
-    "what": "Southern Glazer's Wine & Spirits signs for a second facility",
+    "what": "Expanded Walmart agreement plus Enterprise Master Automation Agreement",
     "value_b": null,
-    "date": "2026-08-06",
-    "source": "MarketBeat",
-    "url": "https://www.marketbeat.com/instant-alerts/symbotic-q3-earnings-call-highlights-2026-08-06/"
+    "date": "2026-11-23",
+    "source": "Company 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm"
+   },
+   {
+    "what": "Commercial agreement with Nueva Wal Mart de Mexico",
+    "value_b": null,
+    "date": "2026-11-23",
+    "source": "Company 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm"
    }
   ],
-  "investments": "R&D $43.8M in Q3 (6% of revenue); bought Walmart's Advanced Systems & Robotics unit; Exol (ex-GreenBox) JV for warehouse-as-a-service; SoftBank is a major holder.",
+  "investments": "FY26 R&D $176M (6% of revenue, down 15%); capex $84M; Exol JV (35% owned) carries $11.5B of backlog and possible capital calls; SoftBank a major holder.",
   "news_90d": [
    {
-    "what": "Backlog $22.5B, slightly down QoQ; company expects positive FCF in fiscal Q4",
+    "what": "FY26 revenue +25% to $2.8B, first GAAP-profitable year; Q4 op. margin 7%; FCF $596M; Q1 FY27 guide $805-825M",
+    "tone": "good",
+    "date": "2026-11-23",
+    "source": "Company 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm"
+   },
+   {
+    "what": "Backlog flat at $22.3B; Walmart 87% of FY26 revenue",
     "tone": "neutral",
-    "date": "2026-08-06",
-    "source": "MarketBeat",
-    "url": "https://www.marketbeat.com/instant-alerts/symbotic-q3-earnings-call-highlights-2026-08-06/"
+    "date": "2026-11-23",
+    "source": "sec-api.io (10-K analysis)",
+    "url": "https://sec-api.io/insights/symbotic-sym-q4-fy2026-earnings-revenue-778m-net-income-55m-backlog-22-3bn-sec-filing-analysis"
+   },
+   {
+    "what": "CTO change: Teddy Ort replaces James Kuffner; shares down ~39% YTD in early Dec",
+    "tone": "bad",
+    "date": "2026-12-03",
+    "source": "Kalkine",
+    "url": "https://kalkine.com.au/news/technology/does-a-chief-technology-officer-change-explain-symbotic-nasdaqsym-shares-falling-660-today"
    }
   ],
   "industries_served": [
@@ -271,55 +428,20 @@
   ],
   "bottleneck_note": "Scale leader in end-to-end AI case-handling warehouse automation with deep Walmart integration; heavy Walmart concentration; competes with Ocado, AutoStore, Dematic, Knapp.",
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000042/q3268-k_ex991.htm",
-   "https://www.itiger.com/news/2586477909",
-   "https://www.marketbeat.com/instant-alerts/symbotic-q3-earnings-call-highlights-2026-08-06/"
-  ]
- },
- {
-  "ticker": "SERV",
-  "period": "Q3 2026 (Sep-26); TTM to Sep-26",
-  "rev_ttm_b": 0.0099,
-  "rev_growth_ttm_pct": 411.0,
-  "rev_growth_q_pct": 312.7,
-  "organic_share": null,
-  "gross_margin_pct": -266.5,
-  "gross_margin_prior_pct": -637.4,
-  "op_margin_pct": -2158.3,
-  "op_margin_prior_pct": -5067.8,
-  "fcf_ttm_b": null,
-  "cash_b": 0.198,
-  "debt_b": 0.0,
-  "pre_revenue": false,
-  "peak_cycle": false,
-  "customer_growth_pct": null,
-  "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": null,
-  "backlog_growth_pct": null,
-  "guidance": "raised",
-  "contracts_90d": [],
-  "investments": "R&D $22.6M in Q3 (about 8x revenue); bought Diligent Robotics (hospital robots) in 2026 for about $21M net cash; non-GAAP opex guide cut to $150M.",
-  "news_90d": [
-   {
-    "what": "FY26 revenue guide raised to $12M; daily active robots 917 vs 312; gross loss widened",
-    "tone": "neutral",
-    "date": null,
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001832483/000183248326000048/serv-20260930_ex991earning.htm"
-   }
+   "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm",
+   "https://sec-api.io/insights/symbotic-sym-q4-fy2026-earnings-revenue-778m-net-income-55m-backlog-22-3bn-sec-filing-analysis",
+   "https://kalkine.com.au/news/technology/does-a-chief-technology-officer-change-explain-symbotic-nasdaqsym-shares-falling-660-today",
+   "https://stockanalysis.com/stocks/sym/financials/"
   ],
-  "industries_served": [
-   "food delivery",
-   "last-mile logistics",
-   "hospital robotics"
+  "rev_growth_hist_pct": [
+   24.8,
+   25.7,
+   51.9
   ],
-  "bottleneck_note": "Easily replaceable at this stage: small sidewalk-robot fleet reliant on Uber Eats and other platforms; competes with Starship, Coco, Kiwibot and drone delivery.",
-  "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001832483/000183248326000048/serv-20260930_ex991earning.htm",
-   "https://investors.serverobotics.com/news-releases/news-release-details/serve-robotics-announces-fourth-quarter-and-full-year-2025"
+  "op_margin_hist_pct": [
+   3.6,
+   -3.6,
+   -4.6
   ]
  },
  {
@@ -333,7 +455,7 @@
   "gross_margin_prior_pct": 48.0,
   "op_margin_pct": -17.0,
   "op_margin_prior_pct": -22.0,
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": 0.317,
   "cash_b": 1.499,
   "debt_b": 0.0,
   "pre_revenue": false,
@@ -350,26 +472,33 @@
    {
     "what": "Stellantis nominates Mobileye for Cloud-Enhanced ADAS (US from 2027, later Europe)",
     "value_b": null,
-    "date": null,
+    "date": "2026-10-29",
     "source": "Company 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm"
    },
    {
     "what": "Deutsche Bahn picks HOLON Urban shuttle with Mobileye self-driving for German transit",
     "value_b": null,
-    "date": null,
+    "date": "2026-10-29",
     "source": "Company 8-K",
     "url": "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm"
+   },
+   {
+    "what": "Cloud-Enhanced ADAS wins with a Top-5 Asian and a Top-10 Japanese automaker",
+    "value_b": null,
+    "date": "2026-10-29",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/411220/mobileye-releases-third-quarter-2026-results-updates-guidance-and-provides-business-overview"
    }
   ],
   "investments": "R&D $284M in Q3 (58% of revenue); acquired Mentee Robotics (humanoids) for $591M cash; Intel retains majority control.",
   "news_90d": [
    {
-    "what": "Q3 revenue -2% YoY but FY26 revenue guide nudged up to $1.995-2.02B; $3.8B goodwill impairment earlier in 2026",
+    "what": "Q3 revenue -2% YoY but FY26 revenue guide raised ~1% at midpoint to $1.995-2.02B; 9M EyeQ volume +11%",
     "tone": "neutral",
-    "date": null,
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm"
+    "date": "2026-10-29",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/411220/mobileye-releases-third-quarter-2026-results-updates-guidance-and-provides-business-overview"
    }
   ],
   "industries_served": [
@@ -381,84 +510,20 @@
   "bottleneck_note": "Dominant ADAS vision-chip supplier across global OEMs with high validation switching costs; losing share in China and at the high end to Nvidia, Qualcomm, Horizon Robotics and in-house OEM stacks.",
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm",
-   "https://autonews.gasgoo.com/articles/news/mobileye-reports-fiscal-2025-revenue-of-1894-billion-2031586701590245377"
+   "https://autonews.gasgoo.com/articles/news/mobileye-reports-fiscal-2025-revenue-of-1894-billion-2031586701590245377",
+   "https://finviz.com/news/411220/mobileye-releases-third-quarter-2026-results-updates-guidance-and-provides-business-overview",
+   "https://stockanalysis.com/stocks/mbly/financials/"
+  ],
+  "rev_growth_hist_pct": [
+   14.5,
+   -20.4,
+   11.2
+  ],
+  "op_margin_hist_pct": [
+   -23.2,
+   -32.0,
+   -1.6
   ]
- },
- {
-  "ticker": "ACHR",
-  "period": "Q3 2026 (Sep-26)",
-  "rev_ttm_b": null,
-  "rev_growth_ttm_pct": null,
-  "rev_growth_q_pct": null,
-  "organic_share": 0.0,
-  "gross_margin_pct": 2.0,
-  "gross_margin_prior_pct": null,
-  "op_margin_pct": null,
-  "op_margin_prior_pct": null,
-  "fcf_ttm_b": null,
-  "cash_b": 1.354,
-  "debt_b": 0.092,
-  "pre_revenue": true,
-  "peak_cycle": false,
-  "customer_growth_pct": null,
-  "rev_per_customer_growth_pct": null,
-  "nrr_pct": null,
-  "top_customer_pct": null,
-  "top3_customers_pct": null,
-  "backlog_b": null,
-  "backlog_growth_pct": null,
-  "guidance": "none",
-  "contracts_90d": [
-   {
-    "what": "Pending acquisition of Boeing's Wisk, Insitu and SkyGrid; Boeing to become largest holder (Insitu >$200M annual revenue)",
-    "value_b": null,
-    "date": "2026-11-09",
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm"
-   },
-   {
-    "what": "Multi-year Formula 1 alliance for air taxi services at Grand Prix events",
-    "value_b": null,
-    "date": "2026-11-09",
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm"
-   },
-   {
-    "what": "First Omen engines delivered to Anduril; Halo/Thunder hybrid VTOL engine testing began",
-    "value_b": null,
-    "date": "2026-11-09",
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm"
-   }
-  ],
-  "investments": "R&D $198M in Q3; 9M capex $101M; cash down to $1.35B from $1.56B in a quarter; Q4 adj. EBITDA loss guide $185-205M.",
-  "news_90d": [
-   {
-    "what": "FAA special airworthiness certificate for Midnight to start piloted LA ops",
-    "tone": "good",
-    "date": "2026-11-09",
-    "source": "Company 8-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm"
-   },
-   {
-    "what": "Shares fell after Q3 on dilution and cost concerns",
-    "tone": "bad",
-    "date": "2026-11-09",
-    "source": "TipRanks",
-    "url": "https://www.tipranks.com/news/archer-aviation-beats-q3-eps-but-stock-falls-as-investors-focus-on-dilution-and-high-costs"
-   }
-  ],
-  "industries_served": [
-   "urban air mobility",
-   "defense (hybrid VTOL, drones via Insitu)",
-   "aircraft engines"
-  ],
-  "bottleneck_note": "Uncertified; no moat yet beyond FAA progress and Stellantis/Anduril/Boeing ties; competes with Joby, Beta, Eve, Vertical and EHang.",
-  "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001824502/000182450226000087/archerq326earningspressr.htm",
-   "https://www.tipranks.com/news/archer-aviation-beats-q3-eps-but-stock-falls-as-investors-focus-on-dilution-and-high-costs"
-  ],
-  "rev_size_est_b": 0.02
  },
  {
   "ticker": "JOBY",
@@ -471,7 +536,7 @@
   "gross_margin_prior_pct": 55.4,
   "op_margin_pct": -504.8,
   "op_margin_prior_pct": -804.8,
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": -0.743,
   "cash_b": 2.198,
   "debt_b": 0.703,
   "pre_revenue": false,
@@ -508,6 +573,13 @@
     "date": "2026-11-04",
     "source": "Company 8-K",
     "url": "https://ir.jobyaviation.com/sec-filings/all-sec-filings/content/0001819848-26-000531/joby-8kx20261104xexx99_1.htm"
+   },
+   {
+    "what": "First piloted flights between Dubai airport and Dubai Marina vertiports; passenger service awaits final GCAA/FAA approvals",
+    "tone": "good",
+    "date": "2026-12-14",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/433115/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports"
    }
   ],
   "industries_served": [
@@ -519,7 +591,104 @@
   "sources": [
    "https://ir.jobyaviation.com/sec-filings/all-sec-filings/content/0001819848-26-000531/joby-8kx20261104xexx99_1.htm",
    "https://ir.jobyaviation.com/sec-filings/all-sec-filings/content/0001819848-26-000531/0001819848-26-000531.pdf",
-   "https://www.chartmill.com/news/JOBY/Chartmill-42985-Joby-Aviation-NYSEJOBY-Posts-Q4-Earnings-Beat-Amid-Focus-on-2026-Commercial-Launch"
+   "https://www.chartmill.com/news/JOBY/Chartmill-42985-Joby-Aviation-NYSEJOBY-Posts-Q4-Earnings-Beat-Amid-Focus-on-2026-Commercial-Launch",
+   "https://finviz.com/news/433115/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports",
+   "https://stockanalysis.com/stocks/joby/financials/"
+  ],
+  "rev_growth_hist_pct": [
+   39183.1,
+   -86.8,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -1346.9,
+   -438789.7,
+   -45745.5
+  ]
+ },
+ {
+  "ticker": "AXON",
+  "period": "Q3 2026 (Sep-26); TTM to Sep-26",
+  "rev_ttm_b": 3.417,
+  "rev_growth_ttm_pct": 33.6,
+  "rev_growth_q_pct": 27.8,
+  "organic_share": null,
+  "gross_margin_pct": 56.7,
+  "gross_margin_prior_pct": 60.1,
+  "op_margin_pct": 4.6,
+  "op_margin_prior_pct": -0.3,
+  "rev_growth_hist_pct": [
+   33.5,
+   33.4,
+   31.5
+  ],
+  "op_margin_hist_pct": [
+   -2.2,
+   2.8,
+   10.0
+  ],
+  "fcf_ttm_b": 0.08,
+  "cash_b": 1.64,
+  "debt_b": 2.868,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": 126.0,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 10.2,
+  "backlog_growth_pct": null,
+  "guidance": "cut",
+  "contracts_90d": [
+   {
+    "what": "$1.2B additional Skydio investment (~20% more of Skydio) plus exclusive US/Canada public-safety distribution of Skydio drones",
+    "value_b": 1.2,
+    "date": "2026-11-05",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/417564/axon-invests-12-billion-in-skydio-to-build-the-future-of-drone-as-first-responder"
+   }
+  ],
+  "investments": "R&D $192M in Q3 (21% of revenue); FY26 capex guide $130-150M; $552M cash spent on acquisitions in 9M26; raised $1.15B convertible notes; Skydio stake rising toward ~37%.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +28% missed estimates; FY26 growth guide cut to ~30% from 32-34% (federal Dedrone delays) and FCF guide to $350-400M from ~$450M",
+    "tone": "bad",
+    "date": "2026-11-05",
+    "source": "Finviz / Earnings Whispers",
+    "url": "https://finviz.com/news/418182/axon-misses-and-trims-2026-outlook-as-dedrone-slippage-and-margin-pressure-overshadow-a-43-software-acceleration"
+   },
+   {
+    "what": "Software & services revenue +43%, ARR $1.75B (+40%), NRR 126%, future contracted bookings $15.8B",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "Finviz / Earnings Whispers",
+    "url": "https://finviz.com/news/418182/axon-misses-and-trims-2026-outlook-as-dedrone-slippage-and-margin-pressure-overshadow-a-43-software-acceleration"
+   },
+   {
+    "what": "$1.2B Skydio investment and exclusive public-safety drone distribution",
+    "tone": "neutral",
+    "date": "2026-11-05",
+    "source": "Company release (Finviz)",
+    "url": "https://finviz.com/news/417564/axon-invests-12-billion-in-skydio-to-build-the-future-of-drone-as-first-responder"
+   }
+  ],
+  "industries_served": [
+   "law enforcement",
+   "corrections",
+   "federal/military",
+   "fire/EMS and 911",
+   "enterprise security",
+   "counter-drone"
+  ],
+  "bottleneck_note": "Dominant US police TASER/body-camera plus Evidence.com cloud ecosystem with multi-year bundled contracts and high switching costs; competes with Motorola Solutions, Flock Safety and smaller camera/software vendors.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001069183/000162828026071242/axon-20260930.htm",
+   "https://finviz.com/news/418182/axon-misses-and-trims-2026-outlook-as-dedrone-slippage-and-margin-pressure-overshadow-a-43-software-acceleration",
+   "https://finviz.com/news/417564/axon-invests-12-billion-in-skydio-to-build-the-future-of-drone-as-first-responder",
+   "https://www.prnewswire.com/news-releases/axon-reports-q4-2025-revenue-of-797-million-up-39-year-over-year-302696190.html",
+   "https://quartr.com/events/axon-enterprise-inc-axon-q3-2026_3sK5dz5W",
+   "https://stockanalysis.com/stocks/axon/financials/"
   ]
  }
 ]

@@ -45,6 +45,15 @@ BOOM = {
 }
 BOOM_MAX = 80
 
+# Added Dec 2026 (monthly additions)
+DURABILITY.update(dict.fromkeys("SHOP AXON".split(), 0.85))
+DURABILITY.update(dict.fromkeys("QCOM FN GLW RMBS NVT".split(), 0.7))
+DURABILITY.update(dict.fromkeys("TLN KRMN".split(), 0.55))
+DURABILITY.update(dict.fromkeys("CORZ".split(), 0.42))
+BOOM.update(dict.fromkeys("FN CORZ".split(), 1.0))
+BOOM.update(dict.fromkeys("RMBS NVT".split(), 0.5))
+BOOM.update(dict.fromkeys("TLN GLW".split(), 0.3))
+
 WEIGHTS = {
     "growth": [("rev", 110), ("gp", 40)],
     "profit": [("level", 100), ("trend", 50)],
