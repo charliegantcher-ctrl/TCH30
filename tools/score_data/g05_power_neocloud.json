@@ -87,7 +87,7 @@
    18.4,
    null
   ],
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": 3.8,
   "cash_b": 0.82,
   "debt_b": 20.11,
   "pre_revenue": false,
@@ -496,7 +496,7 @@
    3.5,
    null
   ],
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": -6.39,
   "cash_b": 3.52,
   "debt_b": 10.21,
   "pre_revenue": false,
@@ -761,6 +761,81 @@
    "https://investors.corescientific.com/news-events/press-releases/detail/127/core-scientific-announces-fourth-quarter-fiscal-year-2025-results",
    "https://www.sec.gov/Archives/edgar/data/1839341/000162828025008130/q42024corescientificinc-ea.htm",
    "https://baxtel.com/news/core-scientific-to-exit-bitcoin-mining-as-colocation-billing-reaches-485mw"
+  ]
+ },
+ {
+  "ticker": "PWR",
+  "period": "Q3 2026 (Sep-26); TTM to Sep-26",
+  "rev_ttm_b": 37.289,
+  "rev_growth_ttm_pct": 37.1,
+  "rev_growth_q_pct": 57.4,
+  "organic_share": 0.65,
+  "gross_margin_pct": 16.7,
+  "gross_margin_prior_pct": 15.9,
+  "op_margin_pct": 8.5,
+  "op_margin_prior_pct": 6.8,
+  "rev_growth_hist_pct": [
+   20.3,
+   13.4,
+   22.3
+  ],
+  "op_margin_hist_pct": [
+   5.9,
+   5.6,
+   5.2
+  ],
+  "fcf_ttm_b": 3.053,
+  "cash_b": 2.315,
+  "debt_b": 6.991,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 63.732,
+  "backlog_growth_pct": 62.7,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "Five acquisitions in 9M26 after eight in 2025, plus two more announced in September-October (about $245M net). 9M26 gross capex $719M (about 2.4% of revenue). Issued $2.0B of senior notes in August and prepaid a $619M term loan in September.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +57% to $12.01B (+37% organic); operating income nearly doubled to $1.03B; FY26 expectations raised across all metrics, to $41.3-41.6B revenue",
+    "tone": "good",
+    "date": "2026-10-29",
+    "source": "Company release",
+    "url": "https://investors.quantaservices.com/_assets/_a4093b5b349d5cacca0beaafd65da172/quantaservices/news/2026-10-29_QUANTA_SERVICES_REPORTS_THIRD_QUARTER_2026_407.pdf"
+   },
+   {
+    "what": "Record backlog of $63.7B, up 63% from a year earlier, including about $1.3B that came with Q3 acquisitions; NiSource was the largest single addition in Underground",
+    "tone": "good",
+    "date": "2026-10-29",
+    "source": "Company commentary",
+    "url": "https://investors.quantaservices.com/_assets/_fc5bb11e4a851e00d4a3eb0311aa0c81/quantaservices/db/894/10559/pdf/PWR_09-30-2026_ER_Operational_and_Financial_Summary.pdf"
+   },
+   {
+    "what": "Bought a Houston energy-services provider and a Fort Worth steel monopole maker; no material 2026 contribution expected",
+    "tone": "mixed",
+    "date": "2026-10-29",
+    "source": "Company release",
+    "url": "https://investors.quantaservices.com/_assets/_a4093b5b349d5cacca0beaafd65da172/quantaservices/news/2026-10-29_QUANTA_SERVICES_REPORTS_THIRD_QUARTER_2026_407.pdf"
+   }
+  ],
+  "industries_served": [
+   "electric and gas utilities",
+   "power generation and storage",
+   "data centers and large loads",
+   "communications",
+   "industrial",
+   "pipelines"
+  ],
+  "bottleneck_note": "Large self-performing skilled-labor contractor for grid, generation and large-load work, with a $63.7B backlog; market share and competitors were not researched from a source.",
+  "sources": [
+   "https://investors.quantaservices.com/_assets/_a4093b5b349d5cacca0beaafd65da172/quantaservices/news/2026-10-29_QUANTA_SERVICES_REPORTS_THIRD_QUARTER_2026_407.pdf",
+   "https://investors.quantaservices.com/_assets/_fc5bb11e4a851e00d4a3eb0311aa0c81/quantaservices/db/894/10559/pdf/PWR_09-30-2026_ER_Operational_and_Financial_Summary.pdf",
+   "https://stockanalysis.com/stocks/pwr/statistics/",
+   "https://stockanalysis.com/stocks/pwr/financials/income-statement/"
   ]
  }
 ]

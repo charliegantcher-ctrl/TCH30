@@ -329,7 +329,7 @@
   "investments": "R&D about 15% of revenue ($192M in FQ1); expanding EML/laser capacity; FY26 capex $451M. FY26 GAAP net loss $6.94B from a one-off non-cash $7.76B loss on settling convertible notes in stock (non-operating; operating income $525M).",
   "news_90d": [
    {
-    "what": "Marvell agreed to buy Lumentum in an all-stock deal (4.5 Marvell shares per share, about $115B enterprise value, ~24% premium); Lumentum holders to own about 33%; close expected 1H 2028",
+    "what": "Marvell agreed to buy Lumentum in an all-stock deal (4.5 Marvell shares per share, about $115B enterprise value, ~24% premium); Lumentum holders to own about 33%; Marvell said Dec 2 it now targets closing by end of 2027; shareholder votes Feb 9, 2027",
     "tone": "good",
     "date": "2026-11-02",
     "source": "Light Reading",
@@ -447,7 +447,7 @@
    -35.0,
    -170.1
   ],
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": -1.39,
   "cash_b": 7.36,
   "debt_b": 0.83,
   "pre_revenue": false,
@@ -741,15 +741,7 @@
   "backlog_b": null,
   "backlog_growth_pct": null,
   "guidance": null,
-  "contracts_90d": [
-   {
-    "what": "Fiber supply agreement with AT&T worth more than $3B",
-    "value_b": 3.0,
-    "date": "2026-09-29",
-    "source": "Fierce Network",
-    "url": "https://www.fierce-network.com/broadband/corning-bags-3b-fiber-supply-deal-att"
-   }
-  ],
+  "contracts_90d": [],
   "investments": "9M 2026 capex $1.3B (vs $0.85B) for fiber capacity, including plants dedicated to Nvidia (up to $3.2B deal) plus multiyear Meta (up to $6B) and Amazon fiber deals; Springboard plan targets $40B annualized sales by end-2030.",
   "news_90d": [
    {
@@ -813,7 +805,7 @@
    9.5,
    9.6
   ],
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": -0.19,
   "cash_b": 0.76,
   "debt_b": 0.07,
   "pre_revenue": false,
@@ -866,6 +858,81 @@
    "https://fourweekmba.com/ai-nvidia-amazon-each-made-up-over-10-of-fabrinets-revenue/",
    "https://stockanalysis.com/stocks/fn/financials",
    "https://www.tikr.com/blog/fabrinet-is-down-25-in-2026-despite-record-sales-dead-money-or-due-for-a-bounce"
+  ]
+ },
+ {
+  "ticker": "APH",
+  "period": "Q3 2026 (Sep-26); TTM to Sep-26",
+  "rev_ttm_b": 33.047,
+  "rev_growth_ttm_pct": 57.6,
+  "rev_growth_q_pct": 65.1,
+  "organic_share": 0.57,
+  "gross_margin_pct": 39.3,
+  "gross_margin_prior_pct": 38.1,
+  "op_margin_pct": 29.5,
+  "op_margin_prior_pct": 27.5,
+  "rev_growth_hist_pct": [
+   51.7,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   25.4,
+   20.7,
+   null
+  ],
+  "fcf_ttm_b": 5.135,
+  "cash_b": 5.301,
+  "debt_b": 17.871,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "Spent $11.06B net cash on acquisitions in 9M26 (CommScope's connectivity and cable business closed in Q1); four further deals total about $1.6B (Empire closed in September; AdvancedPCB, Humanetics Sensors and Dexgreen signed). 9M26 capex $1.10B, about 4% of sales. New three-year $4B buyback from Jan 1, 2027; dividend raised 20%.",
+  "news_90d": [
+   {
+    "what": "Q3 sales +65% to $10.23B, of which +37% organic and 28 points from acquisitions; GAAP operating margin 29.5%; orders $12.2B, book-to-bill 1.19",
+    "tone": "good",
+    "date": "2026-10-28",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000820313/000110465926119421/aph-ex99d1.htm"
+   },
+   {
+    "what": "Q4 sales guided to $10.3-10.5B, about +60% YoY but only 1-3% above Q3",
+    "tone": "mixed",
+    "date": "2026-10-28",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000820313/000110465926119421/aph-ex99d1.htm"
+   },
+   {
+    "what": "Four bolt-on deals worth about $1.6B combined, a 20% dividend increase and a new $4B three-year buyback",
+    "tone": "mixed",
+    "date": "2026-10-28",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000820313/000110465926119421/aph-ex99d1.htm"
+   }
+  ],
+  "industries_served": [
+   "IT/data centers",
+   "communications networks",
+   "automotive",
+   "commercial aerospace",
+   "defense",
+   "industrial",
+   "mobile devices"
+  ],
+  "bottleneck_note": "Broad connector, cable, sensor and interconnect supplier across seven end markets; market share and competitors were not researched from a source.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000820313/000110465926119421/aph-ex99d1.htm",
+   "https://www.sec.gov/Archives/edgar/data/820313/000110465926007259/aph-20260128xex99d1.htm",
+   "https://stockanalysis.com/stocks/aph/"
   ]
  }
 ]

@@ -54,6 +54,14 @@ BOOM.update(dict.fromkeys("FN CORZ".split(), 1.0))
 BOOM.update(dict.fromkeys("RMBS NVT".split(), 0.5))
 BOOM.update(dict.fromkeys("TLN GLW".split(), 0.3))
 
+# Added Jan 2027 (monthly additions)
+DURABILITY.update(dict.fromkeys("APH".split(), 0.85))
+DURABILITY.update(dict.fromkeys("ANT FTNT PWR MTSI NVMI CGNX NXT".split(), 0.7))
+DURABILITY.update(dict.fromkeys("ARXS".split(), 0.55))
+DURABILITY.update(dict.fromkeys("QNT".split(), 0.42))
+BOOM.update(dict.fromkeys("ANT APH MTSI NVMI".split(), 0.5))
+BOOM.update(dict.fromkeys("PWR".split(), 0.3))
+
 WEIGHTS = {
     "growth": [("rev", 110), ("gp", 40)],
     "profit": [("level", 100), ("trend", 50)],

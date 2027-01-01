@@ -61,6 +61,13 @@
     "date": "2026-11-09",
     "source": "Company release (Finviz)",
     "url": "https://finviz.com/news/419019/intuitive-machines-selected-for-nasas-next-generation-lunar-delivery-contract-to-support-moon-base"
+   },
+   {
+    "what": "SpaceX asked the FCC to approve a 605-satellite lunar network (288 orbiting the Moon), a potential rival to Intuitive Machines' planned lunar relay satellites; IM-3 targeted for April 2027",
+    "tone": "bad",
+    "date": "2026-12-31",
+    "source": "Stocktwits via Asianet Newsable",
+    "url": "https://newsable.asianetnews.com/markets/spacex-shoots-for-the-moon-in-2026-s-final-weekly-space-race-spcx-slips-but-beats-echo-rdw-rklb-fly-lunr-and-asts-articleshow-p46ts1m"
    }
   ],
   "industries_served": [
@@ -689,6 +696,144 @@
    "https://www.prnewswire.com/news-releases/axon-reports-q4-2025-revenue-of-797-million-up-39-year-over-year-302696190.html",
    "https://quartr.com/events/axon-enterprise-inc-axon-q3-2026_3sK5dz5W",
    "https://stockanalysis.com/stocks/axon/financials/"
+  ]
+ },
+ {
+  "ticker": "ARXS",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": null,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 36.0,
+  "organic_share": 0.81,
+  "gross_margin_pct": 54.3,
+  "gross_margin_prior_pct": 49.2,
+  "op_margin_pct": 23.7,
+  "op_margin_prior_pct": 22.2,
+  "rev_growth_hist_pct": [
+   null,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   null,
+   null,
+   null
+  ],
+  "fcf_ttm_b": null,
+  "cash_b": 0.49,
+  "debt_b": 1.72,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "Six acquisitions in 2026 to date ($337M of cash in nine months), including Omnetics, Schatz Bearing and StratEdge; 9M capex of $42M (2.7% of sales). $1.23B of stock issuance helped repay $953M of debt.",
+  "news_90d": [
+   {
+    "what": "Q3 sales +36% (29 points organic); 2026 revenue outlook raised to $2.05-2.07B and 2027 introduced at $2.4-2.5B",
+    "tone": "good",
+    "date": "2026-10-28",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002093536/000119312526436169/arxs-ex99_1.htm"
+   },
+   {
+    "what": "2027 outlook assumes organic growth of 10-15%, well below the 29% of Q3",
+    "tone": "mixed",
+    "date": "2026-10-28",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002093536/000119312526436169/arxs-ex99_1.htm"
+   }
+  ],
+  "industries_served": [
+   "defense",
+   "space",
+   "commercial aerospace",
+   "industrial technology"
+  ],
+  "bottleneck_note": "Supplies specialised electronic and mechanical components; high margins suggest pricing power, but market share, switching costs and named competitors were not verified.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0002093536/000119312526436169/arxs-ex99_1.htm"
+  ]
+ },
+ {
+  "ticker": "CGNX",
+  "period": "Q3 2026 (Oct 4, 2026)",
+  "rev_ttm_b": 1.125,
+  "rev_growth_ttm_pct": 15.8,
+  "rev_growth_q_pct": 13.2,
+  "organic_share": 1.0,
+  "gross_margin_pct": 70.8,
+  "gross_margin_prior_pct": 67.6,
+  "op_margin_pct": 32.2,
+  "op_margin_prior_pct": 20.9,
+  "rev_growth_hist_pct": [
+   8.7,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   16.4,
+   12.6,
+   null
+  ],
+  "fcf_ttm_b": 0.286,
+  "cash_b": 0.696,
+  "debt_b": 0.0,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [],
+  "investments": "Bought RealSense (robot perception) for about $500M in cash after the quarter ended, so the cash shown here is before that payment; nine-month capex only $6.9M. R&D share of revenue not checked.",
+  "news_90d": [
+   {
+    "what": "Closed the all-cash RealSense acquisition for about $500M, adding robotic perception",
+    "tone": "mixed",
+    "date": null,
+    "source": "TipRanks",
+    "url": "https://www.tipranks.com/news/company-announcements/cognex-completes-500-million-acquisition-of-realsense"
+   },
+   {
+    "what": "Q3 revenue +13% to $313M, operating margin 32.2% vs 20.9%; 2026 revenue guidance raised to $1,143-1,163M",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000079/a10042026-xex991xq32026ear.htm"
+   },
+   {
+    "what": "Q4 revenue guided to $270-290M, below Q3's $313M",
+    "tone": "mixed",
+    "date": "2026-11-05",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000079/a10042026-xex991xq32026ear.htm"
+   }
+  ],
+  "industries_served": [
+   "logistics",
+   "consumer electronics",
+   "automotive",
+   "packaging",
+   "semiconductors",
+   "robotics"
+  ],
+  "bottleneck_note": "Machine-vision specialist whose 70.8% gross margin points to pricing power; market share and competitors were not sourced.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0000851205/000085120526000079/a10042026-xex991xq32026ear.htm",
+   "https://www.sec.gov/Archives/edgar/data/851205/000085120526000009/cgnx-20251231xxex991xearni.htm",
+   "https://www.tipranks.com/news/company-announcements/cognex-completes-500-million-acquisition-of-realsense",
+   "https://kalkine.com/news/announcements/cognex-closes-realsense-acquisition-for-500-million"
   ]
  }
 ]

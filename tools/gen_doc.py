@@ -18,7 +18,7 @@ top = sorted([c for c in C if c.get("tier")], key=lambda c: c["rank"])
 ranked = sorted(C, key=lambda c: c.get("score_rank", 999))
 L = []
 A = L.append
-A("# Top 100 tech stocks ranked\n")
+A(f"# Top {len(C)} tech stocks ranked\n")
 A(f"*Updated {date}. Rankings use the TCH score (0–1,000). Latest-quarter data as reported by each company; quarters differ by company. Not financial advice.*\n")
 A("## How the ranking works\n")
 A("Every stock gets a TCH score out of 1,000. About 70% comes straight from reported data and the rest from fixed rubrics. TCH30, the index, holds the 30 highest scores, weighted half by market cap and half equally.\n")
@@ -42,12 +42,12 @@ for t in range(1, 6):
     for c in [x for x in top if x["tier"] == t]:
         A(f"| {c['rank']} | {c['ticker']} | {c['why'].replace('|', '—')} |")
     A("")
-A("## All 100 scores\n")
+A(f"## All {len(C)} scores\n")
 A("| Rank | Ticker | Company | Score | Band | Boom-risk deduction |\n|---|---|---|---|---|---|")
 for c in ranked:
     b = -c["score_parts"]["boom"]["pts"]
     A(f"| {c['score_rank']} | {c['ticker']} | {c['name']} | {c['score']} | {band(c['score'])} | {('−' + str(b)) if b else '—'} |")
-A("\n## All 100 companies: latest-quarter data\n")
+A(f"\n## All {len(C)} companies: latest-quarter data\n")
 A("n/d = not disclosed; n/a = not applicable.\n")
 secs = []
 for c in C:

@@ -380,6 +380,13 @@
     "date": "2026-11-10",
     "source": "Finviz",
     "url": "https://finviz.com/news/419807/rocket-lab-shares-fall-over-5-after-q3-earnings-miss-despite-73-revenue-growth-and-record-backlog"
+   },
+   {
+    "what": "Flew 105th Electron on Dec 27; all 26 Electron/HASTE missions in 2026 succeeded, with over 100 launches booked for 2027",
+    "tone": "good",
+    "date": "2026-12-27",
+    "source": "Stocktwits via Asianet Newsable",
+    "url": "https://newsable.asianetnews.com/markets/spacex-shoots-for-the-moon-in-2026-s-final-weekly-space-race-spcx-slips-but-beats-echo-rdw-rklb-fly-lunr-and-asts-articleshow-p46ts1m"
    }
   ],
   "industries_served": [
@@ -472,11 +479,18 @@
     "url": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_2.htm"
    },
    {
-    "what": "Next BlueBird launch slated for Dec 30, 2026",
-    "tone": "neutral",
-    "date": "2026-12-01",
-    "source": "Advanced Television",
-    "url": "https://www.advanced-television.com/2026/12/01/dec-30th-for-ast-spacemobile-launch/"
+    "what": "Joint venture of AT&T, Verizon and T-Mobile picked AST as its first satellite partner",
+    "tone": "good",
+    "date": "2026-12-31",
+    "source": "Stocktwits via Asianet Newsable",
+    "url": "https://newsable.asianetnews.com/markets/spacex-shoots-for-the-moon-in-2026-s-final-weekly-space-race-spcx-slips-but-beats-echo-rdw-rklb-fly-lunr-and-asts-articleshow-p46ts1m"
+   },
+   {
+    "what": "Next six BlueBirds now expected to launch in Q1 2027; held item had next launch slated for Dec 30, 2026",
+    "tone": "bad",
+    "date": "2026-12-31",
+    "source": "Stocktwits via Asianet Newsable",
+    "url": "https://newsable.asianetnews.com/markets/spacex-shoots-for-the-moon-in-2026-s-final-weekly-space-race-spcx-slips-but-beats-echo-rdw-rklb-fly-lunr-and-asts-articleshow-p46ts1m"
    }
   ],
   "industries_served": [
@@ -789,6 +803,78 @@
    "https://www.nasdaq.com/press-release/karman-space-defense-completes-acquisition-seemann-composites-and-msc-increases",
    "https://aviationweek.com/defense/missile-defense-weapons/karman-bursts-europe-walker-acquisition-missiles",
    "https://www.ocbj.com/newsletter-feed/karman-space-earnings-top-estimates/"
+  ]
+ },
+ {
+  "ticker": "NXT",
+  "period": "Q2 FY27 (Oct 2, 2026)",
+  "rev_ttm_b": 3.83,
+  "rev_growth_ttm_pct": 17.0,
+  "rev_growth_q_pct": 22.5,
+  "organic_share": null,
+  "gross_margin_pct": 31.1,
+  "gross_margin_prior_pct": 32.4,
+  "op_margin_pct": 18.7,
+  "op_margin_prior_pct": 20.0,
+  "rev_growth_hist_pct": [
+   20.3,
+   18.4,
+   31.4
+  ],
+  "op_margin_hist_pct": [
+   19.9,
+   21.8,
+   23.5
+  ],
+  "fcf_ttm_b": 0.512,
+  "cash_b": 1.03,
+  "debt_b": 0.045,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": 6.0,
+  "backlog_growth_pct": null,
+  "guidance": "raised",
+  "contracts_90d": [
+   {
+    "what": "1.1 GW solar inverter framework covering five projects (date is the disclosure date)",
+    "value_b": null,
+    "date": "2026-10-28",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001852131/000185213126000055/ex991_q227.htm"
+   }
+  ],
+  "investments": "R&D of $45.6M in the quarter (4.1% of sales, up from 3.0%); six-month capex of $39M. Bought Zimmermann PV-Steel for about EUR230M (closing date not verified), and repurchased $162M of stock in six months.",
+  "news_90d": [
+   {
+    "what": "Fiscal Q2 revenue +23% to $1.11B with record bookings; FY27 revenue outlook raised to $4.20-4.45B from $4.10-4.40B",
+    "tone": "good",
+    "date": "2026-10-28",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001852131/000185213126000055/ex991_q227.htm"
+   },
+   {
+    "what": "Gross margin slipped to 31.1% from 35.9% in the prior quarter, and fiscal Q3 revenue growth is guided to about 10%",
+    "tone": "bad",
+    "date": "2026-10-28",
+    "source": "SEC 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001852131/000185213126000055/ex991_q227.htm"
+   }
+  ],
+  "industries_served": [
+   "utility-scale solar",
+   "energy storage",
+   "power electronics"
+  ],
+  "bottleneck_note": "Large supplier of solar trackers now adding foundations, wiring and inverters; global share and named competitors were not verified.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/0001852131/000185213126000055/ex991_q227.htm",
+   "https://stockanalysis.com/stocks/nxt/statistics/",
+   "https://stockanalysis.com/stocks/nxt/financials/income-statement/"
   ]
  }
 ]

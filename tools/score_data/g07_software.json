@@ -820,15 +820,7 @@
   "backlog_b": null,
   "backlog_growth_pct": null,
   "guidance": null,
-  "contracts_90d": [
-   {
-    "what": "Meta's Muse AI shopping agent routes checkouts through Shop Pay (agentic payments partnership; expanded to Europe)",
-    "value_b": null,
-    "date": "2026-09-18",
-    "source": "American Banker",
-    "url": "https://www.americanbanker.com/payments/news/shopify-adds-meta-muse-to-agentic-ai-strategy?.tsrc=rss"
-   }
-  ],
+  "contracts_90d": [],
   "investments": "Asset-light (Q3 capex $2M); $562M buybacks in Q3; small tuck-ins (~$100M intangible purchases). GMV $119B (+29%); payments penetration ~68%; Shop Pay GMV +50%; B2B GMV +74%. Plus $0.52B long-term investments not counted in cash.",
   "news_90d": [
    {
@@ -861,6 +853,80 @@
    "https://stockanalysis.com/stocks/shop/financials/?p=trailing",
    "https://singjupost.com/shopify-q3-2026-earnings-call-transcript/",
    "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm"
+  ]
+ },
+ {
+  "ticker": "ANT",
+  "period": "Q3 2026 (Sep-26)",
+  "rev_ttm_b": 35.28,
+  "rev_growth_ttm_pct": null,
+  "rev_growth_q_pct": 1126.9,
+  "organic_share": null,
+  "gross_margin_pct": null,
+  "gross_margin_prior_pct": null,
+  "op_margin_pct": -3.3,
+  "op_margin_prior_pct": -223.5,
+  "rev_growth_hist_pct": [
+   1087.8,
+   841.5,
+   null
+  ],
+  "op_margin_hist_pct": [
+   -175.8,
+   -772.0,
+   -1343.9
+  ],
+  "fcf_ttm_b": null,
+  "cash_b": 131.8,
+  "debt_b": 130.5,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": 900,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "Total committed spend of about $895B at Sep 30 (S-1/A), mostly compute; ~$70B due within 12 months and ~$448B before end-2030. IPO raised $93.5B gross, plus a $26B private placement with Nvidia, Alphabet, Broadcom, Micron and TSMC. Amazon holds convertible notes; AMD may buy up to $5B of stock tied to GPU deliveries.",
+  "news_90d": [
+   {
+    "what": "IPO priced at $83, raising $93.5B gross plus a $26B private placement that included chip and cloud suppliers",
+    "tone": "mixed",
+    "date": "2026-11-18",
+    "source": "Wikipedia (citing press)",
+    "url": "https://en.wikipedia.org/wiki/Anthropic"
+   },
+   {
+    "what": "IPO prospectus showed an $80.7B first-half net loss, mostly non-cash marks on convertible notes, against $16.3B of revenue",
+    "tone": "bad",
+    "date": "2026-10-26",
+    "source": "Fortune",
+    "url": "https://fortune.com/2026/10/26/anthropics-s-1/"
+   },
+   {
+    "what": "US Department of Defense reported to have stopped using Anthropic products, after labelling it a supply-chain risk in March (a court temporarily blocked the label)",
+    "tone": "bad",
+    "date": "2026-10-05",
+    "source": "BBC via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Anthropic"
+   }
+  ],
+  "industries_served": [
+   "enterprise AI software",
+   "software development",
+   "consumer subscriptions",
+   "cloud marketplaces"
+  ],
+  "bottleneck_note": "One of several frontier AI model developers; no monopoly. Rivals include OpenAI, Google, DeepSeek, Moonshot, MiniMax and Alibaba. Usage-based spending can be cut or moved, and it depends on a few compute suppliers that also invest in or sell for it.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm",
+   "https://www.midgardfinance.com/research/anthropic/",
+   "https://fortune.com/2026/10/26/anthropics-s-1/",
+   "https://en.wikipedia.org/wiki/Anthropic",
+   "https://www.fool.com/investing/2026/12/31/anthropic-soared-to-close-2026-can-it-continue-in-2027/"
   ]
  }
 ]

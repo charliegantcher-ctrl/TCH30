@@ -147,6 +147,13 @@
     "date": "2026-12-24",
     "source": "JournalArta",
     "url": "https://journalarta.com/en/2026/12/24/sk-hynix-commit-10-billion-ai-fund-2027/"
+   },
+   {
+    "what": "Disclosed EUR6.53B (~$6.94B) purchase of ASML DUV scanners for memory production, paid in installments through December 2028",
+    "tone": "mixed",
+    "date": "2026-12-30",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/30/sk-hynix-s-usd7-billion-asml-deal-raises-the-stakes-for-micron-as-ai-memory-race-intensifies/"
    }
   ],
   "industries_served": [
@@ -339,7 +346,7 @@
    31.9,
    32.8
   ],
-  "fcf_ttm_b": null,
+  "fcf_ttm_b": 24.4,
   "cash_b": 14.8,
   "debt_b": null,
   "pre_revenue": false,
@@ -352,7 +359,15 @@
   "backlog_b": null,
   "backlog_growth_pct": null,
   "guidance": "raised",
-  "contracts_90d": [],
+  "contracts_90d": [
+   {
+    "what": "SK Hynix order for DUV scanners (EUR6.53B), delivery through December 2028",
+    "value_b": 6.94,
+    "date": "2026-12-30",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/30/sk-hynix-s-usd7-billion-asml-deal-raises-the-stakes-for-micron-as-ai-memory-race-intensifies/"
+   }
+  ],
   "investments": "Plans +30% low-NA EUV and DUV immersion capacity in 2027, studying more for 2028; Q4 R&D ~EUR1.2B (~8% of sales). Customer prepayments (non-current contract liabilities) up to EUR9.3B.",
   "news_90d": [
    {
@@ -375,6 +390,20 @@
     "date": "2026-12-18",
     "source": "GlobeNewswire via Morningstar",
     "url": "https://www.morningstar.com/news/globe-newswire/1001329267/asml-reports-transactions-and-completion-of-its-current-share-buyback-program"
+   },
+   {
+    "what": "Export Controls Modernization Act (passed House 331-0 Dec 21) set to become law without Trump's signature, reported effective Jan 1, 2027; equipment and servicing curbs on China due within ~150 days; China was 23% of latest-quarter sales; JPMorgan sees 2028 revenue ~10% below prior forecasts if implemented as proposed",
+    "tone": "bad",
+    "date": "2026-12-29",
+    "source": "PomiNews; exposure from TradingKey",
+    "url": "https://pomegra.io/news/export-controls-act-becomes-law-without-trumps-signature"
+   },
+   {
+    "what": "SK Hynix ordered EUR6.53B (~$6.94B) of DUV scanners, delivered through December 2028",
+    "tone": "good",
+    "date": "2026-12-30",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/30/sk-hynix-s-usd7-billion-asml-deal-raises-the-stakes-for-micron-as-ai-memory-race-intensifies/"
    }
   ],
   "industries_served": [
@@ -455,6 +484,13 @@
     "date": "2026-11-12",
     "source": "Applied Materials release",
     "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+   },
+   {
+    "what": "Export Controls Modernization Act (passed House 331-0 Dec 21) set to become law without Trump's signature, reported effective Jan 1, 2027; equipment and servicing curbs on China due within ~150 days; China was about 25% of latest-quarter revenue and services about 18%",
+    "tone": "bad",
+    "date": "2026-12-29",
+    "source": "PomiNews; exposure from TradingKey",
+    "url": "https://pomegra.io/news/export-controls-act-becomes-law-without-trumps-signature"
    }
   ],
   "industries_served": [
@@ -527,6 +563,13 @@
     "date": "2026-11-05",
     "source": "INDmoney",
     "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   },
+   {
+    "what": "Export Controls Modernization Act (passed House 331-0 Dec 21) set to become law without Trump's signature, reported effective Jan 1, 2027; equipment and servicing curbs on China due within ~150 days; China was 35% of latest-quarter revenue and customer support about one-third",
+    "tone": "bad",
+    "date": "2026-12-29",
+    "source": "PomiNews; exposure from TradingKey",
+    "url": "https://pomegra.io/news/export-controls-act-becomes-law-without-trumps-signature"
    }
   ],
   "industries_served": [
@@ -600,6 +643,13 @@
     "date": "2026-11-05",
     "source": "INDmoney",
     "url": "https://www.indmoney.com/blog/us-stocks/inside-sandisk-sndk-micron-mu-stock-crash"
+   },
+   {
+    "what": "Export Controls Modernization Act (passed House 331-0 Dec 21) set to become law without Trump's signature, reported effective Jan 1, 2027; equipment and servicing curbs on China due within ~150 days; China was 34.5% of latest-quarter revenue; impact depends on whether inspection tools are covered",
+    "tone": "bad",
+    "date": "2026-12-29",
+    "source": "PomiNews; exposure from TradingKey",
+    "url": "https://pomegra.io/news/export-controls-act-becomes-law-without-trumps-signature"
    }
   ],
   "industries_served": [
@@ -665,13 +715,6 @@
     "date": "2026-10-27",
     "source": "StockStory",
     "url": "https://stockstory.org/us/stocks/nasdaq/ter/news/earnings/teradyne-nasdaqter-exceeds-q3-expectations-but-stock-drops"
-   },
-   {
-    "what": "Launched Magnum E2 memory tester for next-gen DRAM/NAND in AI/HPC",
-    "tone": "good",
-    "date": "2026-09-29",
-    "source": "Teradyne release via Finviz",
-    "url": "https://finviz.com/news/396542/teradyne-announces-magnum-e2-to-address-next-generation-memory-test-demands-driven-by-ai-and-high-performance-computing"
    }
   ],
   "industries_served": [
@@ -830,6 +873,62 @@
    "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm",
    "https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Financial-Results/default.aspx",
    "https://www.morningstar.com/news/business-wire/20261216560266/cadence-agentic-ai-delivers-major-engineering-productivity-gains-for-renesas-automotive-designs"
+  ]
+ },
+ {
+  "ticker": "NVMI",
+  "period": "Q3 2026 (Sep-26); TTM to Sep-26",
+  "rev_ttm_b": 1.001,
+  "rev_growth_ttm_pct": 17.4,
+  "rev_growth_q_pct": 28.2,
+  "organic_share": 1.0,
+  "gross_margin_pct": 57.7,
+  "gross_margin_prior_pct": 56.7,
+  "op_margin_pct": 32.3,
+  "op_margin_prior_pct": 28.4,
+  "rev_growth_hist_pct": [
+   31.0,
+   null,
+   null
+  ],
+  "op_margin_hist_pct": [
+   28.8,
+   null,
+   null
+  ],
+  "fcf_ttm_b": 0.255,
+  "cash_b": 1.077,
+  "debt_b": 0.735,
+  "pre_revenue": false,
+  "peak_cycle": false,
+  "customer_growth_pct": null,
+  "rev_per_customer_growth_pct": null,
+  "nrr_pct": null,
+  "top_customer_pct": null,
+  "top3_customers_pct": null,
+  "backlog_b": null,
+  "backlog_growth_pct": null,
+  "guidance": "none",
+  "contracts_90d": [],
+  "investments": "Bought back $38.5M of shares in Q3 2026; nine-month capex only $12.9M; paid $56.4M for a subsidiary in the first nine months of 2025. R&D share of revenue not checked.",
+  "news_90d": [
+   {
+    "what": "Q3 revenue +28% to a record $287.8M, with record advanced-packaging and memory revenue; Q4 guided to $305-315M",
+    "tone": "good",
+    "date": "2026-11-05",
+    "source": "Yahoo Finance (company release)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nova-reports-record-third-quarter-123000853.html"
+   }
+  ],
+  "industries_served": [
+   "memory chips",
+   "advanced chip packaging",
+   "semiconductor manufacturing"
+  ],
+  "bottleneck_note": "Measurement tools for chip production, with services about 19% of revenue; market share and competitors were not sourced.",
+  "sources": [
+   "https://finance.yahoo.com/markets/stocks/articles/nova-reports-record-third-quarter-123000853.html",
+   "https://www.prnewswire.com/news-releases/nova-reports-fourth-quarter-and-record-full-year-2025-results-302686354.html"
   ]
  }
 ]
